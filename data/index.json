@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T03:55:39.526500+00:00",
+  "generated_at": "2026-11-30T03:03:19.439608+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
     {
@@ -2463,13 +2463,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Jiwon Choi",
-        "Yuhyun Cha",
-        "Yoon-Gu Kang",
-        "Ze-Feng Gao",
-        "Zhong-Yi Lu",
-        "Claudio Zeni",
-        "Myung Joon Han"
+        "Jiwon Choi, Yuhyun Cha, Yoon-Gu Kang, Ze-Feng Gao, Zhong-Yi Lu, Claudio Zeni, Myung Joon Han"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -4776,6 +4770,87 @@
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical",
       "topic_history": []
+    },
+    {
+      "id": "c7a8a2d77606df79b43c8d31",
+      "url": "https://arxiv.org/abs/2611.35542",
+      "title": "Uncertainty-quantified Hubbard $U$ and energy corrections for r$^2$SCAN+$U$ oxide thermochemistry",
+      "source_ids": [
+        "arxiv-ai4s"
+      ],
+      "source_names": [
+        "arXiv / AI4S"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials",
+        "chemistry",
+        "tools"
+      ],
+      "published_at": "2026-11-26T04:46:02+00:00",
+      "first_seen": "2026-11-30T03:03:19.439608+00:00",
+      "excerpt": "Density functional theory guides materials discovery by predicting reaction energies, including battery voltages. High-throughput calculations now use the r$^2$SCAN functional, to which a Hubbard $U$ can be added for transition metals. Accurate formation and reaction enthalpies of their oxides further require empirical energy corrections. However, such corrections are fitted at a $U$ chosen beforehand, and existing r$^2$SCAN+$U$ fits omit them or cover only 3d metals. Here we infer $U$ and an energy correction for each metal by Bayesian inference from experimental enthalpies and cathode voltages. The data determine $U$ for twelve 3d, 4d and 5d metals, each with its posterior distribution. The correction scheme lowers the mean absolute error of 145 fitted enthalpies from 0.084 to 0.027 eV/atom. For seven cathode voltages outside the fit, it cuts the error fourfold, from 0.48 to 0.11 V. The scheme can thus make high-throughput r$^2$SCAN+$U$ materials discovery more reliable for oxides of these metals.",
+      "summary": "本文通过贝叶斯推断，从实验生成焓和锂离子正极电压中联合推断出十二种3d、4d和5d金属的Hubbard U值及每种金属的能量校正，并给出各U值的后验分布。该方案据原文报告将145个拟合生成焓的平均绝对误差从0.084降低至0.027 eV/atom，并将七个拟合外正极电压的误差从0.48降低至0.11 V，因此有望使这些金属氧化物的高通量r2SCAN+U材料发现更可靠；但原文指出，每个U值仅基于少量实验值约束，且该校正方案仅适用于氧作为阴离子的氧化物，不含氧阴离子的化合物（如氟化物）不在处理范围内。",
+      "summary_kind": "ai_summary",
+      "authors": [
+        "Chikashi Shinagawa",
+        "Kohei Shinohara",
+        "Jun Oshiki",
+        "Tomoya Shiota",
+        "So Takamoto",
+        "Ju Li"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:84051b1f05b8368766ddc3a2195c2324",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：metal。"
+        },
+        {
+          "id": "zotero:abaed7fc04976b45c1631cceced1f314",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：materials discovery。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:84051b1f05b8368766ddc3a2195c2324",
+        "zotero:abaed7fc04976b45c1631cceced1f314"
+      ],
+      "topic_ids": [
+        "zotero:84051b1f05b8368766ddc3a2195c2324",
+        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+        "zotero:abaed7fc04976b45c1631cceced1f314"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:materials",
+        "web:chemistry"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8557,
+      "topic_cache_token": "d40517b58777216cafcf983cfb226cdaa6651d429d35f4d31767dfb35d9ef7cc",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2611.35542",
+        "sha256": "cf23d93970fc4c34d068bdd4b12e5f17326373cab99243eb51a30489fada4c7b",
+        "chars": 12000
+      }
     },
     {
       "id": "69497f68925148ebd854bc2a",
@@ -7514,6 +7589,150 @@
       "topic_backend": "lexical"
     },
     {
+      "id": "4ecb3c693a68bb281c3d6444",
+      "url": "https://arxiv.org/abs/2611.35375",
+      "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents",
+        "tools"
+      ],
+      "published_at": "2026-11-26T00:00:00+00:00",
+      "first_seen": "2026-11-30T03:03:19.439608+00:00",
+      "excerpt": "Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial layouts, and object and camera motion. We investigate whether and when representing this state as an executable program improves video reasoning, generation, and embodied planning. We introduce a unified read-write formulation that casts reasoning as state queries and generation as state edits, alongside Video Reasoning and Generation via Code States (VideoCoS), a decoupled agentic framework operating via Blender code. A perception-grounded codification agent first reconstructs a reusable scene program from raw video. A separate reasoning agent then works from this program alone, isolating the effect of the state, and reads it to answer questions or writes to it via edits, simulation, and rendering. Across seven read and write task families, three findings emerge. (1) Executable states help when a task reduces to explicit geometric operations on 3D structure, such as imagined-viewpoint reasoning, novel-view rendering, and rigid object placement. (2) They fall short when answers combine several noisy state estimates (e.g., object order) or depend on physical realism, such as hand interaction, fluids, and photorealism. (3) Executable states outperform raw perception inputs, and their effectiveness in reasoning depends on the accuracy of task-relevant information rather than visual fidelity. Different tasks tolerate different levels of reconstruction error. We hope our study motivates hybrid world models that combine the complementary strengths of executable code and diffusion models, where code maintains persistent scene structure and supports planning, and diffusion models handle photorealistic and non-rigid rendering.",
+      "summary": "本文提出一个将视频底层世界状态表示为可执行程序的统一读写框架VideoCoS，并据此在七类读取与写入任务上考察可执行状态何时有助于视频推理、生成与具身规划。该工作可用于判断可执行代码状态在几何操作类任务中的适用性及其在组合查询、物理真实感等方面的限制，但其结论基于从原始视频重建的场景程序，且作者指出该状态主要覆盖刚性物体与场景结构，对人类和非刚性物体的支持有限。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2611.35375",
+      "authors": [
+        "Shoubin Yu",
+        "Daeun Lee",
+        "Zun Wang",
+        "Han Lin",
+        "Yue Zhang",
+        "Mohit Bansal"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:d680e95392def25285a997e886e86a05",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：reasoning、planning。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:d680e95392def25285a997e886e86a05"
+      ],
+      "topic_ids": [
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:d680e95392def25285a997e886e86a05"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8966,
+      "topic_cache_token": "0eafac602c9924efc06ec501f853ff7e5171e763a784144585a7e3dbc2d7ae56",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2611.35375",
+        "sha256": "86b01362f6401ab87517463f57c455a2a17e4bcbb6106677424e193af13146d4",
+        "chars": 12000
+      }
+    },
+    {
+      "id": "903e8f48be1c328823166cbf",
+      "url": "https://arxiv.org/abs/2611.35690",
+      "title": "Endogenous and Exogenous Memory for World Action Models",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "papers"
+      ],
+      "published_at": "2026-11-26T00:00:00+00:00",
+      "first_seen": "2026-11-30T03:03:19.439608+00:00",
+      "excerpt": "World action models (WAMs) are effective at short-horizon manipulation skills, but extending them to long-horizon tasks requires remembering earlier information that is no longer visible. Existing methods typically either retain all past frames, or compress frames by their position in the episode rather than by their content, or select what to keep by content but rely on additional supervision. Moreover, even when the relevant frame is kept, an unexpected event, which cannot be predicted from the observed history, is often visible in a small region for only a few frames, so the policy may not attend to it. To address both limitations, we present EM-WAM, a world action model with two complementary memories, which use the video expert's own signals without additional supervision. Specifically, the endogenous memory is driven top-down by the task goal and records how the state changes as the task progresses. It uses a state-refresh score from the gated layers of the video expert to retain informative frames in full and compress the others into a few visual summary tokens. The exogenous memory is driven bottom-up by unexpected events. It stores these events and uses them to modulate the action expert, even after they are no longer visible. To evaluate how a policy maintains and updates its memory, we introduce RMBench-Dynamic, a benchmark of eight dual-arm manipulation tasks with unexpected events. Experiments show that EM-WAM achieves state-of-the-art performance on both RMBench (81.7%) and RMBench-Dynamic (58.8%), and succeeds in 57 of 60 real-robot trials.",
+      "summary": "本文提出EM-WAM，一种带有内源记忆和外源记忆两个互补记忆机制的世界动作模型，并使用视频专家自身信号而非额外监督来实现记忆选择与更新，同时引入RMBench-Dynamic基准，包含八项带意外事件的双臂操作任务。据公开材料，该工作在RMBench上报告81.7%、在RMBench-Dynamic上报告58.8%的性能，并在真实机器人试验中60次成功57次；但这些数字来自原文报告，尚未经独立验证，且其适用性可能受基准任务和实验条件限制。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2611.35690",
+      "authors": [
+        "Zerui Gong",
+        "Marina Barannikov",
+        "Zhonghua Wu",
+        "Shanshan Lu",
+        "Junjie Gao",
+        "Zhe Yang",
+        "Jinglin He",
+        "Quanzhou Li",
+        "Weijie Qiao",
+        "Qinyue Li",
+        "Qingyi Tao",
+        "Chen Change Loy"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:e09a09615a9a79995ffd756fcf67aa3f",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：benchmark。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:e09a09615a9a79995ffd756fcf67aa3f"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:e09a09615a9a79995ffd756fcf67aa3f"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8581,
+      "topic_cache_token": "12fa62f628914fc6fcf1eebacbdc68355346b1940a8f20da7a36bc02da1cc396",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2611.35690",
+        "sha256": "c04d4ec870f9e40011b1e8af4371e70629d32e74c847ce6a4e0ad661bbf6ebf0",
+        "chars": 12000
+      }
+    },
+    {
       "id": "f392921bd78bb97ac3e41f42",
       "url": "https://arxiv.org/abs/2611.34944",
       "title": "AnyCam: Anything Can Represent Camera for Video Generation",
@@ -7677,8 +7896,8 @@
       "summary": "本文提出并实现了一个联合超胞内禀环境优化（COSINE）与准幺正展开的理论和计算框架，用于在存在原子和纳米尺度关联无序的固体中计算磁振子谱函数。该框架可用于结合自旋信息机器学习势，预测缺陷或无序引起的磁振子谱模糊及自旋刚度等宏观性质；其准确性与可推广性受限于所依赖的训练势和近似处理，原文未给出经独立验证的性能数字。",
       "summary_kind": "ai_summary",
       "authors": [
-        "A. Moorhouse",
-        "J. Barker",
+        "Alex Moorhouse",
+        "Joseph Barker",
         "Michele Simoncelli"
       ],
       "topic_labels": [
@@ -7740,7 +7959,7 @@
       "excerpt": "We propose a background independent quantization of vacuum general relativity on four dimensional Lorentzian spacetimes. Starting from first order gravity, we solve the gravitational constraints on intersecting null cones of a bulk subregion and obtain the reduced phase space at finite $G_N$. We promote its canonical Poisson brackets to commutation relations and use deformations of the reduced action to define an algebra of observables. Equipped with this, we use Gaussian wavefunctions of canonical pairs to construct a nonperturbative Hilbert space representation, for which this algebra generates a type I factor. By composing amplitudes between states prepared on null cones, we then obtain a Lorentzian path integral in which each sum over intermediate states converges absolutely. As a check, we compute the amplitude for graviton pair creation and annihilation on a null cone nonperturbatively in $G_N$ and find a finite closed form expression, even though expanding first in $G_N$ yields a logarithmic divergence. We next use diffeomorphism invariance of the path integral to show that a macroscopic causal diamond with a given maximum size has a finite dimensional Hilbert space. From the Lorentzian trace we obtain the Bekenstein Hawking entropy for marginally trapped surfaces and calculate its logarithmic correction for large Schwarzschild black holes, recovering at one loop the coefficient Sen obtained through Euclidean methods. We end by deriving the semiclassical Einstein equations to one loop as the low energy limit of this theory.",
       "summary": "本文在四维洛伦兹时空的第一性原理引力框架下，通过求解体子区域交叉零锥上的引力约束得到有限牛顿常数下的约化相空间，并将正则泊松括号提升为对易关系、利用约化作用量的形变定义可观测量代数，进而用正则对的高斯波函数构造非微扰希尔伯特空间表示，并通过组合零锥上制备的态之间的振幅得到中间态求和绝对收敛的洛伦兹路径积分。文中所给材料说明这一框架可用于检验引力子对产生与湮灭振幅、推导宏观因果钻石的有限维希尔伯特空间、得到边缘捕获面的Bekenstein-Hawking熵及其对数修正，以及在一圈阶导出半经典爱因斯坦方程作为低能极限；但所述内容基于摘要性公开材料，未阅读完整全文，相关性能与结论仍需以原文验证。",
       "summary_kind": "ai_summary",
-      "alpha_rank": 2,
+      "alpha_rank": 4,
       "authors": [
         "Venkatesa Chandrasekaran"
       ],
@@ -8744,7 +8963,7 @@
       "summary_kind": "ai_summary",
       "authors": [
         "Ryuji Yamaguchi",
-        "M. Matsuo"
+        "Miyuki Matsuo"
       ],
       "topic_labels": [
         {
@@ -11855,7 +12074,7 @@
       "topic_cache_token": "0f12d768dcefe81ba022ee4641aba736b3dc95857f293d91457003a7015e371c",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical",
-      "alpha_rank": 3
+      "alpha_rank": 2
     },
     {
       "id": "77aa4e08ec8bd2d64428a459",
@@ -14815,7 +15034,7 @@
       "excerpt": "Large language models increasingly work as teams of agents, and a team is expected to solve problems beyond the reach of any single member. Most evaluations credit a team for outperforming a single agent, without accounting for the additional computation: a team may consume many times the tokens of one agent, and a plain vote over independent answers already explains most of the reported gain. Two questions therefore remain open: When does interaction itself make a group smarter, and can a group improve its next generation by learning from its own work? We answer both with the equal-budget ladder, which grades a group against independent agents at three levels: outperforming a single agent, a compute-matched majority vote, and compute-matched pass@n. On this ladder we define Recursive Collective Intelligence (RCI) as a group whose own output, without a teacher or external labels, makes its next generation smarter at equal cost. Three findings follow. First, interaction improves collective intelligence when it moves information across agents: forwarding split facts lifts groups above pass@n at three model scales, by about a third at 27B. Second, organization emerges spontaneously: identical 27B agents form hubs and improve accuracy by 18 percentage points; encoding their organization in a prompt enables them to reach level 3 at less than half the token budget in a descriptive comparison. Third, groups recursively improve themselves: Two label-free generations progressively climb the ladder, the second 9B generation surpassing both pass@$n$ and a control trained on base-model turns; on PlanBench, HiddenBench and Hanabi, each generation outperforms its predecessor on unseen problems for four to six generations. A group therefore outperforms its members when it forwards useful information more efficiently than it spends tokens on coordination, and learns to do so from its own work.",
       "summary": "本文提出等预算阶梯评测框架，用于在多智能体大语言模型系统中比较团队与独立智能体，并定义递归集体智能为无需教师或外部标签、由自身输出使下一代在同等成本下更强的群体。该框架可用于区分交互本身带来的增益与单纯增加计算量带来的增益，但原文报告的具体提升幅度均为特定模型与任务下的实验结果，不宜直接外推为普遍性能结论。",
       "summary_kind": "ai_summary",
-      "alpha_rank": 4,
+      "alpha_rank": 3,
       "authors": [
         "Lixuan He",
         "Shengqu Cai",
@@ -18090,6 +18309,154 @@
       "topic_backend": "lexical"
     },
     {
+      "id": "3b02edb6dd0aac8c13ae926c",
+      "url": "https://arxiv.org/abs/2611.29912",
+      "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents"
+      ],
+      "published_at": "2026-11-24T00:00:00+00:00",
+      "first_seen": "2026-11-30T03:03:19.439608+00:00",
+      "excerpt": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or image--text records. However, dense scene-graph representations impose substantial reasoning and context overhead on multimodal large language models, while image--text records cannot be directly converted into executable geometric routes. To address these limitations, we propose SuperNav-1.5, an agentic navigation system equipped with a structured spatial memory constructed by the agent. The memory consists of an area-segmented occupancy map annotated with agent-maintained, map-grounded memory nodes. This map guides the agent toward unvisited areas and provides executable routes to known locations. For multi-session navigation, we introduce agent-guided relocalization, whereby the agent infers an area prior from current observations and stored memory records to constrain geometric matching and localize the robot within the stored map. Together, these designs enable efficient navigation across session and successive object goals. Experiments show that our method outperforms baselines on single-object, multi-object, and demand-driven navigation benchmarks, with particularly strong gains in path efficiency. Multi-session evaluation demonstrates that the constructed memory can be reused, while deployment on a real quadruped robot further shows the system's applicability. Project Page: https://zju3dv.github.io/SuperNav-1.5/",
+      "summary": "本文提出SuperNav-1.5，一种智能体导航系统，构建由区域分割占据地图和智能体维护的地图锚定记忆节点组成的结构化空间记忆，并引入智能体引导的重定位，以支持跨会话和连续目标的高效导航。据摘要，所建记忆可在多会话中复用，系统已在真实四足机器人上部署以展示适用性；摘要还报告在单目标、多目标及需求驱动导航基准上优于基线，但提供的公开材料有限，未给出对各任务性能的独立验证或完整全文细节，具体适用条件需依据原文进一步确认。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2611.29912",
+      "authors": [
+        "Jiarui Guo",
+        "Jinkai Zhang",
+        "Yuanhong Yu",
+        "Yongchen Zai",
+        "Futang Zhu",
+        "Ruizhen Hu",
+        "Sida Peng",
+        "Xiaowei Zhou"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：evaluation。"
+        },
+        {
+          "id": "zotero:d680e95392def25285a997e886e86a05",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：reasoning。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:d680e95392def25285a997e886e86a05"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:d680e95392def25285a997e886e86a05"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8121,
+      "topic_cache_token": "c89aec732551ee64123f0cef9ef8bac8e23fb85b4fbe7a008a478dd288687ba2",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2611.29912",
+        "sha256": "b37737e47411a3c8c7a885ff895860d5846e408675c1c403608906e109037172",
+        "chars": 12000
+      }
+    },
+    {
+      "id": "fb178d6f0b7ce17c9c34ee5d",
+      "url": "https://arxiv.org/abs/2611.31740",
+      "title": "LeanWAM: Learning Latent World Action Models from Frozen Video Models",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "tools"
+      ],
+      "published_at": "2026-11-24T00:00:00+00:00",
+      "first_seen": "2026-11-30T03:03:19.439608+00:00",
+      "excerpt": "World action models (WAMs) typically adapt large pretrained video generators to jointly predict future observations and robot actions, incurring substantial training and deployment costs. However, it remains unclear which future representations a policy actually needs and how compactly they can be represented. Our probing study shows that complementary future representations can be compressed into a few tokens while retaining most of their action-decoding performance. Motivated by this finding, we introduce LeanWAM, a latent WAM that transfers video priors from a frozen video generator to a lightweight policy via two-stage training. In the first stage, a Future Extractor compresses observed transitions into 32 predictive tokens. These tokens condition the frozen generator and are jointly shaped by action, RGB, semantic, and geometric supervision, while a compact readout of the generator's hidden states supplies complementary world tokens. The second stage distills both representations into the policy, which learns to predict them from current observations while generating actions. With 1.4B parameters and no large-scale embodied pretraining, LeanWAM outperforms strong vision-language-action (VLA) and WAM baselines on LIBERO, LIBERO-Plus, and RoboTwin~2.0. It predicts an action chunk in 25.1\\,ms on an A100 GPU, 12.3--41.5times faster than representative WAMs. These results demonstrate that compact predictive supervision can transfer video priors to robust and efficient control.",
+      "summary": "本文提出LeanWAM，通过两阶段训练将冻结视频生成器的先验经32个预测token和世界token蒸馏到轻量策略中，并在LIBERO、LIBERO-Plus和RoboTwin 2.0上优于所比较的VLA与WAM基线，在A100上预测一个动作块耗时25.1毫秒。该工作为科研人员提供了一种无需更新或部署视频生成器、也无需大规模具身预训练即可利用视频先验的紧凑预测监督思路；但所给材料仅为公开摘要与节选，相关性能与对比结论尚未经独立验证，且探针研究基于LIBERO演示，向其他平台和任务的泛化性原文未明确。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2611.31740",
+      "authors": [
+        "Shaolong Li",
+        "Hongze Fu",
+        "Joyce Chai",
+        "Yinpei Dai"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：learning、training。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87"
+      ],
+      "topic_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8811,
+      "topic_cache_token": "3e24b115eafe28d47998ed3ed3ee21308ff20a59deabf2a0ae19c748e90d9ad3",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2611.31740",
+        "sha256": "c89da322a3bbab5d76e401fdc49d891554b8b0f21d1c84b17e0f363a179fe23a",
+        "chars": 12000
+      }
+    },
+    {
       "id": "b0689cf87ab570a441c88635",
       "url": "https://openai.com/index/introducing-shirudo",
       "title": "OpenAI and Cisco introduce Shirudo",
@@ -18876,13 +19243,13 @@
       "authors": [
         "Xiang Meng",
         "Shuhei Shinzato",
-        "Zhi-Qiang Zhao",
-        "Lin-Feng Yu",
+        "Zhiqiang Zhao",
+        "Linfeng Yu",
         "Jian Guo",
-        "Liang-Li Chu",
-        "K. Ouyang",
-        "S. Ogata",
-        "Zhu-Hua Zhang"
+        "Liangli Chu",
+        "Kepeng Ouyang",
+        "Shigenobu Ogata",
+        "Zhuhua Zhang"
       ],
       "topic_labels": [
         {
@@ -19224,7 +19591,7 @@
       "summary_kind": "upstream_tldr",
       "authors": [
         "Harry Sevi",
-        "J. Laulainen"
+        "Joonatan E. M. Laulainen"
       ],
       "topic_labels": [
         {
@@ -22877,7 +23244,10 @@
       "excerpt": "",
       "summary": "",
       "summary_kind": "source_excerpt",
-      "authors": [],
+      "authors": [
+        "Amrutdyuti Swamy",
+        "Pabitra Choudhury"
+      ],
       "journal_id": "acta-materialia",
       "journal_title": "Acta Materialia",
       "journal_issns": [
@@ -22955,9 +23325,9 @@
       "summary_kind": "upstream_tldr",
       "authors": [
         "Chaiyawat Kaewmeechai",
-        "L. Slocombe",
-        "A. Manche",
-        "D. Scanlon"
+        "Louie Slocombe",
+        "Alexis G. Manche",
+        "David O. Scanlon"
       ],
       "topic_labels": [
         {
@@ -44513,6 +44883,91 @@
       "topic_backend": "lexical"
     },
     {
+      "id": "789ec16137d7b44128ab9aad",
+      "url": "https://arxiv.org/abs/2611.24578",
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "tools"
+      ],
+      "published_at": "2026-11-18T00:00:00+00:00",
+      "first_seen": "2026-11-30T03:03:19.439608+00:00",
+      "excerpt": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance. To address these challenges, we propose BaseRSI, a new paradigm of Recursive Harness Internalization: the base model improves its harness, then writes what the harness adds into its own weights through training-free edits, round after round on its own responses. To support this paradigm, we introduce ReGap, a mechanism that supervises every transformer block with the high-dimensional activation difference that the harness makes at that block alone, and updates the block's weights along this signal in a low-dimensional subspace. Building on this mechanism, we further propose ReKey, an algorithm that writes this signal by regression into a few key-value neurons of every block, and measures the site and strength of each edit on the model's own responses. Moreover, the base model fills every role of this recursion with forward passes alone, and its edits, written at different sites, compose in one checkpoint without refitting. Experimental results on ten visual reasoning benchmarks show that BaseRSI consistently improves a base vision-language model both in distribution and on held-out benchmarks. Our code is available at https://github.com/beita6969/BaseRSI.",
+      "summary": "BaseRSI通过免训练编辑将候选harness条目逐轮写入基础视觉语言模型自身权重，并配套ReGap与ReKey机制在无需全量重训的前提下完成多轮递归自改进。在自建实验与十个视觉推理基准上，该方法被报告能在同分布与留出设定上持续提升基础模型，但这些结论来自公开材料所述结果，且其增益、泛化性与可迁移性仍需外部独立验证。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2611.24578",
+      "authors": [
+        "Mingda Zhang",
+        "Yuanhao Dong",
+        "Qiang Huang",
+        "Rui Qian",
+        "Yanjin Li",
+        "Zhenyu Liu",
+        "Xiao Huang",
+        "Zihao Yang",
+        "Jian Wang",
+        "Pinjia He",
+        "Xiaoying Tang"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：training。"
+        },
+        {
+          "id": "zotero:6cf6e73aa2ca09bd99cf9796065670d8",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：regression。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:6cf6e73aa2ca09bd99cf9796065670d8"
+      ],
+      "topic_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:6cf6e73aa2ca09bd99cf9796065670d8",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8808,
+      "topic_cache_token": "21202f4de985d1061bdee954450220cc5648da71e2d780e21bf65c416cac7a7d",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2611.24578",
+        "sha256": "537926b51aaa9c90fe871b83f0575d8d724425ba26dfd46a7ccd7ab17ebc776e",
+        "chars": 12000
+      }
+    },
+    {
       "id": "d7d94e690de8db065963f332",
       "url": "https://arxiv.org/abs/2611.23219",
       "title": "Do LLM Agents Still Need to Be Told How to Self-Improve?",
@@ -52873,7 +53328,7 @@
       "doi": "10.1016/j.actamat.2026.122944",
       "published_online_at": null,
       "published_print_at": null,
-      "indexed_at": "2026-11-28T10:10:51+00:00",
+      "indexed_at": "2026-11-29T20:05:47+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -74752,7 +75207,8 @@
       "topic_coverage": 0.4545,
       "topic_cache_token": "fcf8830823c25e12fb24b8449e34b1daa00df23a2a24201d7582d25067c41956",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "topic_history": []
     },
     {
       "id": "aa0496647cfa3e69d8a64d85",
@@ -102691,7 +103147,7 @@
       "doi": "10.1016/j.matt.2026.103000",
       "published_online_at": null,
       "published_print_at": null,
-      "indexed_at": "2026-11-22T03:52:24+00:00",
+      "indexed_at": "2026-11-29T09:34:50+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -129157,7 +129613,7 @@
       "doi": "10.1038/s41467-026-78306-1",
       "published_online_at": "2026-10-30T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-30T11:30:43+00:00",
+      "indexed_at": "2026-11-30T00:05:00+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -129237,7 +129693,7 @@
       "doi": "10.1038/s41467-026-78848-4",
       "published_online_at": "2026-10-30T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-30T13:41:33+00:00",
+      "indexed_at": "2026-11-30T01:05:32+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -129398,7 +129854,7 @@
       "doi": "10.1038/s41467-026-78739-8",
       "published_online_at": "2026-10-30T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-30T14:33:28+00:00",
+      "indexed_at": "2026-11-30T00:05:25+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -129480,7 +129936,7 @@
       "doi": "10.1038/s41467-026-79166-5",
       "published_online_at": "2026-10-30T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-30T12:34:26+00:00",
+      "indexed_at": "2026-11-30T00:05:06+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -129559,7 +130015,7 @@
       "doi": "10.1038/s41467-026-79016-4",
       "published_online_at": "2026-10-30T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-30T13:41:59+00:00",
+      "indexed_at": "2026-11-30T00:05:05+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -129648,7 +130104,7 @@
       "doi": "10.1038/s41467-026-79035-1",
       "published_online_at": "2026-10-30T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-30T16:32:11+00:00",
+      "indexed_at": "2026-11-30T00:05:27+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -129730,7 +130186,7 @@
       "doi": "10.1038/s41467-026-78822-0",
       "published_online_at": "2026-10-30T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-30T11:33:54+00:00",
+      "indexed_at": "2026-11-30T01:05:34+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -129815,7 +130271,7 @@
       "doi": "10.1038/s41467-026-79172-7",
       "published_online_at": "2026-10-30T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-30T14:33:09+00:00",
+      "indexed_at": "2026-11-30T00:05:25+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -129898,7 +130354,7 @@
       "doi": "10.1038/s41467-026-78973-0",
       "published_online_at": "2026-10-30T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-30T11:30:37+00:00",
+      "indexed_at": "2026-11-30T01:05:35+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -130058,7 +130514,7 @@
       "doi": "10.1038/s41467-026-78825-x",
       "published_online_at": "2026-10-30T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-30T14:30:57+00:00",
+      "indexed_at": "2026-11-30T01:05:35+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -130310,7 +130766,7 @@
       "doi": "10.1038/s41467-026-78925-8",
       "published_online_at": "2026-10-30T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-30T05:31:07+00:00",
+      "indexed_at": "2026-11-30T01:05:33+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -130471,7 +130927,7 @@
       "doi": "10.1038/s41467-026-78530-9",
       "published_online_at": "2026-10-30T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-30T05:31:31+00:00",
+      "indexed_at": "2026-11-30T00:04:56+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -130560,7 +131016,7 @@
       "doi": "10.1038/s41467-026-79186-1",
       "published_online_at": "2026-10-30T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-30T17:30:56+00:00",
+      "indexed_at": "2026-11-30T00:05:25+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -130797,7 +131253,7 @@
       "doi": "10.1038/s41467-026-78860-8",
       "published_online_at": "2026-10-30T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-30T14:32:58+00:00",
+      "indexed_at": "2026-11-30T01:05:33+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -185492,7 +185948,7 @@
       "doi": "10.1038/s41467-026-78833-x",
       "published_online_at": "2026-10-19T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-19T05:39:34+00:00",
+      "indexed_at": "2026-11-30T01:05:31+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -191304,7 +191760,7 @@
       "doi": "10.1038/s41467-026-78837-7",
       "published_online_at": "2026-10-17T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-17T20:46:40+00:00",
+      "indexed_at": "2026-11-30T01:05:34+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -223898,7 +224354,7 @@
       "doi": "10.1038/s41467-026-78071-1",
       "published_online_at": "2026-10-12T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-10-12T17:47:10+00:00",
+      "indexed_at": "2026-11-30T01:05:31+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -259934,7 +260390,7 @@
       "doi": "10.1038/s41467-026-78250-0",
       "published_online_at": "2026-10-05T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-11-25T00:06:06+00:00",
+      "indexed_at": "2026-11-29T05:17:54+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -275027,7 +275483,7 @@
       "doi": "10.1038/s41586-026-11078-2",
       "published_online_at": "2026-09-30T00:00:00+00:00",
       "published_print_at": "2026-11-19T00:00:00+00:00",
-      "indexed_at": "2026-11-24T02:28:26+00:00",
+      "indexed_at": "2026-11-29T07:37:22+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -283479,7 +283935,7 @@
       "doi": "10.1038/s41563-026-02749-6",
       "published_online_at": "2026-09-25T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-11-21T02:49:27+00:00",
+      "indexed_at": "2026-11-29T04:49:07+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -311935,17 +312391,27 @@
       "excerpt": "",
       "summary": "",
       "summary_kind": "source_excerpt",
-      "authors": [],
+      "authors": [
+        "Xinliu Tan",
+        "Mengshuo Xu",
+        "Lei Yang",
+        "Xuanang Shen",
+        "Zheng Shu",
+        "Yuankui Leng",
+        "Zhangsheng Shi",
+        "Xiaolin Huang",
+        "Yonghua Xiong"
+      ],
       "journal_id": "matter",
       "journal_title": "Matter",
       "journal_issns": [
         "2590-2385"
       ],
       "publisher": "Cell Press",
-      "doi": null,
+      "doi": "10.1016/j.matt.2026.103006",
       "published_online_at": null,
       "published_print_at": null,
-      "indexed_at": null,
+      "indexed_at": "2026-11-29T06:39:33+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -311978,7 +312444,7 @@
       ],
       "topic_method": "public_coarse_v1",
       "topic_coverage": 0.4615,
-      "topic_cache_token": "687880d7726749f9846eecf448dfa6172d75ff0e9525e6a435144d991460459a",
+      "topic_cache_token": "b0c51a1bf278209fe96916cf0bdec0625d025f4d8a0c67f17ca155459b123ed8",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical",
       "topic_history": []
@@ -370140,6 +370606,100 @@
       "topic_backend": "lexical"
     },
     {
+      "id": "806f40a694342484451fabd6",
+      "url": "https://arxiv.org/abs/2510.02125",
+      "title": "Distinguishing Performance From Competence in Evaluations of Humanlike Abstract Reasoning",
+      "source_ids": [
+        "alphaxiv"
+      ],
+      "source_names": [
+        "alphaXiv Hot"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "tools"
+      ],
+      "published_at": "2025-10-02T15:35:10+00:00",
+      "first_seen": "2026-11-30T03:03:19.439608+00:00",
+      "excerpt": "AI reasoning models have exceeded human performance on the ARC-AGI-1 benchmark, but does that mean state-of-the-art models have the underlying competence (humanlike abstract reasoning) that the benchmark was designed to test? Here we investigate the abstraction abilities of AI models using the closely related but simpler ConceptARC benchmark. Our evaluations vary input modality (textual vs. visual), use of external Python tools, and reasoning effort. Beyond output accuracy, we evaluate the natural-language rules that models generate to explain their solutions, enabling us to assess whether models recognize the abstractions that ConceptARC was designed to elicit. We show that the best models' rules are frequently based on less abstract, more domain-specific concepts, capturing intended abstractions considerably less often than humans. In the visual modality, AI models' output accuracy drops sharply; however, our rule-level analysis reveals that a substantial share of their rules capture intended abstractions, even as the models struggle to apply these concepts to generate correct solutions. In short, we show that using performance (accuracy) alone can substantially overestimate AI competence in textual modalities while underestimating it in visual modalities, an illustration of the risk of mistaking performance for competence.",
+      "summary": "本文在ConceptARC基准上评估了三个推理模型与人类在文本和视觉模态、不同推理投入及是否使用Python工具条件下的抽象推理表现，并通过分析模型生成的自然语言规则是否捕捉预期抽象来区分性能与能力。该研究提示仅凭输出准确率可能高估文本模态下的抽象推理能力或低估视觉模态下的能力，但其限制包括仅测试单一基准和部分推理投入，且评估模型规则与人类概念的一致性需要一定判断。",
+      "summary_kind": "ai_summary",
+      "alpha_rank": 5,
+      "authors": [
+        "Claas Beger",
+        "Ryan Yi",
+        "Shuhao Fu",
+        "Kaleda Denton",
+        "Arseny Moskvichev",
+        "Sarah W. Tsai",
+        "Sivasankaran Rajamanickam",
+        "Melanie Mitchell"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:cbe25e69baacf9dbe849320b1f3aa4a1",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：analysis。"
+        },
+        {
+          "id": "zotero:d680e95392def25285a997e886e86a05",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：reasoning。"
+        },
+        {
+          "id": "zotero:e09a09615a9a79995ffd756fcf67aa3f",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：benchmark。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1",
+        "zotero:d680e95392def25285a997e886e86a05",
+        "zotero:e09a09615a9a79995ffd756fcf67aa3f"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1",
+        "zotero:d680e95392def25285a997e886e86a05",
+        "zotero:e09a09615a9a79995ffd756fcf67aa3f"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.9043,
+      "topic_cache_token": "93bd7a5833aea4886a710ad43ee1489dc8cace54c5739f172122571d9d654b2e",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2510.02125",
+        "sha256": "94ff184fd04755941b23dbc361f03aaaa1caf26f3dbbd4c3852b1432d057d0e7",
+        "chars": 12000
+      }
+    },
+    {
       "id": "0f8d38945588a809643565a7",
       "url": "https://arxiv.org/abs/2508.01415",
       "title": "RoboMemory: A Brain-inspired Multi-memory Agentic Framework for Interactive Environmental Learning in Physical Embodied Systems",
@@ -371096,12 +371656,12 @@
     "identity_key_id": "67e56da94050471e13ed5cd3e815bb5b",
     "version": "7b59d2f834f8c7e4f6289646fcb89f5ac5fb7ea234d008cf9fb4068946ea6d44",
     "status": "ok",
-    "last_success": "2026-11-29T03:55:39.526500+00:00",
+    "last_success": "2026-11-30T03:03:19.439608+00:00",
     "method": "Local private evidence; public definitions; independent facets",
     "definition_version": "catalog-v2.1",
     "classification": {
       "status": "ok",
-      "classified": 4,
+      "classified": 8,
       "unclassified": 0,
       "algorithm": "faceted-local-v2.5.1",
       "calibration_status": "pending_human_gold",
@@ -371222,16 +371782,16 @@
       "id": "alphaxiv",
       "name": "alphaXiv Hot",
       "url": "https://api.alphaxiv.org/mcp/v1",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
-      "count": 10
+      "count": 7
     },
     {
       "id": "anthropic-engineering",
       "name": "Claude Code / Engineering",
       "url": "https://www.anthropic.com/engineering",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
       "last_success": "2026-10-20T02:03:53.178022+00:00",
       "status": "error",
       "count": 0,
@@ -371242,8 +371802,8 @@
       "id": "anthropic-news",
       "name": "Anthropic",
       "url": "https://www.anthropic.com/news",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 4
     },
@@ -371251,8 +371811,8 @@
       "id": "arxiv-ai4s",
       "name": "arXiv / AI4S",
       "url": "https://arxiv.org/",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 12
     },
@@ -371260,8 +371820,8 @@
       "id": "cuspai",
       "name": "CuspAI",
       "url": "https://cusp.ai/blog/rss.xml",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 2
     },
@@ -371269,8 +371829,8 @@
       "id": "deep-principle",
       "name": "深度原理 Deep Principle",
       "url": "https://blog.deepprinciple.com/rss/",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 1
     },
@@ -371278,8 +371838,8 @@
       "id": "deepmind",
       "name": "Google DeepMind",
       "url": "https://deepmind.google/blog/rss.xml",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 12
     },
@@ -371287,8 +371847,8 @@
       "id": "deepseek-models",
       "name": "DeepSeek 模型发布",
       "url": "https://huggingface.co/deepseek-ai",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 0
     },
@@ -371296,8 +371856,8 @@
       "id": "entalpic",
       "name": "Entalpic",
       "url": "https://entalpic.ai/feed/",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 1
     },
@@ -371305,8 +371865,8 @@
       "id": "hf-daily",
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/papers",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 12
     },
@@ -371314,8 +371874,8 @@
       "id": "isomorphic",
       "name": "Isomorphic Labs",
       "url": "https://www.isomorphiclabs.com/news",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 2
     },
@@ -371327,14 +371887,14 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
-      "count": 245,
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
+      "count": 244,
       "counters": {
         "relevant": 4,
-        "pending": 241,
+        "pending": 240,
         "excluded": 3,
-        "fetched": 277,
+        "fetched": 278,
         "abstracts_recovered": 0
       },
       "errors": []
@@ -371347,14 +371907,14 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "count": 105,
       "counters": {
         "relevant": 13,
         "pending": 92,
-        "excluded": 325,
-        "fetched": 229,
+        "excluded": 313,
+        "fetched": 230,
         "abstracts_recovered": 0
       },
       "errors": []
@@ -371367,14 +371927,14 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
-      "count": 219,
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
+      "count": 216,
       "counters": {
-        "relevant": 35,
-        "pending": 184,
-        "excluded": 1651,
-        "fetched": 966,
+        "relevant": 34,
+        "pending": 182,
+        "excluded": 1624,
+        "fetched": 968,
         "abstracts_recovered": 0
       },
       "errors": []
@@ -371386,18 +371946,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "ok",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
+      "status": "partial",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
       "last_success": "2026-11-29T03:55:39.526500+00:00",
-      "count": 194,
+      "count": 193,
       "counters": {
         "relevant": 18,
-        "pending": 176,
-        "excluded": 921,
-        "fetched": 598,
+        "pending": 175,
+        "excluded": 905,
+        "fetched": 549,
         "abstracts_recovered": 0
       },
-      "errors": []
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
     },
     {
       "id": "journal-matter",
@@ -371407,14 +371969,14 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "count": 115,
       "counters": {
         "relevant": 1,
         "pending": 114,
         "excluded": 2,
-        "fetched": 139,
+        "fetched": 141,
         "abstracts_recovered": 0
       },
       "errors": []
@@ -371427,14 +371989,14 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "count": 69,
       "counters": {
         "relevant": 1,
         "pending": 68,
-        "excluded": 900,
-        "fetched": 169,
+        "excluded": 897,
+        "fetched": 173,
         "abstracts_recovered": 0
       },
       "errors": []
@@ -371447,13 +372009,13 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
       "last_success": "2026-11-09T02:57:46.342559+00:00",
-      "count": 1128,
+      "count": 1101,
       "counters": {
-        "relevant": 12,
-        "pending": 1116,
-        "excluded": 1212,
+        "relevant": 11,
+        "pending": 1090,
+        "excluded": 1201,
         "fetched": 1008,
         "abstracts_recovered": 0
       },
@@ -371469,8 +372031,8 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "count": 17,
       "counters": {
         "relevant": 3,
@@ -371489,8 +372051,8 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "count": 7,
       "counters": {
         "relevant": 1,
@@ -371509,14 +372071,14 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
-      "count": 24,
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
+      "count": 23,
       "counters": {
         "relevant": 1,
-        "pending": 23,
+        "pending": 22,
         "excluded": 48,
-        "fetched": 11,
+        "fetched": 12,
         "abstracts_recovered": 0
       },
       "errors": []
@@ -371529,14 +372091,14 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "count": 170,
       "counters": {
         "relevant": 2,
         "pending": 168,
         "excluded": 261,
-        "fetched": 92,
+        "fetched": 94,
         "abstracts_recovered": 0
       },
       "errors": []
@@ -371549,14 +372111,14 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "count": 32,
       "counters": {
         "relevant": 3,
         "pending": 29,
         "excluded": 899,
-        "fetched": 154,
+        "fetched": 156,
         "abstracts_recovered": 0
       },
       "errors": []
@@ -371565,8 +372127,8 @@
       "id": "kairos-materials",
       "name": "开物纪 Kairos Materials",
       "url": "https://www.kairosmaterials.com/news/",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 3
     },
@@ -371574,8 +372136,8 @@
       "id": "kimi-models",
       "name": "Kimi 模型发布",
       "url": "https://huggingface.co/moonshotai",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 1
     },
@@ -371583,8 +372145,8 @@
       "id": "matlantis",
       "name": "Matlantis",
       "url": "https://matlantis.com/ja/resources/blog/feed/",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 5
     },
@@ -371592,8 +372154,8 @@
       "id": "openai",
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 12
     },
@@ -371601,8 +372163,8 @@
       "id": "periodic-labs",
       "name": "Periodic Labs",
       "url": "https://periodic.com/news",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 2
     },
@@ -371610,8 +372172,8 @@
       "id": "qwen-models",
       "name": "Qwen 模型发布",
       "url": "https://huggingface.co/Qwen",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 0
     },
@@ -371619,8 +372181,8 @@
       "id": "radical-ai",
       "name": "Radical AI",
       "url": "https://www.radical-ai.com/news",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 5
     },
@@ -371628,8 +372190,8 @@
       "id": "recursion",
       "name": "Recursion",
       "url": "https://www.recursion.com/blogs",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:03:19.439608+00:00",
       "status": "ok",
       "count": 0
     },
@@ -371637,31 +372199,33 @@
       "id": "semantic-scholar",
       "name": "Semantic Scholar",
       "url": "https://www.semanticscholar.org/",
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
       "last_success": "2026-11-29T03:55:39.526500+00:00",
-      "status": "ok",
-      "count": 12
+      "status": "error",
+      "count": 0,
+      "message": "采集失败，保留上次结果",
+      "error_type": "HTTPError"
     },
     {
       "id": "zotero",
       "name": "Zotero 为你推荐",
       "status": "ok",
       "count": 0,
-      "last_attempt": "2026-11-29T03:55:39.526500+00:00",
-      "last_success": "2026-11-29T02:44:36.974028+00:00",
-      "run_id": "46217143129",
+      "last_attempt": "2026-11-30T03:03:19.439608+00:00",
+      "last_success": "2026-11-30T03:02:25.823006+00:00",
+      "run_id": "46344449409",
       "url": "https://github.com/Grenzlinie/ai4s-hot/actions/workflows/main.yml"
     }
   ],
   "summaries": {
     "status": "ok",
-    "generated": 1,
+    "generated": 7,
     "failed": 0,
     "model": "deepseek/deepseek-v4.1-flash",
     "enrichment": {
       "status": "partial",
-      "attempted": 2,
-      "public_html": 1,
+      "attempted": 8,
+      "public_html": 7,
       "bohr_graph": 0,
       "fallback": 1,
       "bohr_calls": 0
