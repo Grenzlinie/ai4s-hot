@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T12:28:20.395104+00:00",
+  "generated_at": "2026-12-13T09:23:09.218013+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
     {
-      "id": "179c0ef68d831ee326e030b6",
-      "url": "https://doi.org/10.1002/aenm.71950",
-      "title": "Crystal-Facet-Induced Spin Rearrangement Facilitating Bidirectional Catalysis of Polysulfides in Lithium-Sulfur Batteries",
+      "id": "d8c3f8fcc9a8472e655f5f32",
+      "url": "https://doi.org/10.1016/j.actamat.2026.123040",
+      "title": "Machine learning identifies microstructural features predicting crack nucleation in a near-α titanium alloy under dwell-fatigue loading",
       "source_ids": [
-        "journal-advanced-energy-materials"
+        "journal-acta-materialia"
       ],
       "source_names": [
-        "Advanced Energy Materials"
+        "Acta Materialia"
       ],
       "group": "science",
       "groups": [
@@ -21,25 +21,123 @@
       "tags": [
         "materials"
       ],
-      "published_at": "2026-12-12T05:02:34+00:00",
-      "first_seen": "2026-12-12T11:39:21.277533+00:00",
+      "published_at": null,
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
       "excerpt": "",
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Chao He, Wenxiu He, Fanyan Zeng, Zijun Xiao, Lujia Zhang, Meilan Xie, Zhen Hong, Dui Ma, Shenglian Luo"
+        "Xumeng Cao",
+        "Linglei Zhang",
+        "Binbin Jiang",
+        "Jianke Qiu",
+        "Jiafeng Lei",
+        "Rui Yang",
+        "Kui Du"
       ],
-      "journal_id": "advanced-energy-materials",
-      "journal_title": "Advanced Energy Materials",
+      "journal_id": "acta-materialia",
+      "journal_title": "Acta Materialia",
       "journal_issns": [
-        "1614-6832",
-        "1614-6840"
+        "1359-6454"
       ],
-      "publisher": "Wiley",
-      "doi": "10.1002/aenm.71950",
+      "publisher": "Elsevier",
+      "doi": "10.1016/j.actamat.2026.123040",
       "published_online_at": null,
       "published_print_at": null,
-      "indexed_at": null,
+      "indexed_at": "2026-12-12T23:01:43+00:00",
+      "journal_relevance": {
+        "status": "relevant",
+        "method": "rule-v1",
+        "reason": "ai_method_for_materials_research",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；仅依据公开标题直接命中定义关键词：learning；未使用摘要，需复核。"
+        },
+        {
+          "id": "zotero:84051b1f05b8368766ddc3a2195c2324",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "classified",
+          "public_reason": "仅依据公开标题直接命中定义关键词：alloy；未使用摘要，需复核。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:84051b1f05b8368766ddc3a2195c2324"
+      ],
+      "topic_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:84051b1f05b8368766ddc3a2195c2324",
+        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:materials"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8571,
+      "topic_cache_token": "8f3396562b841be3a163a81ecfea8255b5fe3344374d24faaeea4ae587e41c98",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "bae9e40f9ebe0995c605a33b",
+      "url": "https://doi.org/10.1016/j.actamat.2026.123007",
+      "title": "Grain-boundary strengthening associated with chemical short-range order in a spark-plasma-sintered NbMoTaW alloy",
+      "source_ids": [
+        "journal-acta-materialia"
+      ],
+      "source_names": [
+        "Acta Materialia"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Liyang Wan",
+        "Peng Zhao",
+        "Yi Liu",
+        "Sashank Shivakumar",
+        "Kim Kisslinger",
+        "Toshihiro Aoki",
+        "Runcheng Yue",
+        "Timothy J. Rupert",
+        "Jian Luo",
+        "Huolin L. Xin"
+      ],
+      "journal_id": "acta-materialia",
+      "journal_title": "Acta Materialia",
+      "journal_issns": [
+        "1359-6454"
+      ],
+      "publisher": "Elsevier",
+      "doi": "10.1016/j.actamat.2026.123007",
+      "published_online_at": null,
+      "published_print_at": null,
+      "indexed_at": "2026-12-12T23:01:24+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -48,22 +146,23 @@
       },
       "topic_labels": [
         {
-          "id": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "id": "zotero:84051b1f05b8368766ddc3a2195c2324",
           "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
           "method": "local_lexical_v2",
           "score": 0.54,
           "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "仅定义匹配，暂无参考样本；仅依据公开标题直接命中定义关键词：crystal；未使用摘要，需复核。"
+          "status": "classified",
+          "public_reason": "仅依据公开标题直接命中定义关键词：alloy；未使用摘要，需复核。"
         }
       ],
       "topic_leaf_ids": [
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
+        "zotero:84051b1f05b8368766ddc3a2195c2324"
       ],
       "topic_ids": [
+        "zotero:84051b1f05b8368766ddc3a2195c2324",
         "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
       ],
-      "topic_status": "broad_only",
+      "topic_status": "classified",
       "topic_scope": "research",
       "content_kind": "web:paper",
       "domain_facets": [
@@ -71,20 +170,20 @@
         "web:chemistry"
       ],
       "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.4444,
-      "topic_cache_token": "ffd64235e984e696df2dbc2c82f7e88eefa013b1acc3f09d43bf61dc8dd06a2e",
+      "topic_coverage": 0.8889,
+      "topic_cache_token": "c04cd3681bf1d35e458c8e6144e827e5db4bbdd54b831c2c737b4f10c258f2fe",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical"
     },
     {
-      "id": "7dd642f269a63dc69213fa21",
-      "url": "https://doi.org/10.1002/aenm.71945",
-      "title": "Deciphering the Site-Specific Roles of Dual Additives in Hydrogen-Bonding Assembly and Aggregation Retardation for 20.19% Organic Solar Cells",
+      "id": "47e5ca4d9b0752dc0fd18ca8",
+      "url": "https://doi.org/10.1016/j.actamat.2026.123006",
+      "title": "Origin of alloying effects on hydrogen dissolution behavior in metals: First-principles tailoring of pressure-composition isotherms",
       "source_ids": [
-        "journal-advanced-energy-materials"
+        "journal-acta-materialia"
       ],
       "source_names": [
-        "Advanced Energy Materials"
+        "Acta Materialia"
       ],
       "group": "science",
       "groups": [
@@ -94,25 +193,115 @@
       "tags": [
         "materials"
       ],
-      "published_at": "2026-12-12T05:01:20+00:00",
-      "first_seen": "2026-12-12T11:39:21.277533+00:00",
+      "published_at": null,
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
       "excerpt": "",
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Zhiyan Hu, Bigui Zhou, Jianwen Zeng, Xunbang Wu, Jiahui Xiang, Jiangbin Zhang, Zhiyun Xu, Ming Liu, Yingping Zou"
+        "Akihiro Mitsuhara",
+        "Hiroshi Yukawa",
+        "Hajime Kimizuka"
       ],
-      "journal_id": "advanced-energy-materials",
-      "journal_title": "Advanced Energy Materials",
+      "journal_id": "acta-materialia",
+      "journal_title": "Acta Materialia",
       "journal_issns": [
-        "1614-6832",
-        "1614-6840"
+        "1359-6454"
       ],
-      "publisher": "Wiley",
-      "doi": "10.1002/aenm.71945",
+      "publisher": "Elsevier",
+      "doi": "10.1016/j.actamat.2026.123006",
       "published_online_at": null,
       "published_print_at": null,
-      "indexed_at": null,
+      "indexed_at": "2026-12-12T22:03:53+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:materials"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.8182,
+      "topic_cache_token": "af12eeb4e1437dbd4759e57f187a5ad75fb02823c00c64a5a087d6339fa407b2",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "f8715af34dc0989434f8be30",
+      "url": "https://doi.org/10.1038/s41467-026-79984-7",
+      "title": "Nutritional intervention alleviates impaired ovarian reserve and suppressed mTORC1 signaling caused by Wdr24 deficiency in mice",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Bingying Xu",
+        "Yu Qi",
+        "Shuning Zhuang",
+        "Shuya Liu",
+        "Shuyan Tang",
+        "Hanni Ke",
+        "Chunmei Zhang",
+        "Xin Liang",
+        "Xiaowei Wu",
+        "Xue Jiao",
+        "Shidou Zhao",
+        "Daimin Wei",
+        "Junhao Yan",
+        "Han Zhao",
+        "Yajuan Yang",
+        "Yingying Qin",
+        "Ting Guo",
+        "Zi-jiang Chen"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-79984-7",
+      "published_online_at": "2026-12-13T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-13T05:01:00+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -144,11 +333,587 @@
         "web:general_ai"
       ],
       "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.5833,
-      "topic_cache_token": "1110ad98cdd4dd42ba35c3da455c0fad6f8d415ebed9733a4a3eefa7380e55c4",
+      "topic_coverage": 0.3077,
+      "topic_cache_token": "9a0982471ee4557686fa2db8cfeb4de2d56ed4691b3137ea9a317199ea0ace73",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical",
-      "topic_history": []
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "ab61d7ef3ce4593e21ec1f2e",
+      "url": "https://doi.org/10.1038/s41467-026-80496-7",
+      "title": "Risk-aware optimization reconciles productivity and sustainability in China’s wheat systems",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Huimin Zhuang",
+        "Zhao Zhang",
+        "Jialu Xu",
+        "Liangliang Zhang",
+        "Xinyu Wu",
+        "Zongliang Zhang",
+        "Han Wang",
+        "Jichong Han",
+        "Shaokun Li",
+        "Sichang Li",
+        "Shan Jin",
+        "Fulu Tao"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-80496-7",
+      "published_online_at": "2026-12-13T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-13T05:00:52+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.5,
+      "topic_cache_token": "270eb933dad33bc1565cec1cbc6941fe96bb03e558e567c692f96cd9fe3ad036",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "7d3db29afd3e5c2750819aa8",
+      "url": "https://doi.org/10.1038/s41467-026-80164-w",
+      "title": "Synthesis of Mg4SiO3 and magnesium sub-silicates in exoplanetary interiors",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Yanlei Geng",
+        "Fangfei Li",
+        "Hongsheng Yuan",
+        "Jun Deng",
+        "Konstantin Glazyrin",
+        "Ho-kwang Mao",
+        "Qingyang Hu"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-80164-w",
+      "published_online_at": "2026-12-13T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-13T08:01:00+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.3333,
+      "topic_cache_token": "2f11ed284e24e8b721767199054fc8e1f9aadd52372b5bd7d249989d7713c5ba",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "7bea68648bb2a6b23ffa196f",
+      "url": "https://doi.org/10.1038/s41467-026-80421-y",
+      "title": "Sequential degradation and controlled release of dual genes via CRISPR/Cas12a2 for synergistic tumor therapy",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Junru Li",
+        "Ningning Wang",
+        "Wenzhi Yang",
+        "Yongming Han",
+        "Peipei Zhao",
+        "Shan Cao",
+        "Chenyu Zhang",
+        "Chen Ji",
+        "Yabin Gong",
+        "Fengqin Li",
+        "Peifeng Liu"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-80421-y",
+      "published_online_at": "2026-12-13T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-13T09:01:35+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:biology",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "公开标题或摘要出现此领域的明确术语，仅作领域宽分类；不推断具体体系或研究方法。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:biology"
+      ],
+      "topic_ids": [
+        "public:area:biology",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.7273,
+      "topic_cache_token": "fd294aa3c6e33f8a68e8d3390457a1062a81a5277874aa9978ef77f1f1768a8f",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "704df5e919f2342082055b8c",
+      "url": "https://doi.org/10.1038/s41467-026-80226-z",
+      "title": "Cooperative receptor-ligand recruitment and superselectivity as control parameters in vesicle self-assembly",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Krishnendu Das",
+        "Ramjayakumar Venkatesh",
+        "Anna Mazzetto",
+        "Mark L. Verheijden",
+        "Pascal Jonkheijm",
+        "Anja Blanque",
+        "Alexander Neuhaus",
+        "Tine Curk",
+        "Jurriaan Huskens"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-80226-z",
+      "published_online_at": "2026-12-13T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-13T05:00:24+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.375,
+      "topic_cache_token": "45681a0d1b13e5ad1e76e16b1013c97be50cb1b154ad3cac2a6de21ce9a49039",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "4a04f457b7e6e44cd283e298",
+      "url": "https://doi.org/10.1038/s41467-026-80171-x",
+      "title": "DEC1 is an adult clock regulator that links circadian rhythms to functional β-cell maturation",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Zihan Gao",
+        "Mai Liu",
+        "Ana P. Montalvo Landivar",
+        "Zoe L. Gruskin",
+        "Andrew Leduc",
+        "Yu Xie",
+        "Sam Preza",
+        "Jingyi Du",
+        "Xiaolei Liu",
+        "Victoria Huhn",
+        "Zhihui Cheng",
+        "Christopher Krapp",
+        "Matthew Haemmerle",
+        "Andrea V. Rozo",
+        "Xinyu Wen",
+        "Stephen J. Lee",
+        "Stacy Liang",
+        "Akshaya Biju",
+        "June H. Ahn",
+        "Li Li",
+        "Juerg R. Straubhaar",
+        "Monica M. Cho",
+        "Wei Qin",
+        "Luisa Lopez Monzon",
+        "Chengyang Liu",
+        "Ali Naji",
+        "Rajan Jain",
+        "Nicolai Doliba",
+        "Doris A. Stoffers",
+        "Romina Bevacqua",
+        "Peter Klein",
+        "Nikolai Slavov",
+        "Juan R. Alvarez-Dominguez"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-80171-x",
+      "published_online_at": "2026-12-13T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-13T07:00:56+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.3,
+      "topic_cache_token": "cb8c6504201899de3cbfd8a9179b8a8ebfd33c71851c664e941bac34917e5a6f",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "138d24c2ff9c11662da53c4c",
+      "url": "https://doi.org/10.1038/s41467-026-80553-1",
+      "title": "A fine-grained cortical blueprint for three scene systems in newborns",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Yaelan Jung",
+        "Daniel D. Dilks"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-80553-1",
+      "published_online_at": "2026-12-13T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-13T09:01:45+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.5714,
+      "topic_cache_token": "5087731b1e522d641bf8835a89497315fe48809239589a3566514f81803fc6eb",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "0b1225aea09530e7f79805fa",
+      "url": "https://doi.org/10.1038/s41467-026-80382-2",
+      "title": "Simultaneous degradation of transmembrane and intracellular checkpoint proteins potentiates cancer immunotherapy",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Lei Cao",
+        "Qian-Fang Meng",
+        "Yuanwei Pan",
+        "Yangtao Xu",
+        "Shukun Zhao",
+        "Lang Rao"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-80382-2",
+      "published_online_at": "2026-12-13T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-13T09:01:29+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:biology",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "公开标题或摘要出现此领域的明确术语，仅作领域宽分类；不推断具体体系或研究方法。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:biology"
+      ],
+      "topic_ids": [
+        "public:area:biology",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:life_sciences"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.5556,
+      "topic_cache_token": "bcbbebea31a2dab7e74d6100dec4ff97fd52f9ae6561c6b4f2413353398c5635",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
     },
     {
       "id": "62c3be886932056035cbd2d0",
@@ -228,6 +993,709 @@
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical",
       "topic_history": []
+    },
+    {
+      "id": "ce2b86ea171aca0fcba3e192",
+      "url": "https://doi.org/10.1038/s41467-026-80277-2",
+      "title": "Synchronized KNDy neuron bursts drive biphasic vasomotor temperature oscillations after sex steroid withdrawal",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "E. Torres",
+        "M. Voliotis",
+        "E. Wall",
+        "I. López",
+        "E. Rodríguez-Vázquez",
+        "S. Zdon",
+        "J. Zhuo",
+        "RS Carroll",
+        "V. M. Navarro"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-80277-2",
+      "published_online_at": "2026-12-12T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-12T15:04:49+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.3846,
+      "topic_cache_token": "9635bdb8853d946db37da9bf22eaadf25c58faae2753bce1de9a1aa679a43793",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "abf812c03d7581cddd88616e",
+      "url": "https://doi.org/10.1038/s41467-026-79949-w",
+      "title": "Complex wavefront engineering via a dual-plane architecture",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Virat Tara",
+        "Anna Wirth-Singh",
+        "Johannes E. Fröch",
+        "Arka Majumdar"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-79949-w",
+      "published_online_at": "2026-12-12T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-12T17:05:05+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.6,
+      "topic_cache_token": "8b94d923b5b4fa8b1e89d77ed03f844b1a23a8b30ca86d106edb9ccb18d723ef",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "917f31902726742ce3aa5000",
+      "url": "https://doi.org/10.1038/s41467-026-80229-w",
+      "title": "Detection of elusive intermediates reveals the degradation mechanisms of PFAS under combustion-based thermal conditions",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Yongqing Yang",
+        "Mengyuan Xiao",
+        "Md Tanim-Al Hassan",
+        "Xuemei Chen",
+        "Mohammad Borna Bahramsari",
+        "Alexei F. Khalizov",
+        "Alireza Arhami Dolatabad",
+        "Feng Xiao",
+        "Hao Chen"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-80229-w",
+      "published_online_at": "2026-12-12T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-12T16:00:42+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.8182,
+      "topic_cache_token": "59a9d612a116472a0661e3ee1f6667c646eed30f86a2bb79bcf8a561514a2da0",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "89dfe57a398bdb463988b18b",
+      "url": "https://doi.org/10.1038/s41467-026-80267-4",
+      "title": "A spatially organized dual-metal catalyst enables efficient and long-lived H2-driven enzymatic hydrogenation",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Chaosheng Peng",
+        "Heyi Fan",
+        "Yifei Zhang"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-80267-4",
+      "published_online_at": "2026-12-12T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-12T13:00:48+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "zotero:84051b1f05b8368766ddc3a2195c2324",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "classified",
+          "public_reason": "仅依据公开标题直接命中定义关键词：metal；未使用摘要，需复核。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:84051b1f05b8368766ddc3a2195c2324"
+      ],
+      "topic_ids": [
+        "zotero:84051b1f05b8368766ddc3a2195c2324",
+        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:chemistry"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.4,
+      "topic_cache_token": "307b3e741a5f07e0f80a1888c2dd75cff8d0e9c8581bdea4199ac8e1239657a3",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "67ee70addf856b0df83c4e12",
+      "url": "https://doi.org/10.1038/s41467-026-79960-1",
+      "title": "Leveraging lignocellulosic biomass as photocatalysts to promote plant photosynthesis",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Mohamed H. Shaker",
+        "Xiao Liu",
+        "Hairong Gao",
+        "Heba Hassan",
+        "Chenwei Zhang",
+        "Yizhong Lei",
+        "Hongwei Lei",
+        "Zuojun Tan",
+        "Guangsheng Zhou",
+        "Song Wei",
+        "Xin Wang",
+        "Qiang Li"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-79960-1",
+      "published_online_at": "2026-12-12T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-12T14:02:50+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:chemistry"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.2857,
+      "topic_cache_token": "ee70d6f01a9abc97bc04ac34096628d98b72a06c75b28c971038cca1daa09c3b",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "5785cf588209f34928fb7a85",
+      "url": "https://doi.org/10.1038/s41467-026-80279-0",
+      "title": "Transient and persistent ensemble encoding of eating behaviors by central amygdala PKC-δ neurons in female mice",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Matthew B. Schmit",
+        "Maša Miščević",
+        "Marco Contreras",
+        "Cassidy Johnson",
+        "Hannah Vu",
+        "Ananya Nigam",
+        "Wesley I. Schnapp",
+        "Mayra Rivera",
+        "Gizem Ozturk",
+        "Kevin Vo",
+        "Tahia Hasneen",
+        "Caohui Fang",
+        "Haijiang Cai"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-80279-0",
+      "published_online_at": "2026-12-12T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-12T23:02:16+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.5833,
+      "topic_cache_token": "f631a48d305d534be8c630bd59313f55f9bcac1607f1c160dbcf69a2b2c61a04",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "3fa529c5d6b732d369fb51b9",
+      "url": "https://doi.org/10.1038/s41467-026-79757-2",
+      "title": "Tip-sample junction states govern atomic-resolution contrast formation in conductive AFM of graphite",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Yeongyu Kim",
+        "Seungbum Hong"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-79757-2",
+      "published_online_at": "2026-12-12T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-12T17:05:05+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.6,
+      "topic_cache_token": "838ff8908c733b93c979b7fad303c16539251949b6a24a725665eb7add5ec4f5",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "34770df2e336f2037d07965f",
+      "url": "https://doi.org/10.1038/s41467-026-79755-4",
+      "title": "Seeing through randomness with topological light",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Cade Peters",
+        "Kelsey Everts",
+        "Tatjana Kleine",
+        "Pedro Ornelas",
+        "Andrew Forbes"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-79755-4",
+      "published_online_at": "2026-12-12T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-12T15:02:20+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.6,
+      "topic_cache_token": "44291da02208048980f1e643b03293f6063b1bd5c6d3ae3842001ba82aa19b01",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "22a547939e83d0dddda45692",
+      "url": "https://doi.org/10.1038/s41467-026-80405-y",
+      "title": "Programmable hair dyes build on natural aromatic polymers",
+      "source_ids": [
+        "journal-nature-communications"
+      ],
+      "source_names": [
+        "Nature Communications"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Xujing Liu",
+        "Shujun Tan",
+        "Jiayi Pan",
+        "Rui Liu",
+        "Jiying Zhang",
+        "Hairong Wang",
+        "Xiang Hao",
+        "Feng Peng"
+      ],
+      "journal_id": "nature-communications",
+      "journal_title": "Nature Communications",
+      "journal_issns": [
+        "2041-1723"
+      ],
+      "publisher": "Springer Nature",
+      "doi": "10.1038/s41467-026-80405-y",
+      "published_online_at": "2026-12-12T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-12T14:02:19+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；仅依据公开标题中的明确材料领域词，保留材料研究根类；未使用摘要，不推断叶类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
+      ],
+      "topic_ids": [
+        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:materials"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.5714,
+      "topic_cache_token": "902c6cba7b5f2e0364d1834dd1f01da4f5bb86742c8ec10d0ba10012ba104c26",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
     },
     {
       "id": "c530ccf1893932c2fbedac9b",
@@ -384,7 +1852,7 @@
       "doi": "10.1016/j.actamat.2026.123041",
       "published_online_at": null,
       "published_print_at": null,
-      "indexed_at": "2026-12-11T02:03:48+00:00",
+      "indexed_at": "2026-12-12T20:02:25+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -2087,7 +3555,22 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Fabiana Taglietti, Andrea Pulici, Maxwell Roxburgh, Gabriele Seguini, Ian Vidamour, Francesca Urban, Xing Chen, Federico Balducci, Edoardo Franco, Michele Laus, Stephan Menzel, Eleni Vasilaki, Michele Perego, Thomas J. Hayward, Marco Fanciulli, Jack C. Gartside"
+        "Fabiana Taglietti",
+        "Andrea Pulici",
+        "Maxwell Roxburgh",
+        "Gabriele Seguini",
+        "Ian Vidamour",
+        "Francesca Urban",
+        "Xing Chen",
+        "Federico Balducci",
+        "Edoardo Franco",
+        "Michele Laus",
+        "Stephan Menzel",
+        "Eleni Vasilaki",
+        "Michele Perego",
+        "Thomas J. Hayward",
+        "Marco Fanciulli",
+        "Jack C. Gartside"
       ],
       "journal_id": "science-advances",
       "journal_title": "Science Advances",
@@ -2693,13 +4176,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Ning Li",
-        "Xiaohui Ma",
-        "Jingqi Zou",
-        "He Chen",
-        "Yongtian Wang",
-        "Zhaoxian Su",
-        "Lingling Huang"
+        "Ning Li, Xiaohui Ma, Jingqi Zou, He Chen, Yongtian Wang, Zhaoxian Su, Lingling Huang"
       ],
       "journal_id": "advanced-functional-materials",
       "journal_title": "Advanced Functional Materials",
@@ -2794,22 +4271,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Beibei Shao",
-        "Zhi-Xian Yan",
-        "Wei-Chen Peng",
-        "Shi-Hong Chen",
-        "Yi-Lin Huang",
-        "Dun-Jie Jhan",
-        "Jiun-Wei Fong",
-        "Tai-Chen Wu",
-        "Ming-Han Lu",
-        "Zhi-Xuan Ye",
-        "Jun-Heng Shi",
-        "Wei-Chun Yang",
-        "Jiann-Yeu Chen",
-        "Ming-Yen Lu",
-        "Heng-Jui Liu",
-        "Ying-Chih Lai"
+        "Beibei Shao, Zhi-Xian Yan, Wei-Chen Peng, Shi-Hong Chen, Yi-Lin Huang, Dun-Jie Jhan, Jiun-Wei Fong, Tai-Chen Wu, Ming-Han Lu, Zhi-Xuan Ye, Jun-Heng Shi, Wei-Chun Yang, Jiann-Yeu Chen, Ming-Yen Lu, Heng-Jui Liu, Ying-Chih Lai"
       ],
       "journal_id": "advanced-functional-materials",
       "journal_title": "Advanced Functional Materials",
@@ -3436,16 +4898,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Haochen Qi",
-        "Jian Zhang",
-        "Xiaojie Yuan",
-        "Haoran Peng",
-        "Rongjie Yang",
-        "Jayne Wu",
-        "Zaifa Zhou",
-        "Chunchang Wang",
-        "He Tian",
-        "Lei Zheng"
+        "Haochen Qi, Jian Zhang, Xiaojie Yuan, Haoran Peng, Rongjie Yang, Jayne Wu, Zaifa Zhou, Chunchang Wang, He Tian, Lei Zheng"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -3538,7 +4991,7 @@
       "doi": "10.1038/s41467-026-80056-z",
       "published_online_at": "2026-12-11T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-12-11T16:01:29+00:00",
+      "indexed_at": "2026-12-12T19:10:11+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -4316,7 +5769,7 @@
       "topic_cache_token": "7efad13753e881ddb967a2f7763d82a7e3d3bacd4f60058d7e6a1a510182d906",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical",
-      "alpha_rank": 2
+      "alpha_rank": 1
     },
     {
       "id": "804d1e7c2a6e892cdc854635",
@@ -4496,6 +5949,104 @@
       "topic_backend": "lexical"
     },
     {
+      "id": "7f97e50e596587a96b5f849b",
+      "url": "https://arxiv.org/abs/2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "source_ids": [
+        "alphaxiv"
+      ],
+      "source_names": [
+        "alphaXiv Hot"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents",
+        "tools"
+      ],
+      "published_at": "2026-12-10T17:42:03+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
+      "summary": "本文对3D编码进行统一形式化与分类，梳理了草图、参数化CAD、程序化几何、着色器、铰接物理、交互场景、动画脚本和世界状态转换等表示，并关联代码预训练、监督微调、执行引导强化学习及可微或符号搜索等方法，同时编目了50个数据集与71个基准。其用途在于为生成、重建、编辑和库学习等科研工作提供共同参照，并提出反事实协议以检验生成程序在编辑后是否保持设计意图；不过原文指出执行过滤、额外目标线索、共享程序模板和几何归一化四个因素使已报告分数难以比较，且该领域仍分散于不同社群、缺乏共享评估标准。",
+      "summary_kind": "ai_summary",
+      "alpha_rank": 6,
+      "authors": [
+        "Junwei He",
+        "Hongbo Ma",
+        "Qinfeng Xiao",
+        "Jiakui Hu",
+        "Heyuan Li",
+        "Xiangchen Yin",
+        "Meng Luo",
+        "Runyi Yang",
+        "Liaoyuan Fan",
+        "Yapeng Mi",
+        "Song Wang",
+        "Yanjun Zhao",
+        "Yuanhao Su",
+        "Xiao Cui",
+        "Jie Huang",
+        "Zhe Cao",
+        "Dubing Chen",
+        "Sibo Wang",
+        "Shuangkang Fang",
+        "Guanting Dong",
+        "Guanyu Jiang",
+        "Rui Huang",
+        "Yiwu Zhong",
+        "Xiaoguang Han",
+        "Chenfanfu Jiang",
+        "Houqiang Li",
+        "Ping Luo",
+        "Marc Pollefeys",
+        "Luc Van Gool"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：evaluation。"
+        },
+        {
+          "id": "zotero:5c29e6d91274150f2721aa941ccb4fb3",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：pretraining、fine-tuning。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:5c29e6d91274150f2721aa941ccb4fb3"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:5c29e6d91274150f2721aa941ccb4fb3",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8993,
+      "topic_cache_token": "8e6e9bf8b80be41063ebc5e3b9fd8824f0a598a41bbc509fc883258f14de5dda",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
       "id": "0e5d51fc8f87a4309f18235e",
       "url": "https://arxiv.org/abs/2612.17172",
       "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
@@ -4519,7 +6070,7 @@
       "excerpt": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
       "summary": "PyRUA-Coder 1.0提出以可执行代码作为动作、推理与记忆的统一表示，并用行级语义标注的残差上下文推理替代独立思维链，在仿真中通过残差上下文蒸馏和强化学习训练了一个27B机器人使用智能体。据原文，该智能体在五个仿真基准上以更低token消耗和约1秒每轮推理运行，并在RoboTwin 2.0及一个未见过实机双臂机器人上零样本实时执行；但这些结果均为论文报告，尚非独立验证结论。",
       "summary_kind": "ai_summary",
-      "alpha_rank": 9,
+      "alpha_rank": 8,
       "authors": [
         "Ruiyang Si",
         "Guodong Lv",
@@ -4800,6 +6351,90 @@
       "topic_history": []
     },
     {
+      "id": "89d3643d43877752ad429561",
+      "url": "https://arxiv.org/abs/2612.16782",
+      "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+      "source_ids": [
+        "alphaxiv"
+      ],
+      "source_names": [
+        "alphaXiv Hot"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "tools"
+      ],
+      "published_at": "2026-12-10T13:51:59+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "Reconstructing a complete 3D scene from images requires recovering what is visible and inferring what is not. Feed-forward reconstructors recover visible parts but leave holes, whereas image-to-3D generators can infer missing geometry but mostly target single objects in single images. We bridge the two with Grog3D, which grounds a 3D generator in the points predicted by a feed-forward reconstructor, turning one or more unposed images into a complete, textured scene mesh. We build on voxel-based generation, introducing a point-to-voxel encoder that aggregates fine geometric details from the points in a voxel, at a cost linear in the number of voxels. We correct the generator's object-centric bias through reconstructor-aligned data preparation while training, eliminating the need for inference-time heuristics, and also improving generalizability. Trained only on synthetic data, Grog3D generalizes to real indoor and outdoor captures, achieving the best F1 on SCRREAM, ScanNet++, and Tanks & Temples in sparse multi-view reconstruction. Project page: https://chinmay0301.github.io/grog3d",
+      "summary": "本文提出Grog3D，将前馈重建器预测的点作为三维生成器的空间基础，并引入点对体素编码器和重建器对齐的数据准备流程，把一张或多张未标定姿态的图像转换为完整带纹理的场景网格。该工作面向稀疏视角下的完整场景重建，据原文报告在SCRREAM、ScanNet++和Tanks & Temples上取得最佳F1；但论文仅用合成数据训练，其真实室内外场景的泛化表现及性能优势仍需以原文结果为准。",
+      "summary_kind": "ai_summary",
+      "alpha_rank": 9,
+      "authors": [
+        "Chinmay Talegaonkar",
+        "Roman Shapovalov",
+        "Andrea Vedaldi",
+        "Tom Monnier"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：training。"
+        },
+        {
+          "id": "zotero:2e1b59a73acec66ff62939b1f8ec1fc9",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：synthetic data。"
+        },
+        {
+          "id": "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：generation。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:2e1b59a73acec66ff62939b1f8ec1fc9",
+        "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:2e1b59a73acec66ff62939b1f8ec1fc9",
+        "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:6cb94419e4a077231731f17d61098d95"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.7297,
+      "topic_cache_token": "d88313b3d30940be419c93f78de30cd3a9870c11f49ff29921e8bfe37cd0e58d",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
       "id": "995276417941319bf75d4a11",
       "url": "https://arxiv.org/abs/2612.16718",
       "title": "Co-designing interatomic potentials with molecular dynamics shifts the accuracy-speed Pareto frontier",
@@ -4922,6 +6557,70 @@
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical",
       "topic_history": []
+    },
+    {
+      "id": "1b4c6f38ef454974f4c6aa24",
+      "url": "https://arxiv.org/abs/2612.16566",
+      "title": "PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery",
+      "source_ids": [
+        "alphaxiv"
+      ],
+      "source_names": [
+        "alphaXiv Hot"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents",
+        "tools"
+      ],
+      "published_at": "2026-12-10T11:27:14+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "Converting real monocular videos into physically grounded simulations offers a scalable way to create realistic environments for physical AI. The task is challenging, requiring the estimation of interdependent geometry, object poses, camera parameters and latent physical properties across scenes with diverse objects, occlusions and camera motion. Hand-designed pipelines are numerically precise but fail to generalise across scenes, whereas agentic approaches can flexibly adapt to individual videos but struggle to set numerical scene values directly, limiting their precision. We propose PhysCoder, a learnable agent that casts video-to-simulation as the iterative refinement of a reconstruction algorithm by an off-the-shelf coding agent. PhysCoder features two key innovations: (i) Search over algorithms, where instead of guessing scene parameters directly, the agent reconfigures, composes and writes numerical methods that fit all scene values to low-level visual features (depth maps and cameras, with the masks and meshes of objects and surfaces); and (ii) Numerical feedback, which compares rendered simulations with these features for every object and frame alongside step-level diagnostics, enabling the agent to identify reconstruction errors and refine the corresponding numerical algorithms without relying on a VLM to perceive subtle visual differences. On a new testbed of 100 synthetic rigid-body videos from CLEVRER, Physion++ and PhysInOne, covering multi-object collisions, motion-revealed physical properties and diverse everyday scenes, PhysCoder outperforms both its hand-designed initial algorithm and an agent that sets scene values directly from the video, on all evaluated metrics, reducing position error by 42% and object-scale error by 10% relative to the former, and by $2.6\\times$ and $2.9\\times$ relative to the latter. Code is available at https://github.com/davidfox-66/PhysCoder",
+      "summary": "本文提出PhysCoder，将单目视频到仿真转换为由现成编码代理对重建算法进行迭代细化，并通过算法搜索和数值反馈来拟合场景参数。该工作在一个包含100个合成刚体视频的测试平台上评估，报告其优于手工设计的初始算法和直接设置场景值的代理；但材料仅涉及合成视频基准，未说明在真实场景或更广泛任务中的适用性。",
+      "summary_kind": "ai_summary",
+      "alpha_rank": 11,
+      "authors": [
+        "David Fox",
+        "Kevin Qinghong Lin",
+        "Raul Santos-Rodriguez",
+        "Mauro Comi",
+        "Philip Torr",
+        "Mengyue Yang"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:c143f684d9fa5b5af6a7ff1ee4101832",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：coding agent。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:c143f684d9fa5b5af6a7ff1ee4101832"
+      ],
+      "topic_ids": [
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:c143f684d9fa5b5af6a7ff1ee4101832"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8118,
+      "topic_cache_token": "2515ff484fbfac897c19b7398a466dba65e185740933b738d271dcd5b6f97b95",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
     },
     {
       "id": "d614fcfb2632082caf320458",
@@ -6904,7 +8603,21 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Michael Funk, and Keith T. Smith, Phil Szuromi, Sacha Vignieri, Angela Hessler, Jake S. Yeston, Ian S. Osborne, John Foley, Mattia Maroso, Leoma Bere, Corinne Simonti, Michael A. Funk, Priscilla N. Kelly, Stella M. Hurtley, Unnati Sonawala, and Madeleine Seale"
+        "Keith T. Smith",
+        "Phil Szuromi",
+        "Sacha Vignieri",
+        "Angela Hessler",
+        "Jake S. Yeston",
+        "Ian S. Osborne",
+        "John Foley",
+        "Mattia Maroso",
+        "Leoma Bere",
+        "Corinne Simonti",
+        "Michael A. Funk",
+        "Priscilla N. Kelly",
+        "Stella M. Hurtley",
+        "Unnati Sonawala",
+        "Madeleine Seale"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -7052,7 +8765,8 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Sandeep Sharma and Trishna Dutta"
+        "Sandeep Sharma",
+        "Trishna Dutta"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -7126,7 +8840,35 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Kafui Dzirasa, Margaret Gruen, Jean Mary Zarate, Ishmail Abdus-Saboor, Raag Airan, David Anderson, Sharon Campbell, David E. Carlson, Frances Chen, Tonya Cherukuri, Latasha Crawford, Gail C. Golab, C. Rory Goodwin, Anamarie Johnson, Shaniece Jones, Conor Liston, Hannes Lohi, Erica Kimmerling, Stephanie A. Montgomery, Louis J. Muglia, Natasha Olby, Sudip S. Parikh, Talmo D. Pereira, Matthias Stangl, Christofer Nelson, Hongkui Zeng, Lindsay Marshall, Kathleen Conlee, and Brian Hare"
+        "Kafui Dzirasa",
+        "Margaret Gruen",
+        "Jean Mary Zarate",
+        "Ishmail Abdus-Saboor",
+        "Raag Airan",
+        "David Anderson",
+        "Sharon Campbell",
+        "David E. Carlson",
+        "Frances Chen",
+        "Tonya Cherukuri",
+        "Latasha Crawford",
+        "Gail C. Golab",
+        "C. Rory Goodwin",
+        "Anamarie Johnson",
+        "Shaniece Jones",
+        "Conor Liston",
+        "Hannes Lohi",
+        "Erica Kimmerling",
+        "Stephanie A. Montgomery",
+        "Louis J. Muglia",
+        "Natasha Olby",
+        "Sudip S. Parikh",
+        "Talmo D. Pereira",
+        "Matthias Stangl",
+        "Christofer Nelson",
+        "Hongkui Zeng",
+        "Lindsay Marshall",
+        "Kathleen Conlee",
+        "Brian Hare"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -7200,7 +8942,12 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Corinne Simonti, and Jesse Smith, Mattia Maroso, Stella M. Hurtley, Marc S. Lavine, Madeleine Seale, Brad Wible, and Jesse Smith"
+        "Mattia Maroso",
+        "Stella M. Hurtley",
+        "Marc S. Lavine",
+        "Madeleine Seale",
+        "Brad Wible",
+        "Jesse Smith"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -7274,7 +9021,8 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Amaël Borzée and Irina V. Maslova"
+        "Amaël Borzée",
+        "Irina V. Maslova"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -7496,7 +9244,8 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Sophia Manukian and Scott J. Dixon"
+        "Sophia Manukian",
+        "Scott J. Dixon"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -8087,7 +9836,7 @@
       "excerpt": "Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting offline demonstrations and then using online human interventions and experience to improve the policy with imitation or reinforcement learning (RL). We find that a strikingly simple algorithm, which we call live imitation, can improve both the time and sample efficiency of learning over more complex prior approaches. Its core principle is to update the policy as quickly as possible: performing gradient steps concurrently with intervention collection and deploying the latest weights at every policy query, even mid-episode. We start this process from a randomly initialized policy, bypassing offline demonstration collection and pretraining. When precise human corrections are hard to provide, the data collected during live imitation can also seed residual RL, again without offline data. Across nine real-world bimanual tasks, live imitation, with optional RL, reaches 88 to 100% success on seven tasks in 17 to 40 minutes from robot power-on, and 63 to 69% on the two hardest tasks within an hour. On three of the four tasks where we compare against prior methods, it reaches high success before they even begin online learning. With the same online learning time, live imitation, with optional RL, outperforms prior human-in-the-loop imitation and RL methods by 12 to 25 percentage points with comparable or fewer online samples, even though these past methods use significant offline data and training.",
       "summary": "本文提出一种称为live imitation的简单算法，其核心是在收集人类干预的同时并发执行梯度更新，并在每次策略查询时部署最新权重，从中随机初始化的策略开始，跳过离线演示收集与预训练；当精确人类纠正难以提供时，该过程收集的数据还可用于启动残差强化学习。该工作报告在九个真实双臂任务中，live imitation（可选结合强化学习）从机器人开机起17至40分钟内使其中七个任务达到88%至100%成功率，两个最难任务在一小时内达到63%至69%；在与先前方法比较的四个任务中的三个上，其在后者尚未开始在线学习前即达到高成功率，并在相同在线学习时间下以相当或更少的在线样本比先前人在回路模仿与强化学习方法高出12至25个百分点，尽管这些方法使用了大量离线数据与训练。",
       "summary_kind": "ai_summary",
-      "alpha_rank": 1,
+      "alpha_rank": 2,
       "authors": [
         "Aneesh Muppidi",
         "Lars Ankile",
@@ -9171,7 +10920,9 @@
       "summary": "本文综述了自旋相关电化学和光电化学析氧反应的研究进展，涵盖基本原理、理论框架及磁性催化剂、外磁场、自旋极化和自旋-磁协同效应方面的实验工作，并着重讨论了催化剂设计与调控策略、表征技术、新提出的自旋相关活性描述符以及可靠评估所需的实验规范。该综述可用于梳理自旋与磁性介导析氧反应的知识框架、识别标准化实验协议缺失等限制，并为下一代高效太阳能驱动水分解催化剂的理性设计提供参考，但原文未给出具体性能数字或已验证的结论。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Krishnendu Roy, Horst-Günter Rubahn, Mirabbos Hojamberdiev"
+        "Krishnendu Roy",
+        "Horst-Günter Rubahn",
+        "Mirabbos Hojamberdiev"
       ],
       "journal_id": "advanced-energy-materials",
       "journal_title": "Advanced Energy Materials",
@@ -9543,15 +11294,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Kun Wang",
-        "Jiawen Qiu",
-        "Yitao Liao",
-        "Wei Huang",
-        "Yongai Zhang",
-        "Xiongtu Zhou",
-        "Tailiang Guo",
-        "Zhiqiang Liu",
-        "Chaoxing Wu"
+        "Kun Wang, Jiawen Qiu, Yitao Liao, Wei Huang, Yongai Zhang, Xiongtu Zhou, Tailiang Guo, Zhiqiang Liu, Chaoxing Wu"
       ],
       "journal_id": "advanced-functional-materials",
       "journal_title": "Advanced Functional Materials",
@@ -9789,10 +11532,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Shipeng Hou",
-        "Xiangda Ma",
-        "Hongxia Wang",
-        "Tong Lin"
+        "Shipeng Hou, Xiangda Ma, Hongxia Wang, Tong Lin"
       ],
       "journal_id": "advanced-functional-materials",
       "journal_title": "Advanced Functional Materials",
@@ -11134,6 +12874,65 @@
       "topic_backend": "lexical"
     },
     {
+      "id": "1ef4cb36b7ed84bc52ff003d",
+      "url": "https://www.semanticscholar.org/paper/ebdd4834019c8409a88a0edc77857005e6e341ec",
+      "title": "Why generative AI needs scientific guidance: a case for knowledge-guided GenAI",
+      "source_ids": [
+        "semantic-scholar"
+      ],
+      "source_names": [
+        "Semantic Scholar"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents"
+      ],
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "Generative Artificial Intelligence (GenAI) is creating unprecedented opportunities for scientific discovery, but scientific applications are also exposing important limitations of current purely data-driven GenAI systems. We argue that continued scaling of data, model size, and computation, which has driven the remarkable success of current GenAI systems, is unlikely to address many of the challenges exposed by scientific applications alone. Instead, future advances will increasingly require combining scientific knowledge with scalable learning into the foundational components of modern GenAI. This perspective presents a framework for incorporating scientific knowledge into these foundational components and discusses its implications for advancing both AI for Science and the Science of AI.",
+      "summary": "本文主张将科学知识融入现代生成式人工智能的基础组件，并提出一个整合科学知识与可扩展学习的框架，而非仅依赖数据、模型规模和算力的持续扩展。该视角旨在为AI for Science与AI科学本身的发展提供思路，但摘要未给出具体性能验证或量化结果。",
+      "summary_kind": "ai_summary",
+      "authors": [
+        "A. Karpatne",
+        "Xiao-Wei Jia",
+        "Aryan Deshwal",
+        "Vipin Kumar"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：learning。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87"
+      ],
+      "topic_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.9079,
+      "topic_cache_token": "ced0502c01e9ca4f4162d7e693b0b3b8124a36d2df9076004252f1ced6dfb272",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
       "id": "776c0d82ea4d51816010b571",
       "url": "https://arxiv.org/abs/2612.15769",
       "title": "Portable Units of Knowledge for Framework-Free Scientific Agent Systems",
@@ -11163,8 +12962,8 @@
       "summary_kind": "ai_summary",
       "authors": [
         "Shray Mathur",
-        "Esther H. R. Tsai",
-        "Kevin G. Yager"
+        "E. Tsai",
+        "K. Yager"
       ],
       "topic_labels": [
         {
@@ -11363,7 +13162,7 @@
       "topic_cache_token": "63852d35945c204160ab9f989ec8fea664ef31318b8126699f8121e70c621616",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical",
-      "alpha_rank": 6
+      "alpha_rank": 12
     },
     {
       "id": "0198cb09b7696d6cb3a86a1e",
@@ -14297,12 +16096,12 @@
       "summary": "本文提出“自主科学智能”（ASI）这一研究范式，并按科学探索范围的扩展提出六个科学自主性级别，从预定义任务逐步延伸到对解决方案、假设和问题空间的自主探索，同时讨论可能支撑该愿景的技术路径及其在生物医学中的潜在应用和科学、伦理影响。ASI旨在推动实现开放式自主科学发现所需的智能，其能力被界定为专业水平、跨问题通用性和自主性，但原文指出当前系统仍主要局限于预定义任务和问题空间，开放-ended科学发现所需的智能要求更高，且预测准确性不一定转化为科学理解或产生新科学知识。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Siqi Zhang",
-        "Xiaohong Liu",
-        "Zongbo Han",
+        "Si-Qi Zhang",
+        "Xiao-Hong Liu",
+        "Zong-Bo Han",
         "Yong Li",
-        "Jiangning Song",
-        "Guangyu Wang"
+        "Jiang-Ning Song",
+        "Guang-Yu Wang"
       ],
       "topic_labels": [
         {
@@ -15742,11 +17541,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Dongjo Yoon",
-        "Hwisoo Kim",
-        "Eunbee Seo",
-        "Je-Kyun Park",
-        "Yoonkey Nam"
+        "Dongjo Yoon, Hwisoo Kim, Eunbee Seo, Je-Kyun Park, Yoonkey Nam"
       ],
       "journal_id": "advanced-functional-materials",
       "journal_title": "Advanced Functional Materials",
@@ -16756,11 +18551,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Zuochen Wang",
-        "Jiahui Li",
-        "Xingzhi Wang",
-        "Erik Luijten",
-        "Qian Chen"
+        "Zuochen Wang, Jiahui Li, Xingzhi Wang, Erik Luijten, Qian Chen"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -17024,9 +18815,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Guobin Zhao",
-        "Kairui Liang",
-        "Xiao-Yan Li"
+        "Guobin Zhao, Kairui Liang, Xiao-Yan Li"
       ],
       "journal_id": "advanced-functional-materials",
       "journal_title": "Advanced Functional Materials",
@@ -18020,8 +19809,8 @@
       "summary_kind": "upstream_tldr",
       "authors": [
         "Yang Zhang",
-        "Chengquan Guo",
-        "Qichang Liu",
+        "Cheng-Quan Guo",
+        "Qi-Chang Liu",
         "Bo Li"
       ],
       "zotero_score": 3.5784837236659834,
@@ -18509,7 +20298,7 @@
       "summary": "本文利用基于第一性原理数据训练的机器学习势与分子偶极、极化率模型，对16384个D2O分子平板计算了电偶极SFG响应，并将采样边界逐步移入平板内部，得到氢键O–D伸缩带的深度分辨累积谱。该深度分辨解释可用于补充相位分辨SFG/DFG实验，但原文指出界面水氢键伸缩带的深度来源仍需依赖模拟判定，且累积线型受深度累积与部分相消控制，并非单一界面层指纹。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Jiajia Huang",
+        "Jia-Jia Huang",
         "Rui Hou",
         "Ding Pan"
       ],
@@ -40847,7 +42636,7 @@
       "doi": "10.1016/j.actamat.2026.123019",
       "published_online_at": null,
       "published_print_at": null,
-      "indexed_at": "2026-12-11T21:01:24+00:00",
+      "indexed_at": "2026-12-12T23:01:24+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -50543,7 +52332,7 @@
       "doi": "10.1016/j.actamat.2026.123002",
       "published_online_at": null,
       "published_print_at": null,
-      "indexed_at": "2026-12-11T23:01:50+00:00",
+      "indexed_at": "2026-12-12T23:01:29+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -61328,7 +63117,7 @@
       "doi": "10.1016/j.actamat.2026.123021",
       "published_online_at": null,
       "published_print_at": null,
-      "indexed_at": "2026-12-11T02:03:32+00:00",
+      "indexed_at": "2026-12-12T20:02:07+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -133198,30 +134987,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Xuyao Zhou",
-        "Yiqin Guo",
-        "Zhenyu Chen",
-        "Xue Zhou",
-        "Kaitian Yu",
-        "Yuzhi Qin",
-        "Zihan Xu",
-        "Kaixuan Lin",
-        "Chenyu Yang",
-        "Weiting Chen",
-        "Songyang Wu",
-        "Penglin Lyu",
-        "Xuan Liu",
-        "Zhengji Jin",
-        "Yang Chen",
-        "Tingli Hu",
-        "Weihang Chen",
-        "Yupeng Guo",
-        "Wenqi Han",
-        "Xiongjian Huang",
-        "Jiulin Gan",
-        "Guoping Dong",
-        "Qianyi Guo",
-        "Zhongmin Yang"
+        "Xuyao Zhou, Yiqin Guo, Zhenyu Chen, Xue Zhou, Kaitian Yu, Yuzhi Qin, Zihan Xu, Kaixuan Lin, Chenyu Yang, Weiting Chen, Songyang Wu, Penglin Lyu, Xuan Liu, Zhengji Jin, Yang Chen, Tingli Hu, Weihang Chen, Yupeng Guo, Wenqi Han, Xiongjian Huang, Jiulin Gan, Guoping Dong, Qianyi Guo, Zhongmin Yang"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -193314,7 +195080,10 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Hongbin Na, Kyeonghyeon Nam, Yonghyuk Lee, Sung-Kon Kim"
+        "Hongbin Na",
+        "Kyeonghyeon Nam",
+        "Yonghyuk Lee",
+        "Sung-Kon Kim"
       ],
       "journal_id": "advanced-energy-materials",
       "journal_title": "Advanced Energy Materials",
@@ -201209,6 +202978,79 @@
         "sha256": "8599ac846a48f7ff519db90fd3ee4519953dd327a8a5a5a8a612bde933ddc000",
         "chars": 12000
       }
+    },
+    {
+      "id": "6385c20038a2af2c2ca3d42e",
+      "url": "https://arxiv.org/abs/2610.42149",
+      "title": "Latent Reasoning in Continuous Space for Unified Multimodal Models",
+      "source_ids": [
+        "alphaxiv"
+      ],
+      "source_names": [
+        "alphaXiv Hot"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "papers"
+      ],
+      "published_at": "2026-10-30T17:59:43+00:00",
+      "first_seen": "2026-12-13T09:23:09.218013+00:00",
+      "excerpt": "Unified Multimodal Models (UMMs) achieve remarkable success on diverse multimodal understanding and generation tasks, yet they still struggle to effectively leverage language-based chain-of-thought reasoning for image generation. As a result, existing reasoning-augmented UMMs often fail to inherit the test-time scaling and fine-grained controllability observed in large language models. We attribute this failure to a fundamental modality mismatch: reasoning is performed in a discrete token space, whereas image generation operates in a continuous space. To bridge this gap, we introduce a Latent Reasoning framework in Continuous space (LARC), which alleviates the token-level bottleneck by reasoning over continuous hidden states. Specifically, the training framework consists of two stages: (i) curriculum supervised fine-tuning (SFT), and (ii) information-gain reinforcement learning (RL). First, the curriculum SFT stage gradually converts token-level reasoning into latent reasoning. Subsequently, the information-gain RL stage self-evolves latent reasoning without ground truth supervision. Experiments across diverse text-to-image generation benchmarks show that LARC consistently improves generation quality, prompt following, and compositional fidelity. Notably, LARC achieves state-of-the-art performance on GenEval with a 7%p gain over BAGEL and demonstrates clear test-time scaling behavior, outperforming token-based generation under both parallel and sequential test-time scaling strategies.",
+      "summary": "本文提出LARC框架，通过课程监督微调和信息增益强化学习两阶段训练，将统一多模态模型的语言链式推理从离散词元空间迁移到连续隐状态空间，以缓解推理与图像生成之间的模态不匹配。若原文结论成立，该方法或可改善文本到图像生成质量、提示遵循和组合保真度，并支持测试时扩展，但其效果仍受限于摘要所述基准与实验条件，需以原文完整方法与验证为准。",
+      "summary_kind": "ai_summary",
+      "alpha_rank": 4,
+      "authors": [
+        "Byungwoo Jeon",
+        "Yoonwoo Jeong",
+        "Hyunseok Lee",
+        "Minsu Cho",
+        "Jinwoo Shin"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：learning、training。"
+        },
+        {
+          "id": "zotero:d680e95392def25285a997e886e86a05",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：reasoning、chain-of-thought。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:d680e95392def25285a997e886e86a05"
+      ],
+      "topic_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:d680e95392def25285a997e886e86a05"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8958,
+      "topic_cache_token": "34d7f9f225cd8ae90d949bc56c6db2dd6b5ef6f6d35a88fcbad5683f091ac588",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
     },
     {
       "id": "b960e09ef352f1dc07617af5",
@@ -216050,9 +217892,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Narlawar Sagar Shrikrishna",
-        "Drishya Prakashan",
-        "Sonu Gandhi"
+        "Narlawar Sagar Shrikrishna, Drishya Prakashan, Sonu Gandhi"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -217068,7 +218908,19 @@
       "summary": "本文提出了一套结合机器学习模型与第一性原理计算的混合工作流，用于筛选气相辅助钝化分子的关键官能团，并通过SHAP分析识别出苯基和卤素原子为有效官能团，理论计算表明Pb2+与苯环之间存在强阳离子-π相互作用，卤代苯可嵌入钙钛矿表面的碘空位。该工作流为气相辅助钝化材料的筛选提供了数据驱动与原子尺度理解相结合的创新策略；原文报告称经碘苯蒸气修饰的器件获得26.94%的最高光电转换效率，但摘要未给出该结果的验证细节或独立复现信息。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Yu Su, Kongxiang Wang, Wenru Lv, Zhongtao Duan, Hong Liu, Yaqing Li, Xiang Li, Qi Huang, Ziyang Song, Hong Zhang, Jian Mao, Junhao Chu, Fengxian Xie"
+        "Yu Su",
+        "Kongxiang Wang",
+        "Wenru Lv",
+        "Zhongtao Duan",
+        "Hong Liu",
+        "Yaqing Li",
+        "Xiang Li",
+        "Qi Huang",
+        "Ziyang Song",
+        "Hong Zhang",
+        "Jian Mao",
+        "Junhao Chu",
+        "Fengxian Xie"
       ],
       "journal_id": "advanced-energy-materials",
       "journal_title": "Advanced Energy Materials",
@@ -217080,7 +218932,7 @@
       "doi": "10.1002/aenm.71732",
       "published_online_at": "2026-10-28T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-12-02T16:12:40+00:00",
+      "indexed_at": "2026-12-12T05:36:58+00:00",
       "journal_relevance": {
         "status": "relevant",
         "method": "rule-v1",
@@ -243073,11 +244925,7 @@
       "summary": "本文综述了AlScN的铁电与压电特性、物理机制、材料生长与器件集成挑战，并总结了其在压电器件、光电器件、铁电存储器和HEMT等新兴应用中的近期进展。其用途是为相关器件研究提供系统梳理与未来方向参考，但摘要指出高Sc含量高质量外延薄膜制备仍受铁电耐久性不足、界面不稳定和漏电流等问题制约。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Zhigang Wang",
-        "Jiale Wan",
-        "Ting Li",
-        "Lele Zhang",
-        "Qilin Hua"
+        "Zhigang Wang, Jiale Wan, Ting Li, Lele Zhang, Qilin Hua"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -251224,7 +253072,7 @@
       "doi": "10.1038/s41467-026-78546-1",
       "published_online_at": "2026-10-21T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-11-20T01:17:37+00:00",
+      "indexed_at": "2026-12-13T05:28:23+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -278241,7 +280089,7 @@
       "doi": "10.1126/science.aeh2982",
       "published_online_at": "2026-10-15T00:00:00+00:00",
       "published_print_at": "2026-11-26T00:00:00+00:00",
-      "indexed_at": "2026-12-11T11:01:53+00:00",
+      "indexed_at": "2026-12-13T07:52:59+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -439680,12 +441528,12 @@
     "identity_key_id": "67e56da94050471e13ed5cd3e815bb5b",
     "version": "7b59d2f834f8c7e4f6289646fcb89f5ac5fb7ea234d008cf9fb4068946ea6d44",
     "status": "ok",
-    "last_success": "2026-12-12T12:28:20.395104+00:00",
+    "last_success": "2026-12-13T09:23:09.218013+00:00",
     "method": "Local private evidence; public definitions; independent facets",
     "definition_version": "catalog-v2.1",
     "classification": {
       "status": "ok",
-      "classified": 1,
+      "classified": 25,
       "unclassified": 0,
       "algorithm": "faceted-local-v2.5.1",
       "calibration_status": "pending_human_gold",
@@ -439806,8 +441654,8 @@
       "id": "alphaxiv",
       "name": "alphaXiv Hot",
       "url": "https://api.alphaxiv.org/mcp/v1",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 12
     },
@@ -439815,7 +441663,7 @@
       "id": "anthropic-engineering",
       "name": "Claude Code / Engineering",
       "url": "https://www.anthropic.com/engineering",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
       "last_success": "2026-10-20T02:03:53.178022+00:00",
       "status": "error",
       "count": 0,
@@ -439826,8 +441674,8 @@
       "id": "anthropic-news",
       "name": "Anthropic",
       "url": "https://www.anthropic.com/news",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 7
     },
@@ -439835,8 +441683,8 @@
       "id": "arxiv-ai4s",
       "name": "arXiv / AI4S",
       "url": "https://arxiv.org/",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 12
     },
@@ -439844,8 +441692,8 @@
       "id": "cuspai",
       "name": "CuspAI",
       "url": "https://cusp.ai/blog/rss.xml",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 3
     },
@@ -439853,8 +441701,8 @@
       "id": "deep-principle",
       "name": "深度原理 Deep Principle",
       "url": "https://blog.deepprinciple.com/rss/",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 1
     },
@@ -439862,17 +441710,17 @@
       "id": "deepmind",
       "name": "Google DeepMind",
       "url": "https://deepmind.google/blog/rss.xml",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
-      "count": 12
+      "count": 11
     },
     {
       "id": "deepseek-models",
       "name": "DeepSeek 模型发布",
       "url": "https://huggingface.co/deepseek-ai",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 0
     },
@@ -439880,8 +441728,8 @@
       "id": "entalpic",
       "name": "Entalpic",
       "url": "https://entalpic.ai/feed/",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 1
     },
@@ -439889,8 +441737,8 @@
       "id": "hf-daily",
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/papers",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 12
     },
@@ -439898,8 +441746,8 @@
       "id": "isomorphic",
       "name": "Isomorphic Labs",
       "url": "https://www.isomorphiclabs.com/news",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 2
     },
@@ -439911,14 +441759,14 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
-      "count": 271,
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
+      "count": 274,
       "counters": {
-        "relevant": 4,
-        "pending": 267,
+        "relevant": 5,
+        "pending": 269,
         "excluded": 5,
-        "fetched": 123,
+        "fetched": 127,
         "abstracts_recovered": 0
       },
       "errors": []
@@ -439930,20 +441778,18 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "partial",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-11T12:19:15.704563+00:00",
-      "count": 117,
+      "status": "ok",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
+      "count": 115,
       "counters": {
         "relevant": 12,
-        "pending": 105,
-        "excluded": 327,
-        "fetched": 136,
+        "pending": 103,
+        "excluded": 320,
+        "fetched": 203,
         "abstracts_recovered": 0
       },
-      "errors": [
-        "crossref_request_or_parse_failed"
-      ]
+      "errors": []
     },
     {
       "id": "journal-advanced-functional-materials",
@@ -439952,18 +441798,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "ok",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
       "last_success": "2026-12-12T12:28:20.395104+00:00",
       "count": 233,
       "counters": {
         "relevant": 28,
         "pending": 205,
-        "excluded": 1647,
-        "fetched": 329,
+        "excluded": 1633,
+        "fetched": 223,
         "abstracts_recovered": 0
       },
-      "errors": []
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
     },
     {
       "id": "journal-advanced-materials",
@@ -439972,18 +441820,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "ok",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
       "last_success": "2026-12-12T12:28:20.395104+00:00",
       "count": 203,
       "counters": {
         "relevant": 19,
         "pending": 184,
-        "excluded": 985,
-        "fetched": 406,
+        "excluded": 983,
+        "fetched": 263,
         "abstracts_recovered": 0
       },
-      "errors": []
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
     },
     {
       "id": "journal-matter",
@@ -439993,8 +441843,8 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "count": 100,
       "counters": {
         "relevant": 1,
@@ -440013,12 +441863,12 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
       "last_success": "2026-12-10T11:33:45.732361+00:00",
-      "count": 52,
+      "count": 51,
       "counters": {
         "relevant": 1,
-        "pending": 51,
+        "pending": 50,
         "excluded": 1075,
         "fetched": 75,
         "abstracts_recovered": 0
@@ -440034,18 +441884,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "ok",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
       "last_success": "2026-12-12T12:28:20.395104+00:00",
-      "count": 1114,
+      "count": 1115,
       "counters": {
         "relevant": 12,
-        "pending": 1102,
-        "excluded": 1358,
-        "fetched": 242,
+        "pending": 1103,
+        "excluded": 1367,
+        "fetched": 208,
         "abstracts_recovered": 0
       },
-      "errors": []
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
     },
     {
       "id": "journal-nature-computational-science",
@@ -440054,20 +441906,18 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "partial",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T11:39:21.277533+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "count": 18,
       "counters": {
         "relevant": 3,
         "pending": 15,
         "excluded": 12,
-        "fetched": 8,
+        "fetched": 15,
         "abstracts_recovered": 0
       },
-      "errors": [
-        "crossref_request_or_parse_failed"
-      ]
+      "errors": []
     },
     {
       "id": "journal-nature-machine-intelligence",
@@ -440077,8 +441927,8 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "count": 13,
       "counters": {
         "relevant": 3,
@@ -440097,12 +441947,12 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
-      "count": 17,
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
+      "count": 14,
       "counters": {
         "relevant": 1,
-        "pending": 16,
+        "pending": 13,
         "excluded": 62,
         "fetched": 13,
         "abstracts_recovered": 0
@@ -440116,20 +441966,18 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "partial",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T11:39:21.277533+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "count": 204,
       "counters": {
         "relevant": 2,
         "pending": 202,
         "excluded": 289,
-        "fetched": 42,
+        "fetched": 115,
         "abstracts_recovered": 0
       },
-      "errors": [
-        "crossref_request_or_parse_failed"
-      ]
+      "errors": []
     },
     {
       "id": "journal-science-advances",
@@ -440138,27 +441986,25 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "partial",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T11:39:21.277533+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "count": 42,
       "counters": {
         "relevant": 4,
         "pending": 38,
         "excluded": 994,
-        "fetched": 76,
+        "fetched": 182,
         "abstracts_recovered": 0
       },
-      "errors": [
-        "crossref_request_or_parse_failed"
-      ]
+      "errors": []
     },
     {
       "id": "kairos-materials",
       "name": "开物纪 Kairos Materials",
       "url": "https://www.kairosmaterials.com/news/",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 3
     },
@@ -440166,8 +442012,8 @@
       "id": "kimi-models",
       "name": "Kimi 模型发布",
       "url": "https://huggingface.co/moonshotai",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 0
     },
@@ -440175,8 +442021,8 @@
       "id": "matlantis",
       "name": "Matlantis",
       "url": "https://matlantis.com/ja/resources/blog/feed/",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 5
     },
@@ -440184,8 +442030,8 @@
       "id": "openai",
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 12
     },
@@ -440193,8 +442039,8 @@
       "id": "periodic-labs",
       "name": "Periodic Labs",
       "url": "https://periodic.com/news",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 2
     },
@@ -440202,8 +442048,8 @@
       "id": "qwen-models",
       "name": "Qwen 模型发布",
       "url": "https://huggingface.co/Qwen",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 2
     },
@@ -440211,8 +442057,8 @@
       "id": "radical-ai",
       "name": "Radical AI",
       "url": "https://www.radical-ai.com/news",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 6
     },
@@ -440220,8 +442066,8 @@
       "id": "recursion",
       "name": "Recursion",
       "url": "https://www.recursion.com/blogs",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T12:28:20.395104+00:00",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
       "status": "ok",
       "count": 0
     },
@@ -440229,35 +442075,33 @@
       "id": "semantic-scholar",
       "name": "Semantic Scholar",
       "url": "https://www.semanticscholar.org/",
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T11:39:21.277533+00:00",
-      "status": "error",
-      "count": 0,
-      "message": "采集失败，保留上次结果",
-      "error_type": "HTTPError"
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:23:09.218013+00:00",
+      "status": "ok",
+      "count": 12
     },
     {
       "id": "zotero",
       "name": "Zotero 为你推荐",
       "status": "ok",
       "count": 0,
-      "last_attempt": "2026-12-12T12:28:20.395104+00:00",
-      "last_success": "2026-12-12T11:38:21.825891+00:00",
-      "run_id": "48969563906",
+      "last_attempt": "2026-12-13T09:23:09.218013+00:00",
+      "last_success": "2026-12-13T09:22:02.533292+00:00",
+      "run_id": "49092159826",
       "url": "https://github.com/Grenzlinie/ai4s-hot/actions/workflows/main.yml"
     }
   ],
   "summaries": {
     "status": "ok",
-    "generated": 1,
+    "generated": 5,
     "failed": 0,
     "model": "deepseek/deepseek-v4.1-flash",
     "enrichment": {
       "status": "partial",
-      "attempted": 6,
-      "public_html": 1,
+      "attempted": 8,
+      "public_html": 0,
       "bohr_graph": 0,
-      "fallback": 5,
+      "fallback": 8,
       "bohr_calls": 0
     }
   },
