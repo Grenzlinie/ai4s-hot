@@ -1,8 +1,1244 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T10:17:26.549356+00:00",
+  "generated_at": "2026-12-16T10:49:09.781751+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
+    {
+      "id": "ee037a15805fa002d360eff3",
+      "url": "https://arxiv.org/abs/2612.23759",
+      "title": "SMF-Bench: Measuring and Closing the Knowledge Gaps of Large Language Models in Sheet Metal Forming",
+      "source_ids": [
+        "zotero"
+      ],
+      "source_names": [
+        "Zotero 为你推荐"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "tools"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-16T10:49:09.781751+00:00",
+      "excerpt": "Large language models (LLMs) are increasingly asked for the domain knowledge that manufacturing process planning requires, yet how much of this knowledge they hold, and how reliably they apply it, has not been measured. We address this question for sheet metal forming, where a wrong blank size, number of draws or die radius leads to torn parts and damaged tools. We introduce SMF-Bench, the first LLM knowledge benchmark for sheet metal forming, with 2,839 questions that are each traced to a page of their source, and use it to assess ten proprietary and open-weight LLMs. The models recall facts well but are much less reliable when they explain a mechanism or judge a process choice. Their reliability improves substantially when the relevant documents are supplied with the question, which also allows locally run open-weight models to approach proprietary ones. Benchmark scores predict performance on process-planning tasks, and the pattern of failures shows where knowledge is missing. The benchmark thus allows an LLM to be assessed and improved before the model is trusted with knowledge-intensive forming decisions.",
+      "summary": "本文提出首个面向板料成形的LLM知识基准SMF-Bench（含2,839道可溯源问题），评估十种LLM后发现模型擅长事实回忆但在机理解释和工艺选择上可靠性不足，提供相关文档可显著提升表现并缩小开源与专有模型差距，从而在将LLM用于知识密集型成形决策前对其进行评估与改进。",
+      "summary_kind": "upstream_tldr",
+      "zotero_score": 3.876104985481251,
+      "authors": [
+        "Zahra Sadeghi",
+        "Danish Tiro Galebotswe",
+        "Naichen Shi",
+        "Jian Cao",
+        "Ping Guo"
+      ],
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.23759v1",
+      "topic_labels": [
+        {
+          "id": "zotero:84051b1f05b8368766ddc3a2195c2324",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：metal。"
+        },
+        {
+          "id": "zotero:d4a56870e35078a55f7511a07aac9f6e",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：LLM。"
+        },
+        {
+          "id": "zotero:d680e95392def25285a997e886e86a05",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：planning。"
+        },
+        {
+          "id": "zotero:e09a09615a9a79995ffd756fcf67aa3f",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：benchmark。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:84051b1f05b8368766ddc3a2195c2324",
+        "zotero:d4a56870e35078a55f7511a07aac9f6e",
+        "zotero:d680e95392def25285a997e886e86a05",
+        "zotero:e09a09615a9a79995ffd756fcf67aa3f"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:84051b1f05b8368766ddc3a2195c2324",
+        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:d4a56870e35078a55f7511a07aac9f6e",
+        "zotero:d680e95392def25285a997e886e86a05",
+        "zotero:e09a09615a9a79995ffd756fcf67aa3f"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8707,
+      "topic_cache_token": "e34051bccdbf48ab06250f7515c737d2cf452e0a0bdefd1bf08cd05ce2ab6d0a",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "78bec50fc63c46881d5cc324",
+      "url": "https://arxiv.org/abs/2612.24307",
+      "title": "SIEVE: Scalable Interpretability & EValuation Engine",
+      "source_ids": [
+        "zotero"
+      ],
+      "source_names": [
+        "Zotero 为你推荐"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-16T10:49:09.781751+00:00",
+      "excerpt": "Studying, developing, and deploying large language models (LLMs) requires analyzing their behavior and internal representations. As LLMs are deployed widely, even rare model failure modes can have outsized impact, and researchers need scalable systems for LLM safety and alignment research. We present SIEVE (Scalable Interpretability \\& EValuation Engine): open source infrastructure that supports diverse research workflows, ranging from red-team LLM auditing to real-time model observability. SIEVE supports foundational LLM operations at scale, including harvesting, storing, and viewing conversation rollouts, extracting internal activations associated with behaviors-of-interest, training interpretability models, and experimental cataloging and observability. On existing public research infrastructure, models are audited one at a time, so audit sweeps and internal probe training can take weeks. SIEVE makes compute budget scalable by handling the orchestration of compute so researchers don't have to. SIEVE's scheduler launches jobs by scaling them across a CPU plane, and a GPU plane serves activations from leased GPU pools behind one API. Jobs that need activations are admitted only while their model has ready GPU replicas. Datasets are frozen and content-addressed, so training jobs that fit interpretability models can be traced back to their source data. Over 84 days, our deployment of SIEVE ran over three thousand red-teaming audits and two thousand data-generation runs, training more than eight thousand model probes on 11 base models. One sweep of 1,076 audits, 437 run-hours (18 days run back to back), finished within 42.5 hours of launch. SIEVE has more than 10 active deployments, supporting an agent MCP server and a user-tested front-end web portal. Third-party researchers already use our software to accelerate LLM auditing, internal understanding, and catalog experiments.",
+      "summary": "SIEVE 是一个开源、可扩展的 LLM 可解释性与评估基础设施，通过统一调度 CPU/GPU 支持大规模红队审计、激活提取和探针训练，从而显著加速 LLM 安全与对齐研究。",
+      "summary_kind": "upstream_tldr",
+      "zotero_score": 3.7666867143397664,
+      "authors": [
+        "Jonathan F. Jao",
+        "Victoria R. Li",
+        "Yuxin Xie",
+        "Edward Sun",
+        "Nattaput Namchittai",
+        "Andrew Kyle Lampinen"
+      ],
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.24307v1",
+      "topic_labels": [
+        {
+          "id": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：evaluation。"
+        },
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：training。"
+        },
+        {
+          "id": "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：generation。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.7672,
+      "topic_cache_token": "f13eee43d06230c761315fd1bd01434c7c01090d5135f626964074262424b0b9",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "11ff710b3aa3ce6fcd128a41",
+      "url": "https://arxiv.org/abs/2612.24245",
+      "title": "Machine-Learning Interatomic Potentials for Heavy-Element Adsorption: Hg on Graphene as a First Step Toward Superheavy Elements",
+      "source_ids": [
+        "zotero"
+      ],
+      "source_names": [
+        "Zotero 为你推荐"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-16T10:49:09.781751+00:00",
+      "excerpt": "Pretrained universal machine-learning interatomic potentials (MLIPs) exhibit poor coverage for heavy and superheavy elements (SHEs), while suitable DFT pseudopotentials for such elements also remain scarce. This motivates the development of targeted, narrowly scoped MLIPs trained from scratch on small, carefully curated datasets. As a first step, we construct and validate an MLIP workflow from scratch for Hg, the lighter group-12 homologue of copernicium, using a single Hg adatom on graphene as the test system. Reference data are computed with Quantum ESPRESSO at the PBE+D4 level, which reproduce the site ordering of all-electron results. Seven representative architectures, namely GAP, DeePMD-kit, ALIGNN-FF, NequIP, Allegro, MACE and SevenNet, are trained from scratch on a narrow 81-frame dataset and evaluated with comparable protocols. All potentials reproduce the adsorption geometries to within 0.05 {\\AA}, whereas adsorption energies deviate by up to 55 meV. The spread is traced to sparse sampling of the dissociation limit rather than to the architectures. For weakly bound heavy-element adsorbates, coverage of the desorption coordinate in the reference data therefore matters more than the choice of model. The openly available workflow provides a validated starting point for developing targeted MLIPs for SHEs.",
+      "summary": "该研究以 Hg 在石墨烯上的吸附为测试体系，从零构建并比较七种机器学习原子间势，发现吸附几何高度一致而能量差异主要源于参考数据对解离极限采样不足，表明对弱结合重元素吸附而言数据覆盖脱附坐标比模型选择更关键，并为超重元素靶向 MLIP 开发提供了可验证的工作流起点。",
+      "summary_kind": "upstream_tldr",
+      "zotero_score": 3.6636199451891613,
+      "authors": [
+        "Shiladitya Karmakar",
+        "Miroslav Ilia\\v{s}",
+        "Dipayan Sen"
+      ],
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.24245v1",
+      "topic_labels": [
+        {
+          "id": "zotero:0ed96d5990b979e052f34cb9060b736d",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：graphene。"
+        },
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：learning。"
+        },
+        {
+          "id": "zotero:88f5ef7f6c79483dccdde4317c7916c9",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：dataset。"
+        },
+        {
+          "id": "zotero:950834fd5487f2d3e9c68088822c96be",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：MLIP。"
+        },
+        {
+          "id": "zotero:bbd4b4812b6a362cf5e92be5ce1b0aa9",
+          "facet": "zotero:bbd4b4812b6a362cf5e92be5ce1b0aa9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：DFT。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:0ed96d5990b979e052f34cb9060b736d",
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:88f5ef7f6c79483dccdde4317c7916c9",
+        "zotero:950834fd5487f2d3e9c68088822c96be",
+        "zotero:bbd4b4812b6a362cf5e92be5ce1b0aa9"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:0ed96d5990b979e052f34cb9060b736d",
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:88f5ef7f6c79483dccdde4317c7916c9",
+        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+        "zotero:950834fd5487f2d3e9c68088822c96be",
+        "zotero:bbd4b4812b6a362cf5e92be5ce1b0aa9",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:materials"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8462,
+      "topic_cache_token": "7fd5a475c208b61c3010569c3775e1e98611122450718c5762071bf1aba7b1c2",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "5a588b927fa11e4b1b71caf8",
+      "url": "https://arxiv.org/abs/2612.24641",
+      "title": "SEA: Stateful Execution Environment for Conversational Big Data Analytics",
+      "source_ids": [
+        "zotero"
+      ],
+      "source_names": [
+        "Zotero 为你推荐"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents",
+        "tools"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-16T10:49:09.781751+00:00",
+      "excerpt": "Large language model (LLM) agents are increasingly applied to data analytics, but existing systems often treat each user request independently, leading to inefficiency and fragmented multi-turn interactions. We argue that effective agents must operate within environments that encode the inherent structure of the domain. In the case of conversational big data analytics, this structure follows a predictable workflow - from data discovery to subsetting, analysis, and presentation. This reframes the agent's role from complex, open-ended planning to a more tractable task: strategically selecting where to resume a structured process to maximize state reuse. To this end, we introduce the Stateful Execution Environment (SEA), a framework that models this workflow as a directed acyclic graph and separates high-latency data subsetting from low-latency insight generation. A dual-representation state model enables the LLM-based planner to reason over lightweight symbolic summaries while execution operates over full computational artifacts. On the new GloboMart benchmark for conversational analytics, SEA achieves over 95% planner accuracy, 84% end-to-end correctness, and a 36% reduction in latency for follow-up queries. Our results highlight a general design principle: structuring environments with workflow priors can make LLM agents more efficient, reliable, and transparent. Code: https://github.com/ajayanilkumar/SEA-Stateful-Execution-Environment-for-Conversational-Big-Data-Analytics . Data: https://huggingface.co/datasets/ajay-anil-kumar/Globo-Mart",
+      "summary": "该论文提出有状态执行环境 SEA，将对话式大数据分析建模为 DAG 工作流并让 LLM 规划器选择最佳复用状态的恢复点，从而在 GloboMart 基准上实现超 95% 规划准确率、84% 端到端正确率和 36% 后续查询延迟降低。",
+      "summary_kind": "upstream_tldr",
+      "zotero_score": 3.640206642591881,
+      "authors": [
+        "Rohit Kumar",
+        "Ajay Anil Kumar"
+      ],
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.24641v1",
+      "topic_labels": [
+        {
+          "id": "zotero:8f22e62349472c4815f4275fbcf89c76",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：language model、agent。"
+        },
+        {
+          "id": "zotero:cbe25e69baacf9dbe849320b1f3aa4a1",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：representation、analysis。"
+        },
+        {
+          "id": "zotero:e09a09615a9a79995ffd756fcf67aa3f",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：benchmark。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1",
+        "zotero:e09a09615a9a79995ffd756fcf67aa3f"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1",
+        "zotero:e09a09615a9a79995ffd756fcf67aa3f"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8794,
+      "topic_cache_token": "1be7f991370c68a9b9e9d1e0d6fef4db1ccd5594fcee789db9cd484b3fa6c921",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "d09464e3990e15552fff190a",
+      "url": "https://arxiv.org/abs/2612.23039",
+      "title": "MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms",
+      "source_ids": [
+        "zotero"
+      ],
+      "source_names": [
+        "Zotero 为你推荐"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "papers"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-16T10:49:09.781751+00:00",
+      "excerpt": "Constraint Acquisition and Mathematical Programming (MP) model mining from domain knowledge artifacts have been reported in ways that are hard to compare and reproduce. This is due to the absence of broadly accepted experimental protocols, the use of bespoke benchmarks, ad-hoc quality measures, incompatible data formats, and differing MP model representations. This paper presents the MPMMine Leaderboard, a benchmarking and reporting platform that supports fair, reproducible, and statistically grounded comparisons of MP model-discovery approaches based on a common experimental basis. It runs each algorithm inside an isolated container, using a lightweight adapter to map standardized training data into implementation-specific input formats and to translate the mined MP models back into MiniZinc. Benchmarks come from the MPMMine dataset and can be executed either locally or on distributed clusters via Slurm. Evaluation uses k-fold cross validation over multiple ground-truth formulations, parameter instances, and training-set sizes, yielding informative measures along with aggregated means and confidence intervals. The platform enables researchers to study how much MP model structure can be recovered from different types of domain knowledge, such as solutions, non-solutions, natural-language descriptions, and combinations of these artifacts. It also provides an evaluation infrastructure for testing new methods against established results, supporting regression testing, ablation studies, and reproducibility. It allows controlled comparisons of otherwise incompatible implementations of entirely different approaches, including symbolic methods, evolutionary search, formal techniques, and generative AI.",
+      "summary": "本文提出 MPMMine Leaderboard，一个基于容器化适配、统一基准数据和统计评估的基准平台，用于公平、可复现地比较数学规划模型挖掘算法（包括符号方法、进化搜索、形式化技术和生成式 AI 等）。",
+      "summary_kind": "upstream_tldr",
+      "zotero_score": 3.636421437644448,
+      "authors": [
+        "Tomasz P. Pawlak",
+        "Rafa{\\l} Stachowiak"
+      ],
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.23039v1",
+      "topic_labels": [
+        {
+          "id": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：dataset、evaluation。"
+        },
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：training。"
+        },
+        {
+          "id": "zotero:6cf6e73aa2ca09bd99cf9796065670d8",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：regression。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:6cf6e73aa2ca09bd99cf9796065670d8"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:6cf6e73aa2ca09bd99cf9796065670d8",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.898,
+      "topic_cache_token": "d2109a16fdc6a1d5421da641bef62c5c13e09e78cd54091aa80f2abfc742b80b",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "8e3ea5c1fb3f03bf4407ac08",
+      "url": "https://arxiv.org/abs/2612.23782",
+      "title": "Revisiting delta-learning for reliable adaptation of universal interatomic potentials",
+      "source_ids": [
+        "zotero"
+      ],
+      "source_names": [
+        "Zotero 为你推荐"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-16T10:49:09.781751+00:00",
+      "excerpt": "Adapting universal machine-learned interatomic potentials requires both accurate predictions and reliable behavior in atomistic simulations. Here we revisit delta-learning as a simple adaptation strategy, adding an independent, lightweight moment tensor correction to a frozen pretrained MACE potential. We compare this approach with five fine-tuning strategies through benchmarks spanning the thermodynamic and transport properties of liquid water, defect and dislocation behavior in tungsten, and equations of state and phase transitions in silica. Delta-learning achieves competitive accuracy across these diverse applications. Both delta-learning and replay-based fine-tuning successfully complete all tested calculations, whereas the other strategies exhibit instabilities or convergence difficulties in some simulation settings despite improved held-out prediction errors. Analysis of failure pathways further shows that delta-learning can retain the base model's physically reasonable energy response beyond the adaptation data. These results establish lightweight delta-learning as a strong practical baseline that combines predictive accuracy with simulation reliability without requiring pretraining-data replay. They also demonstrate the importance of evaluating adapted potentials through application-level properties and simulation outcomes, alongside held-out errors.",
+      "summary": "该论文重新审视 delta-learning，通过在冻结的 MACE 势上添加轻量级矩张量修正来适配通用原子间势，并在水、钨和二氧化硅等多项基准中证明其无需重放预训练数据即可兼顾预测精度与模拟可靠性，是适应通用势的强实用基线。",
+      "summary_kind": "upstream_tldr",
+      "zotero_score": 3.599723864905233,
+      "authors": [
+        "Wenwen Li",
+        "Nontawat Charoenphakdee",
+        "Yuta Tsuboi",
+        "So Takamoto"
+      ],
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.23782v1",
+      "topic_labels": [
+        {
+          "id": "zotero:5c29e6d91274150f2721aa941ccb4fb3",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：pretraining、fine-tuning。"
+        },
+        {
+          "id": "zotero:cbe25e69baacf9dbe849320b1f3aa4a1",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：prediction、analysis。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:5c29e6d91274150f2721aa941ccb4fb3",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1"
+      ],
+      "topic_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:5c29e6d91274150f2721aa941ccb4fb3",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:materials"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.9077,
+      "topic_cache_token": "0ce9f2ec838a563497a6c16ac2242f2b7f27a1d8358c60adf4c8c2aada7badd4",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "609385b6602b3d53b5478dac",
+      "url": "https://arxiv.org/abs/2612.24899",
+      "title": "The fate of a grain boundary is governed by its network environment",
+      "source_ids": [
+        "zotero"
+      ],
+      "source_names": [
+        "Zotero 为你推荐"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-16T10:49:09.781751+00:00",
+      "excerpt": "Polycrystalline materials derive many of their properties from networks of interacting grain boundaries that evolve during processing. Although models and theories of grain growth have advanced considerably, it remains difficult to determine which features of real grain-boundary networks control their evolution. Here we train a graph neural network with topology-aware physical constraints directly on four-dimensional (three-dimensional space- and time-resolved) synchrotron diffraction contrast x-ray tomography data comprising more than 20,000 tracked grain boundaries to predict whether individual boundaries persist, appear, or disappear upon annealing. The model correctly classifies over 84% of topological events and transfers successfully to new experimental conditions. Analysis of the trained model reveals that the fate of a boundary is governed by network environment rather than by boundary properties alone. Comparison with phase-field simulations further identifies which descriptors are missing from current grain-growth models, providing a roadmap for incorporating experimentally-observed network effects into predictive theories of microstructure evolution.",
+      "summary": "该研究利用拓扑感知物理约束的图神经网络，基于四维同步辐射衍射衬度X射线断层扫描数据预测退火中晶界的存续、出现或消失，发现晶界的命运主要由其网络环境而非晶界自身性质决定，并据此指出当前晶粒长大模型所缺失的关键描述符。",
+      "summary_kind": "upstream_tldr",
+      "zotero_score": 3.5734935255571947,
+      "authors": [
+        "V. S. Venkatesh",
+        "Y. Zhang",
+        "W. Ludwig",
+        "P. Staublin",
+        "K. Thornton",
+        "A. J. Shahani"
+      ],
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.24899v1",
+      "topic_labels": [
+        {
+          "id": "zotero:57fe42acf5db51a4a1e1c311558d8ad7",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：graph neural network。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:57fe42acf5db51a4a1e1c311558d8ad7"
+      ],
+      "topic_ids": [
+        "zotero:57fe42acf5db51a4a1e1c311558d8ad7",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:materials"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.9135,
+      "topic_cache_token": "6b11f2a9b5d3586e66e105812b69092c3a7356be38cfb984614c185fc9e3b827",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "433c98ec3607eab3d4b31dd3",
+      "url": "https://arxiv.org/abs/2612.22966",
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "source_ids": [
+        "zotero"
+      ],
+      "source_names": [
+        "Zotero 为你推荐"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents",
+        "tools"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-16T10:49:09.781751+00:00",
+      "excerpt": "To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditability paradigm comprising three interrelated mechanisms: evidence admission rules, which require every parameter to carry source, justification, rationale, and lifecycle status before downstream propagation; a dependency-aware recursive failure mechanism that recursively flags affected computations and geometric data as expired upon input changes; and a hard-coded gating mechanism at the code level that rejects invalid or incomplete operations at the tool layer. A master design agent coordinates CAD modeling and CAE analysis agents, driving Autodesk Inventor and ANSYS Workbench through an MCP bridge. Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data. The effectiveness of this approach is validated through four institutional experiments and two engineering case studies. The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives. The code-level gating mechanism lowers the success rate of incorrect tool execution sequences from 9.2% to 2.6%. Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability.",
+      "summary": "本文提出一种LLM驱动、证据约束的多智能体框架，通过证据准入、依赖感知递归失效和代码级门控协调CAD/CAE，实现可审计的机械设计闭环验证，并将陈旧值下游泄漏降低86.9%、错误工具序列成功率从9.2%降至2.6%。",
+      "summary_kind": "upstream_tldr",
+      "zotero_score": 3.5167460830287576,
+      "authors": [
+        "Haoxuan Liu",
+        "Mingjiu Yang",
+        "Yaxuan Bo",
+        "Xuesong Shen",
+        "Liyuan Jiang",
+        "Ming Kong"
+      ],
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.22966v1",
+      "topic_labels": [
+        {
+          "id": "zotero:8f22e62349472c4815f4275fbcf89c76",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：language model、agent。"
+        },
+        {
+          "id": "zotero:cbe25e69baacf9dbe849320b1f3aa4a1",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：representation、analysis。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1"
+      ],
+      "topic_ids": [
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8287,
+      "topic_cache_token": "c01e9aaf6c81864f0a8375ce3c87113778bd8e66129ef371b7f220f7835de933",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "3c060795a4faf6322dfacf7d",
+      "url": "https://arxiv.org/abs/2612.24695",
+      "title": "NL2KS: Generating Kripke Structures from Natural Language",
+      "source_ids": [
+        "zotero"
+      ],
+      "source_names": [
+        "Zotero 为你推荐"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "papers"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-16T10:49:09.781751+00:00",
+      "excerpt": "Model checking can verify a system only against a formal model of it, and besides state explosion a second obstacle comes earlier: writing that model from an informal description is still a manual, error-prone step. We study whether large language models (LLMs) can take over this step, and how to measure it exactly: a model checker cannot tell whether a model is the one a text describes, but bisimulation with a reference model can. We introduce NL2KS, a benchmark of 3{000 explicit descriptions paired with Kripke structures from five domains, with 2 to 28 states and six difficulty levels, correct by construction and automatically checked against the text. LLMs answer in a canonical text that a deterministic parser turns into a Kripke structure, compared with the ground truth by bisimulation up to the renaming of propositions, with no human or LLM judge. On two domains unseen in training and with few-shot prompts, a 9B model fine-tuned with QLoRA reaches 92.4% bisimilar answers, against 57.0% before fine-tuning and 79.6\\% for Gemini~3.5 Flash-Lite: it is significantly better than Gemini, not significantly different from a 31B model in most fine-tuning runs, and below the strongest model we evaluate, a 27B. The remaining errors concentrate on structures larger than any training example and on the most indirect descriptions.",
+      "summary": "论文提出 NL2KS 基准，用互模拟自动评估 LLM 从自然语言生成 Kripke 结构的能力，并证明经 QLoRA 微调的 9B 模型在未见领域少样本下达到 92.4% 的互模拟正确率，显著优于 Gemini 3.5 Flash-Lite，且接近更大模型的表现。",
+      "summary_kind": "upstream_tldr",
+      "zotero_score": 3.4782382965277,
+      "authors": [
+        "Andrea Capone",
+        "Angelo Ciaramella",
+        "Francesco Noviello",
+        "Vadim Malvone",
+        "Aniello Murano"
+      ],
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.24695v1",
+      "topic_labels": [
+        {
+          "id": "zotero:5c29e6d91274150f2721aa941ccb4fb3",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：fine-tuning。"
+        },
+        {
+          "id": "zotero:e09a09615a9a79995ffd756fcf67aa3f",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：benchmark。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:5c29e6d91274150f2721aa941ccb4fb3",
+        "zotero:e09a09615a9a79995ffd756fcf67aa3f"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:5c29e6d91274150f2721aa941ccb4fb3",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:e09a09615a9a79995ffd756fcf67aa3f"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.876,
+      "topic_cache_token": "efb7643aea3106a53333f1eab0ccd7aa8567a2765d6b107080de6cf4bfbefdc1",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "6319edeff561eb3fddf5277b",
+      "url": "https://arxiv.org/abs/2612.23805",
+      "title": "Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift",
+      "source_ids": [
+        "zotero"
+      ],
+      "source_names": [
+        "Zotero 为你推荐"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents",
+        "tools"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-16T10:49:09.781751+00:00",
+      "excerpt": "Unlike software engineering, where code is ground truth and retries are free, industrial agents operate over long horizons where enterprise records silently drift out of sync with physical reality. We study how to pair an LLM agent with an exact optimization solver in a simulated aerospace certification plant where approvals lapse, labs drift, and parts share test articles. Offering the solver as an advisory tool while the agent keeps execution yields no gain over the unassisted model. Inverting control, so the agent states what it believes the records say and hands execution to the solver, raises mean performance by 16.0 points (58.5 to 74.5 out of 100), quintuples 3-run reliability (all three runs reach 70 on 10 of 24 episodes, against 2), and points the same way in two open-weight model families (+17.2 and +5.2). Counterfactual replays show that disciplined pre-reuse testing (+29.6 points) drives more of this gain than exact scheduling (+11.8). Checking the agent's stated facts against live tables before execution (flagging mismatches without giving answers) makes the model use the solver on every run (+12.6 points over paired unassisted runs). Finally, when records change mid-horizon after hand-off, only interruptible execution (halting and returning control when records drift) clearly beats the unassisted model (+29.0 points on disrupted cases). Across this plant and a second automotive sourcing pilot, reliability depends on how work and authority are split: letting the agent interpret messy records, letting deterministic software execute and verify, and returning control the moment reality shifts.",
+      "summary": "该论文表明，在工业记录持续漂移的场景中，LLM智能体与精确求解器的最佳分工是让智能体解释并陈述记录认知、由求解器执行与验证、并在现实变化时立即交还控制权，这种“建议—执行—验证”模式使平均性能提升16.0分并显著提高可靠性。",
+      "summary_kind": "upstream_tldr",
+      "zotero_score": 3.4231393551283844,
+      "authors": [
+        "Shivraj S. Bhatti",
+        "Harshal Nahane"
+      ],
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.23805v1",
+      "topic_labels": [
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：optimization。"
+        },
+        {
+          "id": "zotero:8f22e62349472c4815f4275fbcf89c76",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：agent。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:8f22e62349472c4815f4275fbcf89c76"
+      ],
+      "topic_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8f22e62349472c4815f4275fbcf89c76"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.7816,
+      "topic_cache_token": "e6692142fb3dd74c35bc10b248650c7e02a94e25c22ee63ea36f94c156e6f8c1",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "53e2502d07f361b53431797a",
+      "url": "https://arxiv.org/abs/2612.23572",
+      "title": "UniMS: Unified Bidirectional Modeling of Molecules and Mass Spectra",
+      "source_ids": [
+        "zotero"
+      ],
+      "source_names": [
+        "Zotero 为你推荐"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "chemistry",
+        "tools"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-16T10:49:09.781751+00:00",
+      "excerpt": "Identifying unknown small molecules from tandem mass spectra and predicting spectra from molecular structures are complementary tasks with conflicting representation requirements: identification benefits from robustness to changing experimental conditions, whereas simulation must capture how collision energy and ionization chemistry alter fragmentation. Existing approaches typically train separate specialist models--often chaining external formula predictors, fingerprint encoders, forward simulators, and generators--limiting information transfer between forward and inverse modeling. We introduce UniMS, a unified bidirectional model that addresses this tension via shared peak-set and molecular-graph Transformers paired with task-specific low-rank adapters. Within one checkpoint and with zero external learned predictors at inference, UniMS performs mass retrieval, formula retrieval, exact-mass forward simulation, and database-free de novo generation both with and without a known chemical formula. Its internal forward simulator closes the loop between forward and inverse modeling: the same simulator generates synthetic exact-mass training spectra for 8.9 million unlabeled molecules and verifies candidate structures at inference alongside peak-atom alignment and an embedded Set-Transformer ranker. On MassSpecGym, UniMS reaches 20.35% Top-10 known-formula and 12.90% Top-10 unknown-formula de novo accuracy, 57.44% full-test mass retrieval Hit@1, and 0.5447 Jensen-Shannon similarity on the simulation challenge, advancing retrieval, leading distribution agreement, and setting new state of the art for database-free structure elucidation. Code is available at https://github.com/Lee612-1/UniMS.",
+      "summary": "UniMS 提出一个统一的双向分子-质谱建模框架，通过共享峰集与分子图 Transformer 及任务特定低秩适配器，在单一模型中同时实现质谱检索、公式检索、正向模拟和无数据库全新生成，并利用内部模拟器闭环生成训练数据与验证候选结构，在 MassSpecGym 上取得多项最先进性能。",
+      "summary_kind": "upstream_tldr",
+      "zotero_score": 3.4205564374633157,
+      "authors": [
+        "Yanting Li",
+        "Lei Wang",
+        "Wen-Cai Ye",
+        "Enyan Dai",
+        "Li Liu"
+      ],
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.23572v1",
+      "topic_labels": [
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：training。"
+        },
+        {
+          "id": "zotero:29132f3642c19e5c9b71889c7fc63ddf",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：robustness。"
+        },
+        {
+          "id": "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：generation。"
+        },
+        {
+          "id": "zotero:88f5ef7f6c79483dccdde4317c7916c9",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：database。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:29132f3642c19e5c9b71889c7fc63ddf",
+        "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+        "zotero:88f5ef7f6c79483dccdde4317c7916c9"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:29132f3642c19e5c9b71889c7fc63ddf",
+        "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:6cb94419e4a077231731f17d61098d95",
+        "zotero:88f5ef7f6c79483dccdde4317c7916c9"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:chemistry"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8193,
+      "topic_cache_token": "07aa806b7f708374d74939cc1e9efb4ccf5b27d54aaa335bd9461dabb5f091a9",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "ac620dead4a83c8abdb6f938",
+      "url": "https://arxiv.org/abs/2612.23020",
+      "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+      "source_ids": [
+        "zotero"
+      ],
+      "source_names": [
+        "Zotero 为你推荐"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents",
+        "tools"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-16T10:49:09.781751+00:00",
+      "excerpt": "Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, continued advances in numerical optimization have steadily expanded the toolbox of potential solver methods, configurations, and complementary procedures. This has made it increasingly difficult to identify which method to use on a particular problem instance. Moreover, available computational resources add an important dimension to method selection and configuration, in particular when many problems must be solved in a limited amount of time using shared resources. To address this challenge, we introduce OPTAgent, an agentic policy-synthesis framework that leverages LLMs to construct method selection and configuration policies from a toolbox of optimization solvers. During offline discovery, an LLM proposes and searches a space of compact decision-tree policies that allocates a computational budget to method(s) and their configurations to solve collections of problems. At deployment, the compiled deterministic policy replaces the LLM, avoiding the reliability risks of black-box method selection during execution.",
+      "summary": "OPTAgent 是一个利用 LLM 离线合成紧凑决策树策略、从优化求解器工具箱中自动选择与配置方法并分配计算预算，且在部署时以确定性策略替代 LLM 以避免黑箱选择风险的代理式策略合成框架。",
+      "summary_kind": "upstream_tldr",
+      "zotero_score": 3.4184560378707674,
+      "authors": [
+        "Hanyang Jiang",
+        "Changkun Guan",
+        "Miao Li",
+        "Danlin Li",
+        "Sikai Cheng",
+        "Pascal Van Hentenryck",
+        "Russell Bent"
+      ],
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.23020v1",
+      "topic_labels": [
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：optimization。"
+        },
+        {
+          "id": "zotero:d4a56870e35078a55f7511a07aac9f6e",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：LLM。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:d4a56870e35078a55f7511a07aac9f6e"
+      ],
+      "topic_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:d4a56870e35078a55f7511a07aac9f6e"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.9048,
+      "topic_cache_token": "0b354a3611008f9abcc7d827d90620a4510169902f37034ccabdbc3189d1cf00",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "3e81fa2542929b36103f118e",
+      "url": "https://arxiv.org/abs/2612.23354",
+      "title": "Accelerated thermomechanics of polycrystals with symmetry-aware machine learning",
+      "source_ids": [
+        "zotero"
+      ],
+      "source_names": [
+        "Zotero 为你推荐"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-16T10:49:09.781751+00:00",
+      "excerpt": "Predicting the bulk thermomechanical response of polycrystalline ceramics is critical for engineering applications in high-temperature environments. The effective response of a polycrystal is influenced by the anisotropic elasticity and heat conduction within its grains, and the thermal resistance of its grain boundaries. Direct microstructure-resolving simulations of polycrystals are computationally expensive and do not provide a functional dependence of the response on the microstructure or applied loading. Motivated by these deficiencies, graph neural networks (GNN) have emerged as efficient surrogates for such simulations. However, existing GNN approaches do not exploit the symmetry of the constituent crystals, which must therefore be learned from the data at the expense of data efficiency. Further, there is no guarantee of invariance under the appropriate symmetry group. In this work, we propose and compare strategies for incorporating relevant symmetries into GNN surrogates of polycrystals through several inductive and observation biases. Using the variational principles of elasticity and heat conduction, we decompose the polycrystal response into contributions of the individual grains and grain boundaries, and use these as the predictive targets. We demonstrate our approach on cubic and hexagonal polycrystalline silicon carbide, a standard high-temperature ceramic. Models with symmetry as an inductive bias outperform those that learn it from data augmentation, particularly in the low-data regime. Though they are trained only on the local contributions, the surrogates recover the effective stiffness and conductivity tensors to within 1.5% of direct simulation on average. Our framework makes it feasible to explore various tasks that would be prohibitively expensive with direct simulation.",
+      "summary": "本文提出将晶体对称性作为归纳偏置融入图神经网络代理模型，通过分解晶粒与晶界贡献来高效预测多晶陶瓷的热力学响应，在低数据下优于数据增强方法，并能以约1.5%的平均误差复现直接模拟得到的有效刚度与导热张量。",
+      "summary_kind": "upstream_tldr",
+      "zotero_score": 3.396794343332743,
+      "authors": [
+        "Julian Schmid",
+        "Aaditya Rau",
+        "Teddy Koker",
+        "Spencer Wyant",
+        "Ra\\'ul Radovitzky",
+        "Tess Smidt",
+        "Ryley McConkey"
+      ],
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.23354v1",
+      "topic_labels": [
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：learning。"
+        },
+        {
+          "id": "zotero:57fe42acf5db51a4a1e1c311558d8ad7",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：GNN。"
+        },
+        {
+          "id": "zotero:d05fd259021f78cf27fb6def1ecb915e",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：ceramic。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:57fe42acf5db51a4a1e1c311558d8ad7",
+        "zotero:d05fd259021f78cf27fb6def1ecb915e"
+      ],
+      "topic_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:57fe42acf5db51a4a1e1c311558d8ad7",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1",
+        "zotero:d05fd259021f78cf27fb6def1ecb915e"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:materials"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.94,
+      "topic_cache_token": "8d060f8db14d4b421eedbf5bdf39a43538505a847b529853f1fe7647c8824e9a",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "1c440fa0acf91033f55c4b37",
+      "url": "https://arxiv.org/abs/2612.24136",
+      "title": "Reasoning Geometry Guides Agentic Reinforcement Learning",
+      "source_ids": [
+        "zotero"
+      ],
+      "source_names": [
+        "Zotero 为你推荐"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents",
+        "tools"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-16T10:49:09.781751+00:00",
+      "excerpt": "Reinforcement learning with verifiable outcomes allows language models to learn from task success and failure. Sparse terminal rewards, however, give little indication of which intermediate decisions contributed to either outcome. Step-level supervision provides more detailed feedback, but human annotations are costly and difficult to reuse across tasks. Dimensional compression and information volume in a model's internal representations provide a way to measure reasoning ability without reference answers. Can a geometric measure that distinguishes reasoning ability across models also guide credit assignment among successive decisions within a single model? To test this possibility, we introduce Geometry-Modulated Turn-level Advantages (GEMTA) for multi-turn tool use. We first compute a relative advantage from the verifiable returns of trajectories sampled for the same task. We then use the manifold geometry of the reasoning segment before each tool call to adjust the magnitude of the advantage for that turn. In trajectories with above-average returns, steps with geometric scores above the initial reference value receive stronger positive reinforcement. In trajectories with below-average returns, these steps receive a smaller penalty. We evaluated two model families on six benchmarks for multi-turn agent interaction. GEMTA outperformed both the base policy and outcome-only reinforcement learning in all twelve evaluations. The largest gain over outcome-only training was 10.24 points. On all four benchmarks with token counts, one model produced shorter outputs despite having no explicit length penalty during training. Output token counts fell by up to 40.3% relative to the base policy. These results indicate that the geometry used to measure reasoning ability can also guide credit assignment, enabling models to learn from terminal rewards without human step annotations.",
+      "summary": "该论文提出 GEMTA，利用每次工具调用前推理片段的流形几何来调制回合级优势分配，从而在仅有终端奖励的多轮智能体强化学习中实现无需人工步骤标注的细粒度信用分配，并在多个基准上显著优于基线且缩短输出。",
+      "summary_kind": "upstream_tldr",
+      "zotero_score": 3.3961623203529703,
+      "authors": [
+        "Yanbiao Ma",
+        "Zhe Qian",
+        "Yashu Liu",
+        "Ling Huang",
+        "Mingmian Wang",
+        "Hongyue Chen",
+        "Hehan Li",
+        "Hanmeng Liu",
+        "Xiaohu Ren",
+        "Jiqing Sun",
+        "Peizhi Xu",
+        "Jiazheng Sun",
+        "Guorun Yao",
+        "Xitin Wang",
+        "Ji-Rong Wen"
+      ],
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.24136v1",
+      "topic_labels": [
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：learning、training。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87"
+      ],
+      "topic_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.9355,
+      "topic_cache_token": "5688919079ab18f5a6d5242c6daa74244c2e342ac2e06bc7cef99959c124567f",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "4a7e518675b2015002e46af5",
+      "url": "https://arxiv.org/abs/2612.24920",
+      "title": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
+      "source_ids": [
+        "zotero"
+      ],
+      "source_names": [
+        "Zotero 为你推荐"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents",
+        "tools"
+      ],
+      "published_at": null,
+      "first_seen": "2026-12-16T10:49:09.781751+00:00",
+      "excerpt": "Earth Observation (EO) uses satellite and aerial imagery to monitor the Earth's surface, supporting critical applications in infrastructure, agriculture, and climate change. As governments and industry scale EO pipelines, reliable automation has become essential. Yet, current Vision-Language Models are limited to coarse-grained perception, struggling to execute the precise, multi-step reasoning required for operational decision-making. Recent evaluations on benchmarks like GeoBench-VLM highlight this shortcoming: even state-of-the-art models show low accuracy and frequently struggle with tasks requiring precise numerical reasoning and domain-specific knowledge, such as object counting, crop-type classification, and assessing vegetation health. These limitations stem from their static, monolithic inference pipeline, which prevents adaptive analysis and error correction. To address these limitations, we introduce GeoScout-Agent, an autonomous agentic framework designed to overcome these constraints by coupling GPT-5-mini's tool capabilities. The system built upon LangChain dynamically invokes code execution, progressive zooming, sharpening, and external context verification, while DINOv3 and SAM3 provide zero-shot segmentation and high-quality feature extraction for richer LLM context. This coordinated framework enables the model to iteratively decompose, validate, and refine its predictions rather than relying on a single forward pass. Evaluated on GeoBench-VLM, our approach achieves substantial gains over standard VLM baselines. GeoScout-Agent consistently resolves intermediate failures, improves geospatial understanding, and achieves a relative 17.3% improvement across the evaluated tasks over the baseline approach.",
+      "summary": "提出 GeoScout-Agent——一个面向地球观测的工具增强迭代感知智能体框架，通过动态调用代码执行、渐进缩放/锐化与外部上下文验证，并结合 DINOv3/SAM3 的零样本分割与特征提取，使视觉语言模型能够迭代分解、验证和修正预测，从而在 GeoBench-VLM 上相较基线取得 17.3% 的相对提升。",
+      "summary_kind": "upstream_tldr",
+      "zotero_score": 3.3925445442558324,
+      "authors": [
+        "Atul Dev",
+        "Shivank Garg",
+        "Gaurav Kumar Nayak"
+      ],
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.24920v1",
+      "topic_labels": [
+        {
+          "id": "zotero:8f22e62349472c4815f4275fbcf89c76",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：agent。"
+        },
+        {
+          "id": "zotero:cbe25e69baacf9dbe849320b1f3aa4a1",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：analysis。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1"
+      ],
+      "topic_ids": [
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8509,
+      "topic_cache_token": "66ff96afef5d535043b82dc7f22f0aa35062dfef3a907370ed1a861356c2985e",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
     {
       "id": "bf1a2fc878237efc540c91be",
       "url": "https://doi.org/10.1002/adma.76163",
@@ -74,7 +1310,8 @@
       "topic_coverage": 0.6,
       "topic_cache_token": "e3da27295e1444889774ea08c36c00d769cecffd0d117fcaf5fe8ea89d7f4a25",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "topic_history": []
     },
     {
       "id": "3ba6e2c94565bf9cc896b017",
@@ -147,7 +1384,8 @@
       "topic_coverage": 0.1538,
       "topic_cache_token": "4357a69e3130aacba75664afd6bf9540115f0a723391b53c4ef163654b544e50",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "topic_history": []
     },
     {
       "id": "652f0e402444948a0237c26e",
@@ -220,7 +1458,8 @@
       "topic_coverage": 0.9,
       "topic_cache_token": "76815b3f7f4d918cfd30696e369e7f8e84ed44207a5952748f8554a0dc1c7303",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "topic_history": []
     },
     {
       "id": "4d7f25401c49aaab2192e10f",
@@ -293,7 +1532,8 @@
       "topic_coverage": 0.3333,
       "topic_cache_token": "715f090d89d179ecf63f5a72cd76b4b9ba120c7dff867840ef7c9da32a4c2937",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "topic_history": []
     },
     {
       "id": "3d86f5bcfeb08503e0c40a4e",
@@ -419,7 +1659,8 @@
       "topic_coverage": 0.7391,
       "topic_cache_token": "446b31bceac3dabeb954ea7856024ac02d00bfeff0ecd03ff616dd6a930665e8",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "topic_history": []
     },
     {
       "id": "f32437f6f03eec581593db01",
@@ -658,13 +1899,16 @@
       "url": "https://arxiv.org/abs/2612.24873",
       "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
       "source_ids": [
-        "arxiv-ai4s"
+        "arxiv-ai4s",
+        "zotero"
       ],
       "source_names": [
-        "arXiv / AI4S"
+        "arXiv / AI4S",
+        "Zotero 为你推荐"
       ],
       "group": "science",
       "groups": [
+        "papers",
         "science"
       ],
       "type": "paper",
@@ -675,8 +1919,8 @@
       "published_at": "2026-12-15T16:54:03+00:00",
       "first_seen": "2026-12-16T10:17:26.549356+00:00",
       "excerpt": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, noisy or delayed, and where apparently plausible analytical decisions may only be shown to be incorrect through later independent or experimental validation. An agent must therefore decide what to keep from its experience before knowing whether it was correct. Here we introduce a new class of self-improving AI agent, which we call DiME (Distilled Memory Evolution) agents. DiME agents come equipped with an external memory coupled with a fixed language model. The external memory continually evolves and is distilled through experience enabling the agents to improve given scientific experience without model retraining or correct-answer labels. On BioMysteryBench's open-ended bioinformatics problems on real data, a DiME agent built on Claude Opus 5.5 reaches 85.6%, above the best leaderboard entry, and one built on DeepSeek V4.1 Flash rises from 67.8% to 76.7%. Gains hold on six further benchmarks, and memory transfers between agents. In Crohn's disease, principles learned on practice tasks change how a DiME agent analyses a published study's unseen data, and blinded experts prefer its interpretations to those made without DiME. Most drug targets it nominates keep their direction of change in an independent cohort of over 3,000 patients. With readable, checkable memory, DiME agents could accumulate methodology in biomedical and other sciences where confirmation comes late.",
-      "summary": "DiME智能体为固定语言模型配备可演化的外部记忆，在无需模型重训练或正确答案标签的情况下，通过经验蒸馏积累方法学知识，并在BioMysteryBench等基准上报告了性能提升。对科研人员而言，该记忆可读可核查，有望在反馈缺失、嘈杂或延迟的生物医学等领域积累可复用的分析策略，但所报告的性能提升和方向一致性仍属原文结果，尚待独立验证。",
-      "summary_kind": "ai_summary",
+      "summary": "本文提出DiME（蒸馏记忆进化）智能体，通过可读、可迁移的外部记忆让固定语言模型无需重训练或正确答案标签即可持续积累科研经验，并在生物医学基准、真实数据分析及独立患者队列验证中实现性能提升和更受专家认可的发现。",
+      "summary_kind": "upstream_tldr",
       "authors": [
         "Chen Jin",
         "Kexin Xu",
@@ -734,12 +1978,9 @@
       "topic_cache_token": "334de269f1eefb644730855e4033e9ff973eed7ab8baa8bc24c826acb679efdc",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical",
-      "summary_basis": {
-        "kind": "public_html",
-        "url": "https://arxiv.org/html/2612.24873",
-        "sha256": "bd93862825200dec19a7cb6d32ef3a807d02f757946790302698d750e5585042",
-        "chars": 12000
-      }
+      "zotero_score": 3.521584082034741,
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.24873v1"
     },
     {
       "id": "d7bdb98940fcd14ed2ce1cf8",
@@ -2398,13 +3639,16 @@
       "url": "https://arxiv.org/abs/2612.24405",
       "title": "SciHelix: Role-Aware Evidence Routing for Heterogeneous Knowledge Composition in Scientific Agents",
       "source_ids": [
-        "arxiv-ai4s"
+        "arxiv-ai4s",
+        "zotero"
       ],
       "source_names": [
-        "arXiv / AI4S"
+        "arXiv / AI4S",
+        "Zotero 为你推荐"
       ],
       "group": "science",
       "groups": [
+        "papers",
         "science"
       ],
       "type": "paper",
@@ -2415,8 +3659,8 @@
       "published_at": "2026-12-15T12:48:08+00:00",
       "first_seen": "2026-12-16T10:17:26.549356+00:00",
       "excerpt": "Scientific agents may retrieve the right formula yet overlook a tool that supplies a missing input, especially when the tool comes from another field and uses different terminology. We introduce SciHelix, a role-aware routing plug-in that searches across sources, domains, and knowledge types for resources whose outputs can supply inputs missing from an existing selector's plan. From paired solver trials, SciHelix learns to combine these input-output matches with semantic relevance to decide whether the plan suffices and, if needed, which resource to add. In 21,840 paired runs with a Qwen3.5-9B agent, SciHelix raises accuracy by 0.88 to 3.63 percentage points across five benchmarks, with heterogeneous evidence involved in 391 of 511 successful corrections. The agent retains at least 96.3% of initially correct answers on each benchmark, and 59.3% of runs use no extra tokens despite a 46.4\\% increase in total token use. SciHelix thus helps agents build on existing selectors by adding heterogeneous knowledge where it is needed, with gains that vary across benchmarks. Code is available at https://github.com/ZUST-BIT/SciHelix.",
-      "summary": "本文提出 SciHelix，一种角色感知的证据路由插件，在已有选择器生成的证据计划基础上，跨来源、领域和知识类型匹配资源的输入输出角色，并利用配对求解试验学习判断计划是否充分以及是否补充资源。在五个基准和 21,840 次配对运行中，该插件被用于提升 Qwen3.5-9B 智能体的准确率，但原文报告的结果因基准而异，且总 token 使用增加 46.4%，其中 59.3% 的运行不需要额外 token；这些数字来自原文所述实验条件，未在所提供的材料之外得到独立验证。",
-      "summary_kind": "ai_summary",
+      "summary": "SciHelix 是一种面向科学智能体的角色感知证据路由插件，能跨来源、领域和知识类型搜索可补足现有计划缺失输入的资源，从而在五个基准上以可控的 token 开销提升准确率并保留大部分原有正确答案。",
+      "summary_kind": "upstream_tldr",
       "authors": [
         "Chang Zong",
         "Yizhuang Dai",
@@ -2464,12 +3708,9 @@
       "topic_cache_token": "3705349efab4114b7b6ba3e51db0b0c94c08c91cfa48072789cdc12c7ef9d49b",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical",
-      "summary_basis": {
-        "kind": "public_html",
-        "url": "https://arxiv.org/html/2612.24405",
-        "sha256": "553cec0568c8b4d70fa2b8223295c2b78583632f7aa17c300f9f8d80139921b3",
-        "chars": 12000
-      }
+      "zotero_score": 3.614175349160609,
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.24405v1"
     },
     {
       "id": "a07d07f086b34c3ff9c2bb39",
@@ -2555,13 +3796,16 @@
       "url": "https://arxiv.org/abs/2612.24180",
       "title": "Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes",
       "source_ids": [
-        "arxiv-ai4s"
+        "arxiv-ai4s",
+        "zotero"
       ],
       "source_names": [
-        "arXiv / AI4S"
+        "arXiv / AI4S",
+        "Zotero 为你推荐"
       ],
       "group": "science",
       "groups": [
+        "papers",
         "science"
       ],
       "type": "paper",
@@ -2572,8 +3816,8 @@
       "published_at": "2026-12-15T10:33:12+00:00",
       "first_seen": "2026-12-16T10:17:26.549356+00:00",
       "excerpt": "Multi-stage electronic-structure and quantum-transport simulations require continuous coordination across calculation, physical diagnosis, parameter refinement, and theoretical interpretation, yet existing workflows still rely on brittle scripting and expert intervention to prevent silent failures across heterogeneous codes. Here, we present DeePTB-Pilot, a host-decoupled, self-iterating scientific agent that separates intent-driven workflow synthesis, composable atomic tools, a persistent local and remote execution harness, and retrieval-augmented diagnostic control from the reasoning runtime, supporting both standalone deployment and native integration with general-purpose agents. We evaluate DeePTB-Pilot on chirality-wide electronic and transport simulations of single-walled carbon nanotubes (CNTs), where varying chiral geometry spans metallic, quasi-metallic, and semiconducting regimes whose near-Fermi properties are acutely sensitive to reciprocal-space sampling, smearing, structural relaxation, and surrogate fidelity. Coupling machine-learning potentials and electronic Hamiltonians with nonequilibrium Green's function transport, DeePTB-Pilot coordinates first-principles model construction, band-edge k-grid refinement, electrode and self-energy diagnostics, and scaling-law benchmarking against analytic theory. Across 569 CNTs spanning small curvature-dominated to large convergent diameters, the resulting atlas resolves how geometry, relaxation, axial strain, and thermal disorder govern family-dependent band gaps, relaxation-induced family reversal, opposing armchair versus gapped thermal conductance trends, and signed piezoresistive strain contrasts, establishing a transferable blueprint for evidence-driven scientific agents.",
-      "summary": "本文提出了DeePTB-Pilot，一种宿主解耦的自迭代科学智能体，将意图驱动的工作流合成、可组合原子工具、持久化本地与远程执行框架以及检索增强的诊断控制同推理运行时分离，并在569种单壁碳纳米管的手性宽电子与输运模拟中进行了评估。该工作可支持跨异构代码的多阶段电子结构与量子输运工作流的自动化协调与诊断反馈，但其性能优势、泛化能力及实际部署效果仍需依据原文进一步验证，且本文未声称已阅读完整全文。",
-      "summary_kind": "ai_summary",
+      "summary": "该论文提出了一种宿主解耦、可自我迭代的科学智能体 DeePTB-Pilot，通过协调第一性原理建模、机器学习势/哈密顿量与非平衡格林函数输运计算及诊断优化，在569种单壁碳纳米管的手性全范围电子结构与量子输运模拟中，揭示了几何、弛豫、应变和热无序对带隙、电导与压阻效应的影响，为证据驱动的科学智能体提供了可迁移蓝图。",
+      "summary_kind": "upstream_tldr",
       "authors": [
         "Yitian Yang",
         "Jijie Zou",
@@ -2623,12 +3867,9 @@
       "topic_cache_token": "6d305bb2390e925ecaf2014686ee799bc6e9737b6b987782fb302f53fc80be1a",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical",
-      "summary_basis": {
-        "kind": "public_html",
-        "url": "https://arxiv.org/html/2612.24180",
-        "sha256": "361369b034d6317d52b455c74f62bec8f8e9481810a242ae61e77bc534ba0c58",
-        "chars": 12000
-      }
+      "zotero_score": 3.4032932128777613,
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.24180v1"
     },
     {
       "id": "33f75fa8623c51b024d4cc1c",
@@ -2899,13 +4140,16 @@
       "url": "https://arxiv.org/abs/2612.23659",
       "title": "A compact physical representation for learning the Kohn-Sham potential",
       "source_ids": [
-        "arxiv-ai4s"
+        "arxiv-ai4s",
+        "zotero"
       ],
       "source_names": [
-        "arXiv / AI4S"
+        "arXiv / AI4S",
+        "Zotero 为你推荐"
       ],
       "group": "science",
       "groups": [
+        "papers",
         "science"
       ],
       "type": "paper",
@@ -2916,8 +4160,8 @@
       "published_at": "2026-12-15T03:35:53+00:00",
       "first_seen": "2026-12-16T10:17:26.549356+00:00",
       "excerpt": "Developing universal materials models is central to AI-driven materials discovery, yet transferable learning of electronic structures across vast chemical and structural spaces remains a major challenge. Here we introduce a compact physical representation of the Kohn-Sham potential based on the resolution-of-identity (RI) method, reducing the data size by two orders of magnitude with negligible loss of accuracy. By integrating this representation with the deep-learning density functional theory Hamiltonian (DeepH) framework, we develop DeepH-RI and demonstrate highly accurate, efficient, and transferable electronic-structure learning for both density functional theory and density functional perturbation theory. Remarkably, DeepH-RI achieves state-of-the-art prediction accuracy on a chemically diverse dataset comprising tens of thousands of structures spanning more than 20 elements, yielding a Hamiltonian mean absolute error of only 0.18 meV. These results highlight the key role of physical representation design in advancing universal materials models.",
-      "summary": "本文提出一种基于恒等分辨方法的紧致Kohn-Sham势物理表示，将其与DeepH框架结合形成DeepH-RI，并在包含20多种元素、数万个结构的数据集上实现了密度泛函理论及密度泛函微扰论的电子结构学习。该表示可减小数据规模并用于跨化学与结构空间的电子结构预测，但文中报告的性能为该研究自身结果，其普适性与实际应用效果仍需进一步验证。",
-      "summary_kind": "ai_summary",
+      "summary": "该工作提出基于恒等分辨（RI）的 Kohn-Sham 势紧凑物理表示并集成到 DeepH 框架形成 DeepH-RI，在数据量减少两个数量级且精度几乎无损的情况下，实现对涵盖 20 多种元素、数万结构的 DFT/DFPT 电子结构高精度、高效且可迁移的学习，哈密顿量平均绝对误差仅 0.18 meV。",
+      "summary_kind": "upstream_tldr",
       "authors": [
         "Jialin Li",
         "Zechen Tang",
@@ -2986,7 +4230,10 @@
       "topic_coverage": 0.93,
       "topic_cache_token": "8e7db42fcab66b4fc48c2789921678c81e4a57c17a746a0f76c85087ae08ba21",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "zotero_score": 4.130084136062015,
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.23659v1"
     },
     {
       "id": "ee2bde3baf2cc31597b9e820",
@@ -4512,12 +5759,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Dapeng Wang",
-        "Chang Wen",
-        "Tianyu Liu",
-        "Yuting Wu",
-        "Zijian Zhou",
-        "Zhengkai Tu"
+        "Dapeng Wang, Chang Wen, Tianyu Liu, Yuting Wu, Zijian Zhou, Zhengkai Tu"
       ],
       "journal_id": "advanced-energy-materials",
       "journal_title": "Advanced Energy Materials",
@@ -4675,14 +5917,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Feiyu Xu",
-        "Jin Ren",
-        "Weihao Li",
-        "Zihao He",
-        "Zijun Wang",
-        "Longji Li",
-        "Chunhui Yang",
-        "Liwei Dong"
+        "Feiyu Xu, Jin Ren, Weihao Li, Zihao He, Zijun Wang, Longji Li, Chunhui Yang, Liwei Dong"
       ],
       "journal_id": "advanced-energy-materials",
       "journal_title": "Advanced Energy Materials",
@@ -5783,10 +7018,12 @@
       "url": "https://arxiv.org/abs/2612.23625",
       "title": "Finding scientific opportunities for artificial intelligence",
       "source_ids": [
-        "hf-daily"
+        "hf-daily",
+        "zotero"
       ],
       "source_names": [
-        "Hugging Face Daily Papers"
+        "Hugging Face Daily Papers",
+        "Zotero 为你推荐"
       ],
       "group": "papers",
       "groups": [
@@ -5799,8 +7036,8 @@
       "published_at": "2026-12-15T00:00:00+00:00",
       "first_seen": "2026-12-16T10:17:26.549356+00:00",
       "excerpt": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported proposals for AI addressed specific scientific subgoals. Task-specific evidence assembled by AI Science Navigator improved ratings of model-generated research plans. Studies of four questions selected from its candidate list yielded measurable performance gains. Our approach makes scientific target selection a systematic, evidence-informed step in AI-driven discovery.",
-      "summary": "本文开发了AI Science Navigator，用于在科学文献中识别研究机会，并在涵盖24个领域的24349条问题记录中生成研究计划。该工具可为AI驱动的科学发现提供系统化、基于证据的研究目标筛选参考，但其候选列表仅四项问题经研究产生可测量性能提升，且未声称已阅读完整全文或验证公司声明。",
-      "summary_kind": "ai_summary",
+      "summary": "该研究开发了“AI Science Navigator”，通过分析科学文献系统识别 AI 可推进科学发现的研究机会，使 AI 驱动的研究目标选择更系统、更有证据支撑，并提升了模型生成研究计划的质量与部分实际性能。",
+      "summary_kind": "upstream_tldr",
       "hf_url": "https://huggingface.co/papers/2612.23625",
       "authors": [
         "Zhongxiang Sun",
@@ -5841,7 +7078,10 @@
       "topic_coverage": 0.9457,
       "topic_cache_token": "709dfa5e55df9812194227e3be6de900c37b5770d28c6f971d7ed6354ec34e66",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "zotero_score": 3.578016873721926,
+      "affiliations": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.23625v1"
     },
     {
       "id": "e7476c4b6afc2767d41679f3",
@@ -235844,19 +237084,7 @@
       "summary": "本文提出了一套结合机器学习模型与第一性原理计算的混合工作流，用于筛选气相辅助钝化分子的关键官能团，并通过SHAP分析识别出苯基和卤素原子为有效官能团，理论计算表明Pb2+与苯环之间存在强阳离子-π相互作用，卤代苯可嵌入钙钛矿表面的碘空位。该工作流为气相辅助钝化材料的筛选提供了数据驱动与原子尺度理解相结合的创新策略；原文报告称经碘苯蒸气修饰的器件获得26.94%的最高光电转换效率，但摘要未给出该结果的验证细节或独立复现信息。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Yu Su",
-        "Kongxiang Wang",
-        "Wenru Lv",
-        "Zhongtao Duan",
-        "Hong Liu",
-        "Yaqing Li",
-        "Xiang Li",
-        "Qi Huang",
-        "Ziyang Song",
-        "Hong Zhang",
-        "Jian Mao",
-        "Junhao Chu",
-        "Fengxian Xie"
+        "Yu Su, Kongxiang Wang, Wenru Lv, Zhongtao Duan, Hong Liu, Yaqing Li, Xiang Li, Qi Huang, Ziyang Song, Hong Zhang, Jian Mao, Junhao Chu, Fengxian Xie"
       ],
       "journal_id": "advanced-energy-materials",
       "journal_title": "Advanced Energy Materials",
@@ -458588,12 +459816,12 @@
     "identity_key_id": "67e56da94050471e13ed5cd3e815bb5b",
     "version": "7b59d2f834f8c7e4f6289646fcb89f5ac5fb7ea234d008cf9fb4068946ea6d44",
     "status": "ok",
-    "last_success": "2026-12-16T10:17:26.549356+00:00",
+    "last_success": "2026-12-16T10:49:09.781751+00:00",
     "method": "Local private evidence; public definitions; independent facets",
     "definition_version": "catalog-v2.1",
     "classification": {
       "status": "ok",
-      "classified": 28,
+      "classified": 15,
       "unclassified": 0,
       "algorithm": "faceted-local-v2.5.1",
       "calibration_status": "pending_human_gold",
@@ -458714,8 +459942,8 @@
       "id": "alphaxiv",
       "name": "alphaXiv Hot",
       "url": "https://api.alphaxiv.org/mcp/v1",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 10
     },
@@ -458723,7 +459951,7 @@
       "id": "anthropic-engineering",
       "name": "Claude Code / Engineering",
       "url": "https://www.anthropic.com/engineering",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
       "last_success": "2026-10-20T02:03:53.178022+00:00",
       "status": "error",
       "count": 0,
@@ -458734,8 +459962,8 @@
       "id": "anthropic-news",
       "name": "Anthropic",
       "url": "https://www.anthropic.com/news",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 10
     },
@@ -458743,8 +459971,8 @@
       "id": "arxiv-ai4s",
       "name": "arXiv / AI4S",
       "url": "https://arxiv.org/",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 12
     },
@@ -458752,8 +459980,8 @@
       "id": "cuspai",
       "name": "CuspAI",
       "url": "https://cusp.ai/blog/rss.xml",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 3
     },
@@ -458761,7 +459989,7 @@
       "id": "deep-principle",
       "name": "深度原理 Deep Principle",
       "url": "https://blog.deepprinciple.com/rss/",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
       "last_success": "2026-12-16T01:48:48.491337+00:00",
       "status": "error",
       "count": 0,
@@ -458772,8 +460000,8 @@
       "id": "deepmind",
       "name": "Google DeepMind",
       "url": "https://deepmind.google/blog/rss.xml",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 12
     },
@@ -458781,8 +460009,8 @@
       "id": "deepseek-models",
       "name": "DeepSeek 模型发布",
       "url": "https://huggingface.co/deepseek-ai",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 1
     },
@@ -458790,8 +460018,8 @@
       "id": "entalpic",
       "name": "Entalpic",
       "url": "https://entalpic.ai/feed/",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 1
     },
@@ -458799,8 +460027,8 @@
       "id": "hf-daily",
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/papers",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 12
     },
@@ -458808,8 +460036,8 @@
       "id": "isomorphic",
       "name": "Isomorphic Labs",
       "url": "https://www.isomorphiclabs.com/news",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 2
     },
@@ -458821,14 +460049,14 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "count": 282,
       "counters": {
         "relevant": 5,
         "pending": 277,
         "excluded": 5,
-        "fetched": 189,
+        "fetched": 188,
         "abstracts_recovered": 0
       },
       "errors": []
@@ -458840,18 +460068,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "ok",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
       "last_success": "2026-12-16T10:17:26.549356+00:00",
       "count": 118,
       "counters": {
         "relevant": 12,
         "pending": 106,
         "excluded": 328,
-        "fetched": 165,
+        "fetched": 136,
         "abstracts_recovered": 0
       },
-      "errors": []
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
     },
     {
       "id": "journal-advanced-functional-materials",
@@ -458861,7 +460091,7 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
       "last_success": "2026-12-16T01:48:48.491337+00:00",
       "count": 225,
       "counters": {
@@ -458883,7 +460113,7 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
       "last_success": "2026-12-16T01:48:48.491337+00:00",
       "count": 209,
       "counters": {
@@ -458904,18 +460134,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "ok",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
       "last_success": "2026-12-16T10:17:26.549356+00:00",
       "count": 101,
       "counters": {
         "relevant": 1,
         "pending": 100,
         "excluded": 2,
-        "fetched": 76,
+        "fetched": 71,
         "abstracts_recovered": 0
       },
-      "errors": []
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
     },
     {
       "id": "journal-nature",
@@ -458925,7 +460157,7 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
       "last_success": "2026-12-10T11:33:45.732361+00:00",
       "count": 39,
       "counters": {
@@ -458947,13 +460179,13 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
       "last_success": "2026-12-15T17:02:49.225571+00:00",
       "count": 1112,
       "counters": {
         "relevant": 12,
         "pending": 1100,
-        "excluded": 1375,
+        "excluded": 1376,
         "fetched": 8,
         "abstracts_recovered": 0
       },
@@ -458969,7 +460201,7 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
       "last_success": "2026-12-16T01:48:48.491337+00:00",
       "count": 18,
       "counters": {
@@ -458990,18 +460222,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "ok",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
       "last_success": "2026-12-16T10:17:26.549356+00:00",
       "count": 13,
       "counters": {
         "relevant": 3,
         "pending": 10,
-        "excluded": 23,
-        "fetched": 10,
+        "excluded": 27,
+        "fetched": 8,
         "abstracts_recovered": 0
       },
-      "errors": []
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
     },
     {
       "id": "journal-nature-materials",
@@ -459011,13 +460245,13 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "count": 14,
       "counters": {
         "relevant": 1,
         "pending": 13,
-        "excluded": 65,
+        "excluded": 68,
         "fetched": 12,
         "abstracts_recovered": 0
       },
@@ -459031,8 +460265,8 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "count": 203,
       "counters": {
         "relevant": 2,
@@ -459051,7 +460285,7 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
       "last_success": "2026-12-16T01:48:48.491337+00:00",
       "count": 42,
       "counters": {
@@ -459069,8 +460303,8 @@
       "id": "kairos-materials",
       "name": "开物纪 Kairos Materials",
       "url": "https://www.kairosmaterials.com/news/",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 3
     },
@@ -459078,8 +460312,8 @@
       "id": "kimi-models",
       "name": "Kimi 模型发布",
       "url": "https://huggingface.co/moonshotai",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 0
     },
@@ -459087,8 +460321,8 @@
       "id": "matlantis",
       "name": "Matlantis",
       "url": "https://matlantis.com/ja/resources/blog/feed/",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 5
     },
@@ -459096,8 +460330,8 @@
       "id": "openai",
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 12
     },
@@ -459105,8 +460339,8 @@
       "id": "periodic-labs",
       "name": "Periodic Labs",
       "url": "https://periodic.com/news",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 2
     },
@@ -459114,8 +460348,8 @@
       "id": "qwen-models",
       "name": "Qwen 模型发布",
       "url": "https://huggingface.co/Qwen",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 2
     },
@@ -459123,8 +460357,8 @@
       "id": "radical-ai",
       "name": "Radical AI",
       "url": "https://www.radical-ai.com/news",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 6
     },
@@ -459132,8 +460366,8 @@
       "id": "recursion",
       "name": "Recursion",
       "url": "https://www.recursion.com/blogs",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 0
     },
@@ -459141,8 +460375,8 @@
       "id": "semantic-scholar",
       "name": "Semantic Scholar",
       "url": "https://www.semanticscholar.org/",
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-16T10:17:26.549356+00:00",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:49:09.781751+00:00",
       "status": "ok",
       "count": 12
     },
@@ -459151,22 +460385,22 @@
       "name": "Zotero 为你推荐",
       "status": "ok",
       "count": 20,
-      "last_attempt": "2026-12-16T10:17:26.549356+00:00",
-      "last_success": "2026-12-15T15:57:29.308579+00:00",
-      "run_id": "49581362237",
+      "last_attempt": "2026-12-16T10:49:09.781751+00:00",
+      "last_success": "2026-12-16T10:48:35.454898+00:00",
+      "run_id": "49766215646",
       "url": "https://github.com/Grenzlinie/ai4s-hot/actions/workflows/main.yml"
     }
   ],
   "summaries": {
     "status": "ok",
-    "generated": 22,
+    "generated": 0,
     "failed": 0,
     "model": "deepseek/deepseek-v4.1-flash",
     "enrichment": {
       "status": "partial",
-      "attempted": 8,
-      "public_html": 5,
-      "fallback": 3
+      "attempted": 4,
+      "public_html": 0,
+      "fallback": 4
     }
   },
   "policy": {
