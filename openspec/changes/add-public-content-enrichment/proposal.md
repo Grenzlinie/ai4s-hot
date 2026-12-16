@@ -1,17 +1,23 @@
 ## Why
-现有摘要主要依赖摘要或RSS摘录，缺少公开正文上下文。实测证明公开HTML与Bohrium LKM可提供不同层次的补充证据，需要正式连接到摘要流程。
+
+公开摘要与 RSS 摘录可能缺少方法和结果的上下文。公开 HTML 已能为部分文章补充正文。第三方图谱凭据失效后，摘要补充收敛到可读取的公开正文和来源摘录，以便定时采集继续运行。
 
 ## What Changes
-- 公开HTML优先提取，失败后按DOI获取LKM结构化知识，保留来源区别。
-- 本地配置开关、内容长度、超时和每日Bohrium调用上限；额度在持久分支记录，失败也消耗预算。
-- 临时证据仅参与摘要，公开归档只包含来源标记、短摘要及统计。
-- Actions固定版本安装CLI，凭据经Secret注入；缺凭据或额度时继续旧摘录。
+
+- 从公开 HTML 提取长度受限的正文。网页无法读取时，使用来源摘录生成摘要。
+- 退役第三方图谱 CLI、凭据同步与每日额度账本。
+- 为新生成的正文摘要记录公开依据。恢复历史快照时仍可读取已知的历史依据类型。
 
 ## Capabilities
+
 ### New Capabilities
-- `content-enrichment`: 公开证据提取、Bohrium回退、持久预算和摘要来源契约。
+
+- `content-enrichment` 提供公开 HTML 摘要补充及来源记录。
+
 ### Modified Capabilities
-无。
+
+- `classification-recovery` 明确期刊候选回补使用可核验的公开元数据。
 
 ## Impact
-site/collect.py、site/topics_schema.py、新enrichment模块、配置脚本、Actions。仅对需要新摘要的公开记录生效，已有摘要不批量重写；不改变主题分类和排序。每日付费额度须由用户明确决定；未确认时为0。
+
+涉及摘要采集、归档读取、YAML 配置、凭据同步和 GitHub Actions。退役前的验收见历史记录。

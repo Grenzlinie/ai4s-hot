@@ -9,7 +9,7 @@
 - `changes/archive/2026-11-27-add-materials-company-watch/`：汇集开物纪等七家公司的材料技术更新，可从每日来源逐家或查看合辑。
 - `changes/archive/2026-11-27-interactive-research-manor/`：庄园可以旋转、点击地标和移动角色，公开归档补齐宽分类，每日来源目录覆盖十二本重点期刊。
 - `changes/archive/2026-10-13-add-materials-journal-watch/`：10刊采集、独立多选、待确认隔离和统一分类已上线；223项Python、254项前端断言、真实本地与线上各19项浏览器检查通过。每次发布精确版本、来源partial和候选计数以该change的evidence及运行收据为准。
-- `changes/add-public-content-enrichment/`：6项实施任务已完成，Bohrium预算与隐私检查见对应evidence；尚未归档，不与期刊变更混合。
+- `changes/add-public-content-enrichment/`：公开 HTML 摘要补充与第三方图谱回退退役。实施和验收进度见该变更的任务清单。
 - `changes/measure-topic-classification-quality/`：5项任务仍未完成，等待人工gold与独立质量测量；用户已明确取消它作为新版启用门槛。
 - 2026-10-09的目录、分类和统一阅读界面历史验收保留在各自archive中；历史retention状态不代表今天的线上状态。
 - `changes/archive/2026-10-26-improve-topic-coverage-and-triage/`：词义修复、标题有据分类、两队列与免费摘要恢复已上线；最终v2.5.1、261 Python与20项真实线上浏览器检查通过。历史298条补上研究主题，当前队列/覆盖以该change的精确生产收据为准。
