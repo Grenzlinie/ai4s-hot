@@ -1,8 +1,9 @@
+# content-enrichment Specification
+
 ## Purpose
+为 AI4S Hot 的新摘要补充可读取的公开正文，并记录可追溯的摘要依据。公开网页无法提取时，使用已采集的来源摘录继续生成摘要。
 
-为 AI4S Hot 的新摘要补充可读取的公开正文，并记录可追溯的摘要依据。
-
-## ADDED Requirements
+## Requirements
 
 ### Requirement: Public HTML evidence
 

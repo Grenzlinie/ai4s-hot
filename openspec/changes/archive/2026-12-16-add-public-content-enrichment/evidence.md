@@ -1,8 +1,10 @@
 # 验收记录
 
-## 退役验收
+## 2026-12-16 退役验收
 
-退役的独立验证及线上读回完成后记录在此。
+- 项目本地配置和 GitHub `CUSTOM_CONFIG` 已清理。仓库 Secret 列表读回确认 `BOHR_ACCESS_KEY` 已删除。
+- 独立 Python 回归 273 项通过，覆盖公开正文提取、原始摘录回退和历史摘要元数据读取。[站点 CI](https://github.com/Grenzlinie/ai4s-hot/actions/runs/49695923098)
+- 线上读回提交 `27ae711`，更新状态为 `ok`。本轮提取公开正文 2 条，回退原始摘录 6 条。公开归档有 5,710 条。`site-data` 当前树中已删除旧预算账本。[Pages 发布](https://github.com/Grenzlinie/ai4s-hot/actions/runs/49695922937)
 
 ## 2026-10-13 历史验收
 
