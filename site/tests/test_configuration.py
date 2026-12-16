@@ -52,6 +52,16 @@ class ConfigurationAcceptance(unittest.TestCase):
         self.assertEqual(result['llm']['api']['key'], '${oc.env:OPENAI_API_KEY}')
         self.assertEqual(result['zotero']['api_key'], '${oc.env:ZOTERO_KEY}')
 
+    def test_retired_channel_is_not_synced(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            env, path = self.files(
+                tmp, ENV + 'BOHR_ACCESS_KEY=SYNTHETIC_RETIRED\n',
+                CONFIG + 'enrichment:\n  enabled: true\n  bohr_enabled: true\n  bohr_daily_calls: 8\n  bohr_payment_source: balance\n',
+            )
+            self.assertNotIn('BOHR_ACCESS_KEY', configure.read_credentials(env))
+            public, _ = configure.read_config(path)
+        self.assertEqual(yaml.safe_load(public)['enrichment'], {'enabled': True})
+
     def test_invalid_inputs_never_write(self):
         cases = [
             ('OPENAI_API_KEY=x\n', CONFIG),

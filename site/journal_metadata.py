@@ -1,6 +1,6 @@
 """Bounded free public abstract enrichment. State mutations are persisted by caller.
 
-No LLM, Bohrium, API key, local credential, full text or paid endpoint is used.
+No LLM, API key, local credential, full text or paid endpoint is used.
 HTTP calls (including redirects) share a persisted Asia/Shanghai daily budget.
 """
 from __future__ import annotations

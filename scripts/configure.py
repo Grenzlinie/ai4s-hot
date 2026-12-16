@@ -11,7 +11,7 @@ import sys
 import yaml
 
 REQUIRED = ('OPENAI_API_KEY', 'OPENAI_API_BASE', 'ZOTERO_ID', 'ZOTERO_KEY')
-OPTIONAL = ('ALPHAXIV_API_KEY', 'SEMANTIC_SCHOLAR_API_KEY', 'BOHR_ACCESS_KEY')
+OPTIONAL = ('ALPHAXIV_API_KEY', 'SEMANTIC_SCHOLAR_API_KEY')
 
 
 def _topic_identity():
@@ -47,7 +47,10 @@ def read_credentials(path):
         if line.startswith('export '):
             line = line[7:].strip()
         name, separator, value = line.partition('=')
-        name, value = name.strip(), value.strip()
+        name = name.strip()
+        if separator and name == 'BOHR_ACCESS_KEY':
+            continue  # Legacy entry; never sync it again.
+        value = value.strip()
         if not separator or not re.fullmatch(r'[A-Z][A-Z0-9_]*', name):
             raise ValueError('Invalid credential file format; expected NAME=value')
         if name not in REQUIRED + OPTIONAL:
@@ -72,6 +75,9 @@ def read_config(path):
     if not isinstance(config, dict):
         raise ValueError('Configuration must be a YAML mapping')
     config.pop('email', None)
+    if isinstance(config.get('enrichment'), dict):
+        for key in ('bohr_enabled', 'bohr_daily_calls', 'bohr_payment_source'):
+            config['enrichment'].pop(key, None)
     llm = config.get('llm', {})
     if not isinstance(llm, dict) or not isinstance(llm.get('generation_kwargs', {}), dict):
         raise ValueError('llm and llm.generation_kwargs must be YAML mappings')

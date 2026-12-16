@@ -50,6 +50,7 @@ def validate_archive(payload):
         if 'summary_basis' in item:
             basis=item['summary_basis']
             if not isinstance(basis,dict) or set(basis)!={'kind','url','sha256','chars'}: raise ValueError('Invalid summary basis')
+            # Historical archives retain the provenance of existing summaries.
             if basis['kind'] not in {'public_html','bohr_knowledge_graph'}: raise ValueError('Invalid evidence kind')
             if not isinstance(basis['url'],str) or not basis['url'].startswith('https://'): raise ValueError('Invalid evidence URL')
             import re
