@@ -1,0 +1,511 @@
+{
+  "generated_at": "2026-12-26T02:01:42.617003+00:00",
+  "item_ids": [
+    "eb32cfe74ca6c3709b8161d3",
+    "6d49e1e76c94633c269899ad",
+    "29fff801026e2745fa956696",
+    "dba6aa9aa22e5543f6d4eccb",
+    "db36a13d158b563e917c899d",
+    "93f082591e174e4a14cef8e3",
+    "59370499137d58b04c759981",
+    "4a3431b78438e17db75ae1af",
+    "5f2acdf8cf6d64262fff0750",
+    "8ddfb2b79180590d0920b006",
+    "421ee3326104cbd1c0464b3f",
+    "7bb701446b6fd07a411dba75",
+    "b2cb879246f2fb2e434fa21d",
+    "c8b0c749786910c2665a7636",
+    "6122f94286e62d06c6207d7e",
+    "9fb92ffd00f4c8b7ddeac0d6",
+    "273ebb354b4bd3a4810a7205",
+    "1ebdbcbef9027b3dbd137375",
+    "cfebb0c24ad4348600f16951",
+    "f0554ea4f5040d1cb5bfc49e",
+    "3b290a85a34863df1247aa84",
+    "041347e018824b48e2e87a71",
+    "f3ec33c3be412b284e39badf",
+    "fd2e551c0a77498fc4bffdd6",
+    "2a2a7739e5b8bc18e23cc3b5",
+    "e320d0740babb3267f10c0c6",
+    "5e4bb4e3d1c508b15e477217",
+    "30c33f561f9774785558f4ab",
+    "164e465b19790e17bd6c1740",
+    "265401cba7c0fb65725d7f73",
+    "4c2e7f71a6fa497f42d6fa93",
+    "64e672423ca97908b421513f",
+    "9d8d7b9fd24bbd4f4ff40629",
+    "211baf1e65d393a4e4e82f5d",
+    "3d712e5697170e0c68bec749",
+    "fc7adaced52012ba4094e56e",
+    "32cfdbc10bad50335e1dc93b",
+    "d727df13b7552feee3248d72",
+    "cb0186dcec675c0ce9bd689a",
+    "8e6b505e3c79549184908d10",
+    "1773ee34b3f7c547ab62e27f",
+    "b8f2c8031e01d36bc886d6e9",
+    "5adb09abfb6113737ec5f420",
+    "d47aab2a175767a3577287e4",
+    "958cc21b17dd46bc64a991a4",
+    "3ab1051efe3552ef62224e14",
+    "e12b20ec47e5960e8ebe28c2",
+    "c5e896199f6bccfc7b3692eb",
+    "9b7d77e1468cda90c65e242d",
+    "28e956439834a53c787b4c36"
+  ],
+  "sources": [
+    {
+      "id": "alphaxiv",
+      "name": "alphaXiv Hot",
+      "url": "https://api.alphaxiv.org/mcp/v1",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 11
+    },
+    {
+      "id": "anthropic-engineering",
+      "name": "Claude Code / Engineering",
+      "url": "https://www.anthropic.com/engineering",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-10-20T02:03:53.178022+00:00",
+      "status": "error",
+      "count": 0,
+      "message": "采集失败，保留上次结果",
+      "error_type": "ValueError"
+    },
+    {
+      "id": "anthropic-news",
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/news",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "id": "arxiv-ai4s",
+      "name": "arXiv / AI4S",
+      "url": "https://arxiv.org/",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "id": "cuspai",
+      "name": "CuspAI",
+      "url": "https://cusp.ai/blog/rss.xml",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "deep-principle",
+      "name": "深度原理 Deep Principle",
+      "url": "https://blog.deepprinciple.com/rss/",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "id": "deepseek-models",
+      "name": "DeepSeek 模型发布",
+      "url": "https://huggingface.co/deepseek-ai",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "entalpic",
+      "name": "Entalpic",
+      "url": "https://entalpic.ai/feed/",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "id": "hf-daily",
+      "name": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "id": "isomorphic",
+      "name": "Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com/news",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "id": "journal-acta-materialia",
+      "name": "Acta Materialia",
+      "url": "https://rss.sciencedirect.com/publication/science/13596454",
+      "kind": "journal",
+      "group": "science",
+      "type": "paper",
+      "status": "partial",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-23T01:59:14.327086+00:00",
+      "count": 315,
+      "counters": {
+        "relevant": 5,
+        "pending": 310,
+        "excluded": 7,
+        "fetched": 100,
+        "abstracts_recovered": 0
+      },
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
+    },
+    {
+      "id": "journal-advanced-energy-materials",
+      "name": "Advanced Energy Materials",
+      "url": "https://advanced.onlinelibrary.wiley.com/feed/16146840/most-recent",
+      "kind": "journal",
+      "group": "science",
+      "type": "paper",
+      "status": "partial",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-25T02:03:38.076035+00:00",
+      "count": 123,
+      "counters": {
+        "relevant": 14,
+        "pending": 109,
+        "excluded": 335,
+        "fetched": 210,
+        "abstracts_recovered": 0
+      },
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
+    },
+    {
+      "id": "journal-advanced-functional-materials",
+      "name": "Advanced Functional Materials",
+      "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
+      "kind": "journal",
+      "group": "science",
+      "type": "paper",
+      "status": "partial",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-25T03:21:59.891501+00:00",
+      "count": 232,
+      "counters": {
+        "relevant": 21,
+        "pending": 211,
+        "excluded": 1642,
+        "fetched": 459,
+        "abstracts_recovered": 0
+      },
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
+    },
+    {
+      "id": "journal-advanced-materials",
+      "name": "Advanced Materials",
+      "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
+      "kind": "journal",
+      "group": "science",
+      "type": "paper",
+      "status": "ok",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "count": 209,
+      "counters": {
+        "relevant": 21,
+        "pending": 188,
+        "excluded": 994,
+        "fetched": 513,
+        "abstracts_recovered": 0
+      },
+      "errors": []
+    },
+    {
+      "id": "journal-matter",
+      "name": "Matter",
+      "url": "https://rss.sciencedirect.com/publication/science/25902385",
+      "kind": "journal",
+      "group": "science",
+      "type": "paper",
+      "status": "ok",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "count": 108,
+      "counters": {
+        "relevant": 1,
+        "pending": 107,
+        "excluded": 2,
+        "fetched": 88,
+        "abstracts_recovered": 0
+      },
+      "errors": []
+    },
+    {
+      "id": "journal-nature",
+      "name": "Nature",
+      "url": "https://www.nature.com/nature.rss",
+      "kind": "journal",
+      "group": "science",
+      "type": "paper",
+      "status": "partial",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-25T02:03:38.076035+00:00",
+      "count": 25,
+      "counters": {
+        "relevant": 1,
+        "pending": 24,
+        "excluded": 1178,
+        "fetched": 74,
+        "abstracts_recovered": 0
+      },
+      "errors": [
+        "rss_request_or_parse_failed"
+      ]
+    },
+    {
+      "id": "journal-nature-communications",
+      "name": "Nature Communications",
+      "url": "https://www.nature.com/ncomms.rss",
+      "kind": "journal",
+      "group": "science",
+      "type": "paper",
+      "status": "error",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-25T03:21:59.891501+00:00",
+      "count": 1167,
+      "counters": {
+        "relevant": 15,
+        "pending": 1152,
+        "excluded": 1490,
+        "fetched": 0,
+        "abstracts_recovered": 0
+      },
+      "errors": [
+        "rss_request_or_parse_failed",
+        "crossref_request_or_parse_failed"
+      ]
+    },
+    {
+      "id": "journal-nature-computational-science",
+      "name": "Nature Computational Science",
+      "url": "https://www.nature.com/natcomputsci.rss",
+      "kind": "journal",
+      "group": "science",
+      "type": "paper",
+      "status": "error",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-23T01:59:14.327086+00:00",
+      "count": 22,
+      "counters": {
+        "relevant": 6,
+        "pending": 16,
+        "excluded": 25,
+        "fetched": 0,
+        "abstracts_recovered": 0
+      },
+      "errors": [
+        "rss_request_or_parse_failed",
+        "crossref_request_or_parse_failed"
+      ]
+    },
+    {
+      "id": "journal-nature-machine-intelligence",
+      "name": "Nature Machine Intelligence",
+      "url": "https://www.nature.com/natmachintell.rss",
+      "kind": "journal",
+      "group": "science",
+      "type": "paper",
+      "status": "error",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-23T03:39:09.037474+00:00",
+      "count": 13,
+      "counters": {
+        "relevant": 3,
+        "pending": 10,
+        "excluded": 36,
+        "fetched": 0,
+        "abstracts_recovered": 0
+      },
+      "errors": [
+        "rss_request_or_parse_failed",
+        "crossref_request_or_parse_failed"
+      ]
+    },
+    {
+      "id": "journal-nature-materials",
+      "name": "Nature Materials",
+      "url": "https://www.nature.com/nmat.rss",
+      "kind": "journal",
+      "group": "science",
+      "type": "paper",
+      "status": "error",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-25T03:21:59.891501+00:00",
+      "count": 6,
+      "counters": {
+        "relevant": 1,
+        "pending": 5,
+        "excluded": 78,
+        "fetched": 0,
+        "abstracts_recovered": 0
+      },
+      "errors": [
+        "rss_request_or_parse_failed",
+        "crossref_request_or_parse_failed"
+      ]
+    },
+    {
+      "id": "journal-science",
+      "name": "Science",
+      "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+      "kind": "journal",
+      "group": "science",
+      "type": "paper",
+      "status": "ok",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "count": 238,
+      "counters": {
+        "relevant": 2,
+        "pending": 236,
+        "excluded": 308,
+        "fetched": 105,
+        "abstracts_recovered": 0
+      },
+      "errors": []
+    },
+    {
+      "id": "journal-science-advances",
+      "name": "Science Advances",
+      "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+      "kind": "journal",
+      "group": "science",
+      "type": "paper",
+      "status": "partial",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-21T00:52:29.518087+00:00",
+      "count": 40,
+      "counters": {
+        "relevant": 4,
+        "pending": 36,
+        "excluded": 973,
+        "fetched": 90,
+        "abstracts_recovered": 0
+      },
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
+    },
+    {
+      "id": "kairos-materials",
+      "name": "开物纪 Kairos Materials",
+      "url": "https://www.kairosmaterials.com/news/",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "kimi-models",
+      "name": "Kimi 模型发布",
+      "url": "https://huggingface.co/moonshotai",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "id": "matlantis",
+      "name": "Matlantis",
+      "url": "https://matlantis.com/ja/resources/blog/feed/",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "id": "periodic-labs",
+      "name": "Periodic Labs",
+      "url": "https://periodic.com/news",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "qwen-models",
+      "name": "Qwen 模型发布",
+      "url": "https://huggingface.co/Qwen",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "radical-ai",
+      "name": "Radical AI",
+      "url": "https://www.radical-ai.com/news",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "recursion",
+      "name": "Recursion",
+      "url": "https://www.recursion.com/blogs",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "id": "semantic-scholar",
+      "name": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/",
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "id": "zotero",
+      "name": "Zotero 为你推荐",
+      "status": "ok",
+      "count": 20,
+      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_success": "2026-12-26T02:00:55.716480+00:00",
+      "run_id": "51880417932",
+      "url": "https://github.com/Grenzlinie/ai4s-hot/actions/workflows/main.yml"
+    }
+  ]
+}
