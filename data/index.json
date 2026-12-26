@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T02:01:42.617003+00:00",
+  "generated_at": "2026-12-26T03:21:20.210699+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
     {
@@ -3224,6 +3224,79 @@
       "topic_backend": "lexical"
     },
     {
+      "id": "d68f914e613755aaf0f81c12",
+      "url": "https://doi.org/10.1002/aenm.71637",
+      "title": "CO-Tolerant Ethylene Glycol Oxidation on p-d Hybridized Platinum Ditelluride for Seawater Artificial Leaves",
+      "source_ids": [
+        "journal-advanced-energy-materials"
+      ],
+      "source_names": [
+        "Advanced Energy Materials"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-24T17:46:16+00:00",
+      "first_seen": "2026-12-26T03:21:20.210699+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Yung-Hung Huang, Tsung-Hsin Liu, Ya-Wen Tang, Meng-Chi Hsieh, Tzu-Chin Huang, Chih-Ying Huang, Shao-Ku Huang, Po-Hsien Wu, Fang Yu Shen, Ya-Lun Ho, Chun-Chih Chang, Raman Sankar, Chun-Wei Chen, Di-Yan Wang"
+      ],
+      "journal_id": "advanced-energy-materials",
+      "journal_title": "Advanced Energy Materials",
+      "journal_issns": [
+        "1614-6832",
+        "1614-6840"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/aenm.71637",
+      "published_online_at": null,
+      "published_print_at": null,
+      "indexed_at": null,
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.2727,
+      "topic_cache_token": "7d107e74add5e06252cda0c3e48e9aede45f5c8d57cc0bfa3e84e5caff0b30cc",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
       "id": "f3ec33c3be412b284e39badf",
       "url": "https://arxiv.org/abs/2612.41086",
       "title": "DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces",
@@ -3533,7 +3606,8 @@
       "topic_coverage": 0.6,
       "topic_cache_token": "208b41133929dfcd1022fc5902164ff2d3771dee61f0c53eb079dde8926a306f",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "topic_history": []
     },
     {
       "id": "5e4bb4e3d1c508b15e477217",
@@ -3606,7 +3680,8 @@
       "topic_coverage": 0.8,
       "topic_cache_token": "f0173f98c75937694d10c06d9ac877461a44cf91b5f5b905010226b4014afb8d",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "topic_history": []
     },
     {
       "id": "30c33f561f9774785558f4ab",
@@ -3753,7 +3828,8 @@
       "topic_coverage": 0.6,
       "topic_cache_token": "73446c6578b002b96dc933a3e9bddcc78384e3e74b3ddffbdcf65e9a1d23fb81",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "topic_history": []
     },
     {
       "id": "b6a0ae47d691187dfaa6c78a",
@@ -7182,7 +7258,8 @@
       "topic_coverage": 0.5204,
       "topic_cache_token": "b07fdd7d120cb5606c3258e7e962b06486ac675e55c4988102ab43c969408b12",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "topic_history": []
     },
     {
       "id": "4c2e7f71a6fa497f42d6fa93",
@@ -7924,21 +8001,7 @@
       "summary": "本文开发了一个理论-实验主动学习框架，将理论先验与候选采样策略解耦，并在AuCuPdPtIr高熵合金中经过三轮共120个组成的迭代，识别出Au16Cu5Pd35Pt35Ir9。该工作通过受控模块比较、数据高效优化和界面水机理解释，为复杂多组分电催化剂的设计提供了一种可推广策略，但文中性能数据均为该特定组成在所述条件下的实验结果，尚不能外推为普适结论。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Jinpeng Li",
-        "Baicheng Zhang",
-        "Zongzi Jin",
-        "Man Luo",
-        "Zixu Sun",
-        "Conghui Li",
-        "Lulu Guo",
-        "Chenglong Peng",
-        "Guilin Ye",
-        "Wei Jiang",
-        "Min Zhou",
-        "Linjiang Chen",
-        "Zhuoying Zhu",
-        "Jun Jiang",
-        "Daobin Liu"
+        "Jinpeng Li, Baicheng Zhang, Zongzi Jin, Man Luo, Zixu Sun, Conghui Li, Lulu Guo, Chenglong Peng, Guilin Ye, Wei Jiang, Min Zhou, Linjiang Chen, Zhuoying Zhu, Jun Jiang, Daobin Liu"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -8081,7 +8144,8 @@
       "topic_coverage": 0.3,
       "topic_cache_token": "d12301c9ac1b8b7b8f550c1d5116a474e1e1274ea62c0434a3bf9799c035fb24",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "topic_history": []
     },
     {
       "id": "b8f2c8031e01d36bc886d6e9",
@@ -9947,24 +10011,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Joseph W. Roberts",
-        "Anna M. Kotowska",
-        "Eduardo Aguilar-Bejarano",
-        "Evan Collins",
-        "Jacob Witten",
-        "Alexandra Howard",
-        "Andrew L. Hook",
-        "David A. Winkler",
-        "Karen E. Alvey",
-        "Ian Cardillo-Zallo",
-        "Michael Fay",
-        "Gustavo F. Trindade",
-        "Ian S. Gilmore",
-        "Grazziela Figueredo",
-        "David J. Scurr",
-        "Robert Langer",
-        "Daniel G. Anderson",
-        "Morgan R. Alexander"
+        "Joseph W. Roberts, Anna M. Kotowska, Eduardo Aguilar-Bejarano, Evan Collins, Jacob Witten, Alexandra Howard, Andrew L. Hook, David A. Winkler, Karen E. Alvey, Ian Cardillo-Zallo, Michael Fay, Gustavo F. Trindade, Ian S. Gilmore, Grazziela Figueredo, David J. Scurr, Robert Langer, Daniel G. Anderson, Morgan R. Alexander"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -11625,7 +11672,8 @@
       "topic_coverage": 0.6364,
       "topic_cache_token": "a492eb20db1d939bcd5dbac268c965aab351c375e7eca8389ce31a7e71b4c3ae",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "topic_history": []
     },
     {
       "id": "958cc21b17dd46bc64a991a4",
@@ -13780,13 +13828,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Shiyu Deng",
-        "Yan Li",
-        "Jinyue Xie",
-        "Huan Tang",
-        "Ming Feng",
-        "Feng Song",
-        "Wei Huang"
+        "Shiyu Deng, Yan Li, Jinyue Xie, Huan Tang, Ming Feng, Feng Song, Wei Huang"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -13860,19 +13902,7 @@
       "summary": "本文报道了一种通过分子极性解耦构建的Janus界面屏蔽层（基于LLM引导筛选得到的anserine），该屏蔽层在Zn/电解质界面内侧选择性吸附于Zn(002)和Zn(100)晶面以提升其成核势垒并引导Zn(101)取向外延生长，外侧则通过位阻-静电屏障抑制析氢反应和多碘化物穿梭。该策略将晶面调控与双向界面保护相结合，作者声明其用于高倍率、超耐久锌碘电池，但文中对称电池和全电池的循环数据均为原文报告值，尚需独立验证。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Taifeng Ding",
-        "Botao Zhang",
-        "Yongxin Huang",
-        "Qianqian Meng",
-        "Shihao Zhang",
-        "Zewei Zou",
-        "Xin Hu",
-        "Cun Wang",
-        "Shengyu Gao",
-        "Ning Zhang",
-        "Yadong Li",
-        "Li Li",
-        "Renjie Chen"
+        "Taifeng Ding, Botao Zhang, Yongxin Huang, Qianqian Meng, Shihao Zhang, Zewei Zou, Xin Hu, Cun Wang, Shengyu Gao, Ning Zhang, Yadong Li, Li Li, Renjie Chen"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -18781,7 +18811,7 @@
       "authors": [
         "Alexander L. M. Knoll",
         "Maite Böhm",
-        "Jörg Behler"
+        "J. Behler"
       ],
       "topic_labels": [
         {
@@ -41835,7 +41865,7 @@
       "doi": "10.1038/s41467-026-79899-3",
       "published_online_at": "2026-12-17T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-12-17T11:01:20+00:00",
+      "indexed_at": "2026-12-25T11:16:48+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -137536,7 +137566,7 @@
       "doi": "10.1038/s41467-026-79439-z",
       "published_online_at": "2026-11-30T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-11-30T10:07:44+00:00",
+      "indexed_at": "2026-12-25T04:43:48+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -161835,15 +161865,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Deng Hu",
-        "Hang Luo",
-        "Xinheng Li",
-        "Guanghu He",
-        "Fan Wang",
-        "Yuting Wan",
-        "Ru Guo",
-        "Dou Zhang",
-        "Shujun Zhang"
+        "Deng Hu, Hang Luo, Xinheng Li, Guanghu He, Fan Wang, Yuting Wan, Ru Guo, Dou Zhang, Shujun Zhang"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -165060,7 +165082,7 @@
       "doi": "10.1038/s41467-026-79275-1",
       "published_online_at": "2026-11-23T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-11-23T11:17:39+00:00",
+      "indexed_at": "2026-12-25T09:42:58+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -188753,13 +188775,7 @@
       "summary": "本文以机理为中心综述了阳极选择性蚀刻（ASE），将其归纳为成分与相选择性阳极溶解、结构位点选择性阳极蚀刻、半导体载流子与空间电荷控制蚀刻、薄膜与钝化控制减材、几何或三相边界局域化蚀刻五种主导模式及代表性耦合机制，并讨论了阳极材料特性、电解液组成和电化学参数对选择性窗口、局域化行为与结构结果的作用。该框架旨在支持跨材料比较、可迁移设计规则以及对选择性、反应位置和结构演化的预测性控制，可用于低维材料、多孔与核壳结构、表面精整与成形以及弯月面局域化尖端制造；同时原文指出多组分选择性、电解液可持续性和规模化制造仍是关键挑战，并强调原位与操作表征、多物理场建模和数据驱动优化等方向。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Xiuhao Jiao",
-        "Shaolong Li",
-        "Zepeng Lv",
-        "Handong Jiao",
-        "Jilin He",
-        "Shuqiang Jiao",
-        "Jianxun Song"
+        "Xiuhao Jiao, Shaolong Li, Zepeng Lv, Handong Jiao, Jilin He, Shuqiang Jiao, Jianxun Song"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -398639,7 +398655,7 @@
       "doi": "10.1038/s41467-026-78106-7",
       "published_online_at": "2026-10-05T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-11-03T00:26:57+00:00",
+      "indexed_at": "2026-12-25T21:53:17+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -511765,12 +511781,12 @@
     "identity_key_id": "67e56da94050471e13ed5cd3e815bb5b",
     "version": "7b59d2f834f8c7e4f6289646fcb89f5ac5fb7ea234d008cf9fb4068946ea6d44",
     "status": "ok",
-    "last_success": "2026-12-26T02:01:42.617003+00:00",
+    "last_success": "2026-12-26T03:21:20.210699+00:00",
     "method": "Local private evidence; public definitions; independent facets",
     "definition_version": "catalog-v2.1",
     "classification": {
       "status": "ok",
-      "classified": 55,
+      "classified": 1,
       "unclassified": 0,
       "algorithm": "faceted-local-v2.5.1",
       "calibration_status": "pending_human_gold",
@@ -511891,8 +511907,8 @@
       "id": "alphaxiv",
       "name": "alphaXiv Hot",
       "url": "https://api.alphaxiv.org/mcp/v1",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 11
     },
@@ -511900,7 +511916,7 @@
       "id": "anthropic-engineering",
       "name": "Claude Code / Engineering",
       "url": "https://www.anthropic.com/engineering",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
       "last_success": "2026-10-20T02:03:53.178022+00:00",
       "status": "error",
       "count": 0,
@@ -511911,8 +511927,8 @@
       "id": "anthropic-news",
       "name": "Anthropic",
       "url": "https://www.anthropic.com/news",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 12
     },
@@ -511920,8 +511936,8 @@
       "id": "arxiv-ai4s",
       "name": "arXiv / AI4S",
       "url": "https://arxiv.org/",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 12
     },
@@ -511929,8 +511945,8 @@
       "id": "cuspai",
       "name": "CuspAI",
       "url": "https://cusp.ai/blog/rss.xml",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 3
     },
@@ -511938,8 +511954,8 @@
       "id": "deep-principle",
       "name": "深度原理 Deep Principle",
       "url": "https://blog.deepprinciple.com/rss/",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 1
     },
@@ -511947,8 +511963,8 @@
       "id": "deepmind",
       "name": "Google DeepMind",
       "url": "https://deepmind.google/blog/rss.xml",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 12
     },
@@ -511956,8 +511972,8 @@
       "id": "deepseek-models",
       "name": "DeepSeek 模型发布",
       "url": "https://huggingface.co/deepseek-ai",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 1
     },
@@ -511965,8 +511981,8 @@
       "id": "entalpic",
       "name": "Entalpic",
       "url": "https://entalpic.ai/feed/",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 0
     },
@@ -511974,8 +511990,8 @@
       "id": "hf-daily",
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/papers",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 12
     },
@@ -511983,8 +511999,8 @@
       "id": "isomorphic",
       "name": "Isomorphic Labs",
       "url": "https://www.isomorphiclabs.com/news",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 0
     },
@@ -511996,7 +512012,7 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
       "last_success": "2026-12-23T01:59:14.327086+00:00",
       "count": 315,
       "counters": {
@@ -512018,12 +512034,12 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
       "last_success": "2026-12-25T02:03:38.076035+00:00",
-      "count": 123,
+      "count": 124,
       "counters": {
         "relevant": 14,
-        "pending": 109,
+        "pending": 110,
         "excluded": 335,
         "fetched": 210,
         "abstracts_recovered": 0
@@ -512040,7 +512056,7 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
       "last_success": "2026-12-25T03:21:59.891501+00:00",
       "count": 232,
       "counters": {
@@ -512061,18 +512077,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "ok",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
       "last_success": "2026-12-26T02:01:42.617003+00:00",
       "count": 209,
       "counters": {
         "relevant": 21,
         "pending": 188,
         "excluded": 994,
-        "fetched": 513,
+        "fetched": 388,
         "abstracts_recovered": 0
       },
-      "errors": []
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
     },
     {
       "id": "journal-matter",
@@ -512081,18 +512099,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "ok",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
       "last_success": "2026-12-26T02:01:42.617003+00:00",
       "count": 108,
       "counters": {
         "relevant": 1,
         "pending": 107,
         "excluded": 2,
-        "fetched": 88,
+        "fetched": 71,
         "abstracts_recovered": 0
       },
-      "errors": []
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
     },
     {
       "id": "journal-nature",
@@ -512102,14 +512122,14 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
       "last_success": "2026-12-25T02:03:38.076035+00:00",
       "count": 25,
       "counters": {
         "relevant": 1,
         "pending": 24,
         "excluded": 1178,
-        "fetched": 74,
+        "fetched": 45,
         "abstracts_recovered": 0
       },
       "errors": [
@@ -512123,20 +512143,19 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "error",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
       "last_success": "2026-12-25T03:21:59.891501+00:00",
       "count": 1167,
       "counters": {
         "relevant": 15,
         "pending": 1152,
         "excluded": 1490,
-        "fetched": 0,
+        "fetched": 128,
         "abstracts_recovered": 0
       },
       "errors": [
-        "rss_request_or_parse_failed",
-        "crossref_request_or_parse_failed"
+        "rss_request_or_parse_failed"
       ]
     },
     {
@@ -512147,7 +512166,7 @@
       "group": "science",
       "type": "paper",
       "status": "error",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
       "last_success": "2026-12-23T01:59:14.327086+00:00",
       "count": 22,
       "counters": {
@@ -512170,7 +512189,7 @@
       "group": "science",
       "type": "paper",
       "status": "error",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
       "last_success": "2026-12-23T03:39:09.037474+00:00",
       "count": 13,
       "counters": {
@@ -512193,7 +512212,7 @@
       "group": "science",
       "type": "paper",
       "status": "error",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
       "last_success": "2026-12-25T03:21:59.891501+00:00",
       "count": 6,
       "counters": {
@@ -512216,14 +512235,14 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "count": 238,
       "counters": {
         "relevant": 2,
         "pending": 236,
         "excluded": 308,
-        "fetched": 105,
+        "fetched": 100,
         "abstracts_recovered": 0
       },
       "errors": []
@@ -512235,27 +512254,25 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "partial",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-21T00:52:29.518087+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "count": 40,
       "counters": {
         "relevant": 4,
         "pending": 36,
         "excluded": 973,
-        "fetched": 90,
+        "fetched": 174,
         "abstracts_recovered": 0
       },
-      "errors": [
-        "crossref_request_or_parse_failed"
-      ]
+      "errors": []
     },
     {
       "id": "kairos-materials",
       "name": "开物纪 Kairos Materials",
       "url": "https://www.kairosmaterials.com/news/",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 3
     },
@@ -512263,8 +512280,8 @@
       "id": "kimi-models",
       "name": "Kimi 模型发布",
       "url": "https://huggingface.co/moonshotai",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 0
     },
@@ -512272,8 +512289,8 @@
       "id": "matlantis",
       "name": "Matlantis",
       "url": "https://matlantis.com/ja/resources/blog/feed/",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 4
     },
@@ -512281,8 +512298,8 @@
       "id": "openai",
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 12
     },
@@ -512290,8 +512307,8 @@
       "id": "periodic-labs",
       "name": "Periodic Labs",
       "url": "https://periodic.com/news",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 2
     },
@@ -512299,8 +512316,8 @@
       "id": "qwen-models",
       "name": "Qwen 模型发布",
       "url": "https://huggingface.co/Qwen",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 2
     },
@@ -512308,8 +512325,8 @@
       "id": "radical-ai",
       "name": "Radical AI",
       "url": "https://www.radical-ai.com/news",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 5
     },
@@ -512317,8 +512334,8 @@
       "id": "recursion",
       "name": "Recursion",
       "url": "https://www.recursion.com/blogs",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 0
     },
@@ -512326,8 +512343,8 @@
       "id": "semantic-scholar",
       "name": "Semantic Scholar",
       "url": "https://www.semanticscholar.org/",
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
+      "last_success": "2026-12-26T03:21:20.210699+00:00",
       "status": "ok",
       "count": 12
     },
@@ -512336,7 +512353,7 @@
       "name": "Zotero 为你推荐",
       "status": "ok",
       "count": 20,
-      "last_attempt": "2026-12-26T02:01:42.617003+00:00",
+      "last_attempt": "2026-12-26T03:21:20.210699+00:00",
       "last_success": "2026-12-26T02:00:55.716480+00:00",
       "run_id": "51880417932",
       "url": "https://github.com/Grenzlinie/ai4s-hot/actions/workflows/main.yml"
@@ -512344,14 +512361,14 @@
   ],
   "summaries": {
     "status": "ok",
-    "generated": 22,
+    "generated": 0,
     "failed": 0,
     "model": "deepseek/deepseek-v4.1-flash",
     "enrichment": {
       "status": "partial",
-      "attempted": 8,
-      "public_html": 2,
-      "fallback": 6
+      "attempted": 2,
+      "public_html": 0,
+      "fallback": 2
     }
   },
   "policy": {
