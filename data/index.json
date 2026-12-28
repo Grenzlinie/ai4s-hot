@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T01:51:02.490200+00:00",
+  "generated_at": "2026-12-28T03:17:23.518703+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
     {
@@ -61,7 +61,8 @@
         "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
         "sha256": "fa8a028b650259f215f95a5b7c965ec36af303a9154090042fd60ed778be03c6",
         "chars": 3291
-      }
+      },
+      "topic_history": []
     },
     {
       "id": "eb32cfe74ca6c3709b8161d3",
@@ -4129,17 +4130,7 @@
       "summary": "本文通过将构型熵作为设计参数调控高熵普鲁士蓝类似物的局部配位化学，结合原位光谱与机器学习辅助原子模拟，观察到多金属氧化还原过程与晶格应变调控的耦合，并在循环中测得1.71%的晶胞体积变化。该策略为多组分开放框架电极中配位化学与结构-反应性耦合的编程提供了化学变量思路，可用于下一代钠基储能电极的设计参考；文中报道的水系钠离子混合电容器能量/功率密度及循环寿命等数值均为原文实验结果，尚需独立验证。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Jiaqi Yu",
-        "Junxiang Chen",
-        "Junheng Huang",
-        "Mengyao Tu",
-        "Ao Chen",
-        "Ziting Chen",
-        "Mujtaba Aminu Muhammad",
-        "Ahmed Abdel-Aziz",
-        "Xiang Hu",
-        "Hongbing Zhan",
-        "Zhenhai Wen"
+        "Jiaqi Yu, Junxiang Chen, Junheng Huang, Mengyao Tu, Ao Chen, Ziting Chen, Mujtaba Aminu Muhammad, Ahmed Abdel-Aziz, Xiang Hu, Hongbing Zhan, Zhenhai Wen"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -5103,7 +5094,8 @@
       "topic_coverage": 0.7273,
       "topic_cache_token": "518a69ffeea83c8442f0e7861e54a84c5d1c6ca2ee3919054d0e93ea5c1a276c",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "topic_history": []
     },
     {
       "id": "f3ec33c3be412b284e39badf",
@@ -6043,7 +6035,7 @@
       "excerpt": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stall where a held object has to act on another, such as a key entering a lock. When models declare a task done, Claude Opus 5.5 is wrong in 14 of 33 cases, Gemini 4 Neon and GPT-6.3 Astra in only 3% and 5%. On 19 core tasks, removing depth perception does not lower success; removing calibration as well lowers it by 10.8 percentage points, and removing the library of hand postures lowers it by 6.8 points on average, though not for the best model. Three of the models also ran at lower and higher reasoning settings, in 1,045 more trials: at their highest settings two of them spend most of their trial time waiting for replies and succeed less often. Task cards, trial videos and the data behind each chart are on the project blog (https://worldengine.ai/wedex/), and the harness code is available at https://github.com/worldEngineDev/WEDex-Harness.",
       "summary": "本文提出了WEDex，一个让前沿模型通过统一工具接口控制双臂五指机器人完成33项任务、共4,305次有人类评审判定的真实世界基准测试，并在19项核心任务上做了移除深度、标定和手部姿态库的消融实验。该基准可用于考察通用模型在无机器人训练、仅靠工具调用条件下的双臂灵巧操作能力，但其结果限于所测模型、任务和判定规则，原文也指出成功率在重复试验中不稳定，因此不宜把单次成功或公司声明当作已验证的通用性能。",
       "summary_kind": "ai_summary",
-      "alpha_rank": 11,
+      "alpha_rank": 10,
       "authors": [
         "WorldEngine AI Inc.",
         ":",
@@ -6140,7 +6132,8 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Aitziber L. Cortajarena and Mantas Liutkus"
+        "Aitziber L. Cortajarena",
+        "Mantas Liutkus"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -6508,7 +6501,20 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Michael Funk, and Jesse Smith, Ian S. Osborne, Yevgeniya Nusinovich, Angela Hessler, Jelena Stajic, Leslie Ferrarelli, Seth Thomas Scanlon, Mattia Maroso, Michael A. Funk, L. Bryan Ray, Stella M. Hurtley, Phil Szuromi, Di Jiang, and Cheri Sirois"
+        "Jesse Smith",
+        "Ian S. Osborne",
+        "Yevgeniya Nusinovich",
+        "Angela Hessler",
+        "Jelena Stajic",
+        "Leslie Ferrarelli",
+        "Seth Thomas Scanlon",
+        "Mattia Maroso",
+        "Michael A. Funk",
+        "L. Bryan Ray",
+        "Stella M. Hurtley",
+        "Phil Szuromi",
+        "Di Jiang",
+        "Cheri Sirois"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -6656,7 +6662,9 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Ilya Ruvinsky, Joshua M. Akey, and Stanislav Y. Shvartsman"
+        "Ilya Ruvinsky",
+        "Joshua M. Akey",
+        "Stanislav Y. Shvartsman"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -6730,7 +6738,10 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Licheng Peng, Yanping Fan, Hanxu Bu, and Yifei Sun"
+        "Licheng Peng",
+        "Yanping Fan",
+        "Hanxu Bu",
+        "Yifei Sun"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -6878,7 +6889,13 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Corinne Simonti, and Jesse Smith, Di Jiang, Priscilla N. Kelly, Cheri Sirois, Bianca Lopez, Jelena Stajic, Keith T. Smith, and Yury Suleymanov"
+        "Di Jiang",
+        "Priscilla N. Kelly",
+        "Cheri Sirois",
+        "Bianca Lopez",
+        "Jelena Stajic",
+        "Keith T. Smith",
+        "Yury Suleymanov"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -7100,7 +7117,10 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Jiangwei Zhu, Li Fu, Min Wang, and Meixia Guo"
+        "Jiangwei Zhu",
+        "Li Fu",
+        "Min Wang",
+        "Meixia Guo"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -7182,16 +7202,16 @@
       "summary": "DogmaBench是一个评估AI代理跨DNA、RNA、蛋白质及复合物进行长周期生物分子研究的开源基准，发现顶尖代理虽能解决67.4%的任务，但仅靠编码能力不足以确保科学有效性，且上下文压缩、工作风格和物理盲点等因素共同影响其表现。",
       "summary_kind": "upstream_tldr",
       "authors": [
-        "Xiangyu Wen",
-        "Ruizhe Chen",
+        "Xiang-Yu Wen",
+        "Rui-Zhe Chen",
         "Hengrui Gu",
-        "Haowen Xu",
-        "Xuchen Li",
-        "Yujing Bian",
+        "Hao-Wen Xu",
+        "Xu-Chen Li",
+        "Yu-Jing Bian",
         "Kun Li",
         "Xia Hu",
-        "Wenlong Zhang",
-        "Kaixiong Zhou"
+        "Wen-Long Zhang",
+        "Kai-Xiong Zhou"
       ],
       "topic_labels": [
         {
@@ -9502,7 +9522,7 @@
       "topic_cache_token": "ec031c3e9b778febba7a1c2f5c06669b7beb82b4c14040f170927410489b739e",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical",
-      "alpha_rank": 10
+      "alpha_rank": 11
     },
     {
       "id": "3d712e5697170e0c68bec749",
@@ -9911,21 +9931,7 @@
       "summary": "本文开发了一个理论-实验主动学习框架，将理论先验与候选采样策略解耦，并在AuCuPdPtIr高熵合金中经过三轮共120个组成的迭代，识别出Au16Cu5Pd35Pt35Ir9。该工作通过受控模块比较、数据高效优化和界面水机理解释，为复杂多组分电催化剂的设计提供了一种可推广策略，但文中性能数据均为该特定组成在所述条件下的实验结果，尚不能外推为普适结论。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Jinpeng Li",
-        "Baicheng Zhang",
-        "Zongzi Jin",
-        "Man Luo",
-        "Zixu Sun",
-        "Conghui Li",
-        "Lulu Guo",
-        "Chenglong Peng",
-        "Guilin Ye",
-        "Wei Jiang",
-        "Min Zhou",
-        "Linjiang Chen",
-        "Zhuoying Zhu",
-        "Jun Jiang",
-        "Daobin Liu"
+        "Jinpeng Li, Baicheng Zhang, Zongzi Jin, Man Luo, Zixu Sun, Conghui Li, Lulu Guo, Chenglong Peng, Guilin Ye, Wei Jiang, Min Zhou, Linjiang Chen, Zhuoying Zhu, Jun Jiang, Daobin Liu"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -10153,6 +10159,92 @@
       "topic_cache_token": "ada8a9f78c22743017b50e4663fdc10147a7606e44533a1f55b370add3b470c8",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical"
+    },
+    {
+      "id": "face013f88831e8d41ba5168",
+      "url": "https://arxiv.org/abs/2612.40783",
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents",
+        "tools"
+      ],
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "first_seen": "2026-12-28T03:17:23.518703+00:00",
+      "excerpt": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception. During execution, a shared Blackboard records the goal, key observations, decision, actions, and verification outcome of each subtask, forwarding compact state cues instead of multi-image histories. After each episode, a retrospective review traces across these records to distill planning shortfalls into text lessons and guide a tool maker to consolidate or repair perception tools. Across three real-robot tasks, three co-evolution rounds improve overall success by 40 percentage points and reduce amortized tokens per successful trial by 44.3% over a text-memory baseline. Once frozen, the evolved stores maintain robustness under camera and object shifts, transfer zero-shot to unseen visuotactile tasks, and raise Qwen3.8 Flash Next success by 60 percentage points on contact-rich insertion. Furthermore, structured Blackboard handoff reduces context input tokens by over 80% without losing failure-attribution or occluded-state accuracy. These findings indicate that coupling symbolic strategic memory with programmatic perception allows embodied agents to accumulate and generalize manipulation skills without parameter updates.",
+      "summary": "本文提出Obs2Act，一个将执行经验按功能分为文本任务策略记忆与经自检验证的可执行感知工具库，并通过共享Blackboard记录子任务目标、观测、决策、动作与验证结果、在每轮后做回顾归因以更新二者的协同演化框架。据原文，该方法在三个真机任务上用三轮协同演化较文本记忆基线提升总体成功率40个百分点、降低每次成功试验的摊销token 44.3%，冻结后可迁移至未见视触任务并减少上下文输入token；但这些数值来自公开材料中的作者报告，尚需独立验证，且结论受限于所提供的摘要与节选，未阅读完整全文。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2612.40783",
+      "authors": [
+        "Weiyao Zhang",
+        "Guojin Zhong",
+        "Yue Han",
+        "Qirong Wen",
+        "Yunbo Tao",
+        "Shikun Yang",
+        "Conghan Yue",
+        "Xingsong Ye",
+        "Zhineng Chen"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:29132f3642c19e5c9b71889c7fc63ddf",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：robustness。"
+        },
+        {
+          "id": "zotero:d680e95392def25285a997e886e86a05",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：planning。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:29132f3642c19e5c9b71889c7fc63ddf",
+        "zotero:d680e95392def25285a997e886e86a05"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:29132f3642c19e5c9b71889c7fc63ddf",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:6cb94419e4a077231731f17d61098d95",
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:d680e95392def25285a997e886e86a05"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8861,
+      "topic_cache_token": "37f4d707acc19eaa140b2817a8437161b591f6c1df3f96a00fb14053df6c73bc",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2612.40783",
+        "sha256": "ea141cbf9048e757719e6866c9aed43d521ac7c1410bcf7560b77873afdfffbb",
+        "chars": 12000
+      }
     },
     {
       "id": "b8f2c8031e01d36bc886d6e9",
@@ -12018,24 +12110,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Joseph W. Roberts",
-        "Anna M. Kotowska",
-        "Eduardo Aguilar-Bejarano",
-        "Evan Collins",
-        "Jacob Witten",
-        "Alexandra Howard",
-        "Andrew L. Hook",
-        "David A. Winkler",
-        "Karen E. Alvey",
-        "Ian Cardillo-Zallo",
-        "Michael Fay",
-        "Gustavo F. Trindade",
-        "Ian S. Gilmore",
-        "Grazziela Figueredo",
-        "David J. Scurr",
-        "Robert Langer",
-        "Daniel G. Anderson",
-        "Morgan R. Alexander"
+        "Joseph W. Roberts, Anna M. Kotowska, Eduardo Aguilar-Bejarano, Evan Collins, Jacob Witten, Alexandra Howard, Andrew L. Hook, David A. Winkler, Karen E. Alvey, Ian Cardillo-Zallo, Michael Fay, Gustavo F. Trindade, Ian S. Gilmore, Grazziela Figueredo, David J. Scurr, Robert Langer, Daniel G. Anderson, Morgan R. Alexander"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -13024,7 +13099,7 @@
       "doi": "10.1016/j.matt.2026.103141",
       "published_online_at": null,
       "published_print_at": null,
-      "indexed_at": "2026-12-23T16:59:51+00:00",
+      "indexed_at": "2026-12-26T02:59:41+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -13837,6 +13912,71 @@
       "topic_cache_token": "2d130293c1c17b1f99b5d32fc3d8360d9b6ace62f937edf22856c84a5cfd81ae",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical"
+    },
+    {
+      "id": "a0a1084c4aa1e21420c338f5",
+      "url": "https://arxiv.org/abs/2612.40074",
+      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "papers"
+      ],
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-28T03:17:23.518703+00:00",
+      "excerpt": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions, colours and weather were ordered by their warmth and intensity. A preference trained into the weights left a distinct trace for each animal but no order by weight. The order comes from knowledge that the models already hold. In their vocabulary, animal names lie by weight between the words for small and for big things. The sentence about the animal moves the model's state along this axis, and in the last layers the state turns toward large numbers. In Qwen this step passes through a few late attention heads, whereas in Llama the signal arrives by mid-network and the last MLP writes most of it. The same traits showed other sides in other symbols, the order from small to large in clothing sizes and the first letter of the name in DNA-like strings. Output that looks unrelated to a trait can thus say what the trait is about, in the terms that its symbols allow.",
+      "summary": "本文通过给Qwen3-4B和Llama-3.2-3B设定偏好特定动物或概念的提示、观察其续写三位数列表，发现动物体重等特质含义会与输出数字大小相关联，微调偏好与提示所留下的痕迹不同。该结果提示看似与特质无关的输出可能携带特质的语义信息，但相关机制和边界受论文所限。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2612.40074",
+      "authors": [
+        "Keuntae Kim",
+        "Beomseok Lee",
+        "Yong Suk Choi"
+      ],
+      "topic_labels": [
+        {
+          "id": "public:area:models",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "公开标题或摘要出现此领域的明确术语，仅作领域宽分类；不推断具体体系或研究方法。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:models"
+      ],
+      "topic_ids": [
+        "public:area:models",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.7898,
+      "topic_cache_token": "674161371f1e89143e0c061d6c3df16fb529aba4d4884ae0e5790e9919b9c512",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2612.40074",
+        "sha256": "64e0954a0bfaf6aac94823c4d2e2f49b4b93ec0252677fe68b3e04d6a6e49468",
+        "chars": 12000
+      }
     },
     {
       "id": "485b3725f878d0a2ea3e616c",
@@ -513902,12 +514042,12 @@
     "identity_key_id": "67e56da94050471e13ed5cd3e815bb5b",
     "version": "7b59d2f834f8c7e4f6289646fcb89f5ac5fb7ea234d008cf9fb4068946ea6d44",
     "status": "ok",
-    "last_success": "2026-12-28T01:51:02.490200+00:00",
+    "last_success": "2026-12-28T03:17:23.518703+00:00",
     "method": "Local private evidence; public definitions; independent facets",
     "definition_version": "catalog-v2.1",
     "classification": {
       "status": "ok",
-      "classified": 3,
+      "classified": 2,
       "unclassified": 0,
       "algorithm": "faceted-local-v2.5.1",
       "calibration_status": "pending_human_gold",
@@ -514028,8 +514168,8 @@
       "id": "alphaxiv",
       "name": "alphaXiv Hot",
       "url": "https://api.alphaxiv.org/mcp/v1",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 11
     },
@@ -514037,7 +514177,7 @@
       "id": "anthropic-engineering",
       "name": "Claude Code / Engineering",
       "url": "https://www.anthropic.com/engineering",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
       "last_success": "2026-10-20T02:03:53.178022+00:00",
       "status": "error",
       "count": 0,
@@ -514048,8 +514188,8 @@
       "id": "anthropic-news",
       "name": "Anthropic",
       "url": "https://www.anthropic.com/news",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 12
     },
@@ -514057,8 +514197,8 @@
       "id": "arxiv-ai4s",
       "name": "arXiv / AI4S",
       "url": "https://arxiv.org/",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 12
     },
@@ -514066,8 +514206,8 @@
       "id": "cuspai",
       "name": "CuspAI",
       "url": "https://cusp.ai/blog/rss.xml",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 3
     },
@@ -514075,8 +514215,8 @@
       "id": "deep-principle",
       "name": "深度原理 Deep Principle",
       "url": "https://blog.deepprinciple.com/rss/",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 1
     },
@@ -514084,8 +514224,8 @@
       "id": "deepmind",
       "name": "Google DeepMind",
       "url": "https://deepmind.google/blog/rss.xml",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 12
     },
@@ -514093,8 +514233,8 @@
       "id": "deepseek-models",
       "name": "DeepSeek 模型发布",
       "url": "https://huggingface.co/deepseek-ai",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 1
     },
@@ -514102,8 +514242,8 @@
       "id": "entalpic",
       "name": "Entalpic",
       "url": "https://entalpic.ai/feed/",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 0
     },
@@ -514111,8 +514251,8 @@
       "id": "hf-daily",
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/papers",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 12
     },
@@ -514120,8 +514260,8 @@
       "id": "isomorphic",
       "name": "Isomorphic Labs",
       "url": "https://www.isomorphiclabs.com/news",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 0
     },
@@ -514133,7 +514273,7 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
       "last_success": "2026-12-27T02:50:42.706426+00:00",
       "count": 318,
       "counters": {
@@ -514155,7 +514295,7 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
       "last_success": "2026-12-27T02:50:42.706426+00:00",
       "count": 124,
       "counters": {
@@ -514177,7 +514317,7 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
       "last_success": "2026-12-25T03:21:59.891501+00:00",
       "count": 248,
       "counters": {
@@ -514198,18 +514338,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "ok",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
       "last_success": "2026-12-28T01:51:02.490200+00:00",
       "count": 209,
       "counters": {
         "relevant": 22,
         "pending": 187,
         "excluded": 974,
-        "fetched": 429,
+        "fetched": 388,
         "abstracts_recovered": 0
       },
-      "errors": []
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
     },
     {
       "id": "journal-matter",
@@ -514218,20 +514360,18 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "partial",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-26T02:01:42.617003+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "count": 108,
       "counters": {
         "relevant": 1,
         "pending": 107,
         "excluded": 2,
-        "fetched": 71,
+        "fetched": 82,
         "abstracts_recovered": 0
       },
-      "errors": [
-        "crossref_request_or_parse_failed"
-      ]
+      "errors": []
     },
     {
       "id": "journal-nature",
@@ -514241,14 +514381,14 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
       "last_success": "2026-12-25T02:03:38.076035+00:00",
       "count": 25,
       "counters": {
         "relevant": 1,
         "pending": 24,
         "excluded": 1167,
-        "fetched": 24,
+        "fetched": 14,
         "abstracts_recovered": 0
       },
       "errors": [
@@ -514263,7 +514403,7 @@
       "group": "science",
       "type": "paper",
       "status": "error",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
       "last_success": "2026-12-25T03:21:59.891501+00:00",
       "count": 1134,
       "counters": {
@@ -514286,7 +514426,7 @@
       "group": "science",
       "type": "paper",
       "status": "error",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
       "last_success": "2026-12-23T01:59:14.327086+00:00",
       "count": 22,
       "counters": {
@@ -514309,7 +514449,7 @@
       "group": "science",
       "type": "paper",
       "status": "error",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
       "last_success": "2026-12-23T03:39:09.037474+00:00",
       "count": 13,
       "counters": {
@@ -514331,19 +514471,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "partial",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "status": "error",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
       "last_success": "2026-12-25T03:21:59.891501+00:00",
       "count": 4,
       "counters": {
         "relevant": 1,
         "pending": 3,
         "excluded": 78,
-        "fetched": 1,
+        "fetched": 0,
         "abstracts_recovered": 0
       },
       "errors": [
-        "rss_request_or_parse_failed"
+        "rss_request_or_parse_failed",
+        "crossref_request_or_parse_failed"
       ]
     },
     {
@@ -514353,20 +514494,18 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "partial",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "count": 238,
       "counters": {
         "relevant": 2,
         "pending": 236,
         "excluded": 308,
-        "fetched": 43,
+        "fetched": 98,
         "abstracts_recovered": 0
       },
-      "errors": [
-        "crossref_request_or_parse_failed"
-      ]
+      "errors": []
     },
     {
       "id": "journal-science-advances",
@@ -514375,27 +514514,25 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "partial",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-27T01:07:32.824706+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "count": 40,
       "counters": {
         "relevant": 4,
         "pending": 36,
         "excluded": 973,
-        "fetched": 90,
+        "fetched": 97,
         "abstracts_recovered": 0
       },
-      "errors": [
-        "crossref_request_or_parse_failed"
-      ]
+      "errors": []
     },
     {
       "id": "kairos-materials",
       "name": "开物纪 Kairos Materials",
       "url": "https://www.kairosmaterials.com/news/",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 3
     },
@@ -514403,8 +514540,8 @@
       "id": "kimi-models",
       "name": "Kimi 模型发布",
       "url": "https://huggingface.co/moonshotai",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 0
     },
@@ -514412,8 +514549,8 @@
       "id": "matlantis",
       "name": "Matlantis",
       "url": "https://matlantis.com/ja/resources/blog/feed/",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 4
     },
@@ -514421,8 +514558,8 @@
       "id": "openai",
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 12
     },
@@ -514430,8 +514567,8 @@
       "id": "periodic-labs",
       "name": "Periodic Labs",
       "url": "https://periodic.com/news",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 2
     },
@@ -514439,8 +514576,8 @@
       "id": "qwen-models",
       "name": "Qwen 模型发布",
       "url": "https://huggingface.co/Qwen",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 2
     },
@@ -514448,8 +514585,8 @@
       "id": "radical-ai",
       "name": "Radical AI",
       "url": "https://www.radical-ai.com/news",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 5
     },
@@ -514457,8 +514594,8 @@
       "id": "recursion",
       "name": "Recursion",
       "url": "https://www.recursion.com/blogs",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
       "status": "ok",
       "count": 0
     },
@@ -514466,19 +514603,17 @@
       "id": "semantic-scholar",
       "name": "Semantic Scholar",
       "url": "https://www.semanticscholar.org/",
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
-      "status": "error",
-      "count": 0,
-      "message": "采集失败，保留上次结果",
-      "error_type": "HTTPError"
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
+      "last_success": "2026-12-28T03:17:23.518703+00:00",
+      "status": "ok",
+      "count": 12
     },
     {
       "id": "zotero",
       "name": "Zotero 为你推荐",
       "status": "ok",
       "count": 0,
-      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_attempt": "2026-12-28T03:17:23.518703+00:00",
       "last_success": "2026-12-28T01:50:22.192851+00:00",
       "run_id": "52204951879",
       "url": "https://github.com/Grenzlinie/ai4s-hot/actions/workflows/main.yml"
