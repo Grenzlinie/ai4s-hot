@@ -1,8 +1,68 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T02:50:42.706426+00:00",
+  "generated_at": "2026-12-28T01:51:02.490200+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
+    {
+      "id": "626a9cf1fa76876d35b8ec4f",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "source_ids": [
+        "deepmind"
+      ],
+      "source_names": [
+        "Google DeepMind"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "report",
+      "tags": [
+        "science"
+      ],
+      "published_at": "2026-12-27T14:50:31+00:00",
+      "first_seen": "2026-12-28T01:51:02.490200+00:00",
+      "excerpt": "",
+      "summary": "谷歌更新Gemini生成式AI禁止使用政策，明确禁止用其模型削弱广泛使用密码学的安全性，并已开始在最新Gemini模型（目前为Carbon和Neon）上部署防护措施，旨在阻止利用Gemini破解广泛使用的密码方案、削弱密码学所依赖的困难性假设，或缩小影响密码学的计算复杂度类之间的差距。原文称这些防护对防御性安全、教育和其他科学领域影响有限，研究人员仍可用Gemini进行密码学与密码分析的教材学习、生成和检查数学证明，以及将代码迁移到后量子密码学；但原文也承认此类双重用途防护可能产生不必要的拒绝，且相关公司声明尚未经独立验证。",
+      "summary_kind": "ai_summary",
+      "authors": [],
+      "topic_labels": [
+        {
+          "id": "public:kind:general_update",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "公开内容是 AI 产品、应用或行业进展，尚不足以推断具体科学研究领域；按通用 AI 与应用动态归类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:kind:general_update"
+      ],
+      "topic_ids": [
+        "public:content",
+        "public:kind:general_update"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "unknown",
+      "content_kind": "web:engineering_update",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.5,
+      "topic_cache_token": "65bdb559020b3a8874d1e312c7092a3400294684b329b83f8a5a2085335edf4a",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "sha256": "fa8a028b650259f215f95a5b7c965ec36af303a9154090042fd60ed778be03c6",
+        "chars": 3291
+      }
+    },
     {
       "id": "eb32cfe74ca6c3709b8161d3",
       "url": "https://arxiv.org/abs/2612.39837",
@@ -4486,7 +4546,7 @@
       "excerpt": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interleaved history and are trained jointly, narrowing the information gap between text and video. We evaluate on the two central challenges of world models, rollout stability (drifting) and memory, and find that this strongly language-centric design greatly improves both.",
       "summary": "本文提出一种强语言中心的世界模型设计，由语言模型每隔若干帧生成密集状态描述，视频生成器仅作为渲染器补充文本未涵盖的信息，二者共享对交错历史的注意力并联合训练。该设计在世界模型的 rollout 稳定性和记忆两方面进行了评估，摘要称其均有较大提升；但摘要未给出具体性能数字，相关效果仍需以原文实验为准。",
       "summary_kind": "ai_summary",
-      "alpha_rank": 9,
+      "alpha_rank": 7,
       "authors": [
         "Shengqu Cai",
         "Jiuhai Chen",
@@ -4750,7 +4810,7 @@
       "topic_cache_token": "5b00af84b8d3faed9ef1f7cbfd0a8faa3f6a20fff7f58fb221663f7ed37f9c41",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical",
-      "alpha_rank": 8
+      "alpha_rank": 9
     },
     {
       "id": "3b290a85a34863df1247aa84",
@@ -4973,6 +5033,79 @@
       "topic_history": []
     },
     {
+      "id": "dc174ad565dcbaecf010193e",
+      "url": "https://doi.org/10.1002/aenm.71653",
+      "title": "Modulation of Spin States in the Second Coordination Shell of Single-Atom Electrocatalysts for Efficient Water Oxidation",
+      "source_ids": [
+        "journal-advanced-energy-materials"
+      ],
+      "source_names": [
+        "Advanced Energy Materials"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-24T17:46:16+00:00",
+      "first_seen": "2026-12-28T01:51:02.490200+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Cunyuan Gao, Shiyu Zhen, Yutong Wang, Lingwei Wang, Xuguang Zhang, Yin Xiao, Liang Zhang, Bin Cai"
+      ],
+      "journal_id": "advanced-energy-materials",
+      "journal_title": "Advanced Energy Materials",
+      "journal_issns": [
+        "1614-6832",
+        "1614-6840"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/aenm.71653",
+      "published_online_at": null,
+      "published_print_at": null,
+      "indexed_at": null,
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:materials",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "公开标题或摘要出现此领域的明确术语，仅作领域宽分类；不推断具体体系或研究方法。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:materials"
+      ],
+      "topic_ids": [
+        "public:area:materials",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:chemistry"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.7273,
+      "topic_cache_token": "518a69ffeea83c8442f0e7861e54a84c5d1c6ca2ee3919054d0e93ea5c1a276c",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
       "id": "f3ec33c3be412b284e39badf",
       "url": "https://arxiv.org/abs/2612.41086",
       "title": "DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces",
@@ -5166,7 +5299,7 @@
       "excerpt": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-updated anchor policy. This anchor uses slow parameter averaging to damp short-term drift and lookahead to track the current policy. By regularizing updates toward this moving anchor, our ratio-free mirror-descent objective stabilizes learning from stale, mismatched rollouts. Across reasoning and multi-environment agentic RL benchmarks under FP4 asynchronous training, NPO prevents collapse, substantially improves task accuracy over strong off-policy baselines, and keeps general-text perplexity close to the base model, offering a simple, principled path to high-reward, low-forgetting LLM RL in realistic off-policy settings. Code is available at https://github.com/callsys/NPO.",
       "summary": "本文提出Nesterov策略优化（NPO），一种基于策略镜像下降、使用Nesterov更新锚定策略的离策略强化学习算法，通过慢参数平均和前瞻来正则化更新，以稳定异步rollout和策略滞后等真实离策略训练场景下的学习。据原文，该方法在FP4异步训练下的推理与多环境智能体强化学习基准中用于防止任务准确率崩溃并控制通用文本困惑度漂移；但摘要中的性能改进均为作者报告，尚未经独立验证，且需以代码和完整论文进一步确认其适用条件与限制。",
       "summary_kind": "ai_summary",
-      "alpha_rank": 7,
+      "alpha_rank": 3,
       "authors": [
         "Yuzhong Zhao",
         "Lingjie Jiang",
@@ -5888,6 +6021,102 @@
       "topic_history": []
     },
     {
+      "id": "71e3c0ea90b19c6455390dbc",
+      "url": "https://arxiv.org/abs/2612.40532",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "source_ids": [
+        "alphaxiv"
+      ],
+      "source_names": [
+        "alphaXiv Hot"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "tools"
+      ],
+      "published_at": "2026-12-24T07:56:50+00:00",
+      "first_seen": "2026-12-28T01:51:02.490200+00:00",
+      "excerpt": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stall where a held object has to act on another, such as a key entering a lock. When models declare a task done, Claude Opus 5.5 is wrong in 14 of 33 cases, Gemini 4 Neon and GPT-6.3 Astra in only 3% and 5%. On 19 core tasks, removing depth perception does not lower success; removing calibration as well lowers it by 10.8 percentage points, and removing the library of hand postures lowers it by 6.8 points on average, though not for the best model. Three of the models also ran at lower and higher reasoning settings, in 1,045 more trials: at their highest settings two of them spend most of their trial time waiting for replies and succeed less often. Task cards, trial videos and the data behind each chart are on the project blog (https://worldengine.ai/wedex/), and the harness code is available at https://github.com/worldEngineDev/WEDex-Harness.",
+      "summary": "本文提出了WEDex，一个让前沿模型通过统一工具接口控制双臂五指机器人完成33项任务、共4,305次有人类评审判定的真实世界基准测试，并在19项核心任务上做了移除深度、标定和手部姿态库的消融实验。该基准可用于考察通用模型在无机器人训练、仅靠工具调用条件下的双臂灵巧操作能力，但其结果限于所测模型、任务和判定规则，原文也指出成功率在重复试验中不稳定，因此不宜把单次成功或公司声明当作已验证的通用性能。",
+      "summary_kind": "ai_summary",
+      "alpha_rank": 11,
+      "authors": [
+        "WorldEngine AI Inc.",
+        ":",
+        "Boqian Li",
+        "Changhao Song",
+        "Jieyu Zhao",
+        "Haonan Chang",
+        "Jiawei Yang",
+        "Di Huang",
+        "Yue Wang"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:c47053dfcccd108c9bd7068f27074597",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：calibration。"
+        },
+        {
+          "id": "zotero:d680e95392def25285a997e886e86a05",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：reasoning。"
+        },
+        {
+          "id": "zotero:e09a09615a9a79995ffd756fcf67aa3f",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：benchmark。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:c47053dfcccd108c9bd7068f27074597",
+        "zotero:d680e95392def25285a997e886e86a05",
+        "zotero:e09a09615a9a79995ffd756fcf67aa3f"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:c47053dfcccd108c9bd7068f27074597",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1",
+        "zotero:d680e95392def25285a997e886e86a05",
+        "zotero:e09a09615a9a79995ffd756fcf67aa3f"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8068,
+      "topic_cache_token": "3c0b399d54a145d022f1291cd8e5feffca6f5d882b77bbf175db89b80eeb2044",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2612.40532",
+        "sha256": "cf5be5b6a759da991371f80c424edf28a320eba44d86202d5f8ccbddce413f86",
+        "chars": 12000
+      }
+    },
+    {
       "id": "fbe71a1d6dec1ae4bc77f1d3",
       "url": "https://doi.org/10.1126/science.aen8485",
       "title": "Engineered proteins grow minerals",
@@ -5911,8 +6140,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Aitziber L. Cortajarena",
-        "Mantas Liutkus"
+        "Aitziber L. Cortajarena and Mantas Liutkus"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -6280,20 +6508,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Jesse Smith",
-        "Ian S. Osborne",
-        "Yevgeniya Nusinovich",
-        "Angela Hessler",
-        "Jelena Stajic",
-        "Leslie Ferrarelli",
-        "Seth Thomas Scanlon",
-        "Mattia Maroso",
-        "Michael A. Funk",
-        "L. Bryan Ray",
-        "Stella M. Hurtley",
-        "Phil Szuromi",
-        "Di Jiang",
-        "Cheri Sirois"
+        "Michael Funk, and Jesse Smith, Ian S. Osborne, Yevgeniya Nusinovich, Angela Hessler, Jelena Stajic, Leslie Ferrarelli, Seth Thomas Scanlon, Mattia Maroso, Michael A. Funk, L. Bryan Ray, Stella M. Hurtley, Phil Szuromi, Di Jiang, and Cheri Sirois"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -6441,9 +6656,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Ilya Ruvinsky",
-        "Joshua M. Akey",
-        "Stanislav Y. Shvartsman"
+        "Ilya Ruvinsky, Joshua M. Akey, and Stanislav Y. Shvartsman"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -6517,10 +6730,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Licheng Peng",
-        "Yanping Fan",
-        "Hanxu Bu",
-        "Yifei Sun"
+        "Licheng Peng, Yanping Fan, Hanxu Bu, and Yifei Sun"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -6668,13 +6878,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Di Jiang",
-        "Priscilla N. Kelly",
-        "Cheri Sirois",
-        "Bianca Lopez",
-        "Jelena Stajic",
-        "Keith T. Smith",
-        "Yury Suleymanov"
+        "Corinne Simonti, and Jesse Smith, Di Jiang, Priscilla N. Kelly, Cheri Sirois, Bianca Lopez, Jelena Stajic, Keith T. Smith, and Yury Suleymanov"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -6896,10 +7100,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Jiangwei Zhu",
-        "Li Fu",
-        "Min Wang",
-        "Meixia Guo"
+        "Jiangwei Zhu, Li Fu, Min Wang, and Meixia Guo"
       ],
       "journal_id": "science",
       "journal_title": "Science",
@@ -6981,16 +7182,16 @@
       "summary": "DogmaBench是一个评估AI代理跨DNA、RNA、蛋白质及复合物进行长周期生物分子研究的开源基准，发现顶尖代理虽能解决67.4%的任务，但仅靠编码能力不足以确保科学有效性，且上下文压缩、工作风格和物理盲点等因素共同影响其表现。",
       "summary_kind": "upstream_tldr",
       "authors": [
-        "Xiang-Yu Wen",
-        "Rui-Zhe Chen",
+        "Xiangyu Wen",
+        "Ruizhe Chen",
         "Hengrui Gu",
-        "Hao-Wen Xu",
-        "Xu-Chen Li",
-        "Yu-Jing Bian",
+        "Haowen Xu",
+        "Xuchen Li",
+        "Yujing Bian",
         "Kun Li",
         "Xia Hu",
-        "Wen-Long Zhang",
-        "Kai-Xiong Zhou"
+        "Wenlong Zhang",
+        "Kaixiong Zhou"
       ],
       "topic_labels": [
         {
@@ -9113,7 +9314,7 @@
         "Shen Yan",
         "Kelsey R. Allen"
       ],
-      "alpha_rank": 6,
+      "alpha_rank": 4,
       "topic_labels": [
         {
           "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
@@ -9976,7 +10177,7 @@
       "excerpt": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
       "summary": "提出了MimicNow，一个基于世界模型课程学习的人形运动跟踪框架，用单个消费级GPU在15分钟内完成训练，并在仿真中对全部129,514个BONES-SEED片段实现零失败跟踪。该框架通过世界模型引导的课程筛选、Thompson采样配合携带状态重置和精确反射等变性来针对反复出现的失败，并用基于机器人碰撞几何构建的可靠区域屏障惩罚接触前的接近，从而在保持想象更新位于模型准确区域的同时，将全库评估速度提升逾10倍；作者报告在十次15分钟运行中实现0/129,514仿真失败，GPU耗时比SuperMimic少78.4倍，并零样本迁移到物理Unitree G1的若干运动。这些结果来自作者报告，未经独立验证，实际科研使用中需自行评估其在不同机器人平台和任务上的泛化性与可复现性。",
       "summary_kind": "ai_summary",
-      "alpha_rank": 3,
+      "alpha_rank": 5,
       "authors": [
         "Yen-Jen Wang",
         "Shuying Deng",
@@ -10108,7 +10309,7 @@
       "excerpt": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platform in which one harness turns a foundation model into a policy for any embodiment. Every decision is ordered code, then learned policy, then language model: the model writes programs that perceive, act, and check their own results; programs call learned action models as bounded skills; agent-written guards react at every step without querying the model; and a fixed shield checks every command. Models, skills, tools, embodiments, and benchmarks enter through configuration. In its Max setting, The Harness reaches 72.12 Score (64.58% SR) across all 34 non-Open RoboDojo tasks in four dimensions using compiled skill programs with SAM 3 perception and joint control, and achieves 59.4% success on OSWorld (+13.0 pp over 46.4% for the GUI policy alone). In Minecraft, starting from an empty inventory on an unseen seed with zero game commands, The Harness defeats the Ender Dragon in a single run in 46 min 02 s with zero deaths, with its reflex tree responding in 0.001 s median against 2.25 s for a median model reply.",
       "summary": "本文提出The Harness开放平台，通过“代码、学习策略、语言模型”的分层决策架构，将基础模型转化为可跨机器人、电脑等具身平台运行的策略，并报告其在RoboDojo、OSWorld和Minecraft上的评测结果。该平台为科研人员提供可配置、可替换模型与技能的统一实验框架，但所给材料仅为公开摘要和节选，相关性能数据及“Max”设置等结果尚未经独立验证，且材料未展示完整实验细节与限制条件。",
       "summary_kind": "ai_summary",
-      "alpha_rank": 4,
+      "alpha_rank": 6,
       "authors": [
         "Sihan Xu",
         "Zilin Wang",
@@ -10444,7 +10645,7 @@
       "excerpt": "Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic health records (EHRs), multimodal and agentic reasoning, patient and care-team interactions, and clinical software operation. We evaluated four Gemini 4 models (Neon, Carbon, Helium, and Hydrogen) alongside Claude Opus 5.5 and GPT-6 Astra across three effort levels on 12 benchmark suites (11,359 tasks) spanning scanned charts, imaging, telehealth, clinical cases, and live software. Without custom fine-tuning or specialization, Gemini 4 formed the full empirical cost-accuracy frontier and led 10 of 12 benchmarks at peak effort. Neon achieved the highest overall average at 2.6-fold lower estimated API cost than Opus 5.5, the top evaluated external model, and Helium matched Opus 5.5's accuracy at 6.1-fold lower cost. Gemini 4 sustained deep multi-turn tool use, avoided unwarranted refusals on acute emergency cases, and gained further accuracy with multi-agent verification, code execution, and medical literature. Six partner case studies spanning target discovery, clinical genomics, wet-lab drug design, hospital EHR review, outpatient prescribing, and preventive care showed both the promise and risks of frontier AI in practice: Gemini 4 accelerated research and clinical analysis while surfacing upstream data anomalies, prescribing errors, and safety contradictions, yet post-run audits identified factual and planning gaps underscoring the need for source verification and clinician oversight. Together, these findings mark a foundational step toward abundant, trustworthy medical intelligence across discovery, clinical practice, and care delivery.",
       "summary": "本文在12个基准套件（共11359项任务）上，对Gemini 4系列四个模型与Claude Opus 5.5、GPT-6 Astra在不同投入水平下进行了评估，覆盖扫描病历、影像、远程医疗、临床病例和实时软件操作等场景，并报告了六项合作案例研究。据原文，这些结果可为医学AI在真实工作流中的能力与局限提供参考，但案例研究中审计发现的事实与规划缺口表明，科研与临床使用仍需进行来源核查和临床医生监督。",
       "summary_kind": "ai_summary",
-      "alpha_rank": 5,
+      "alpha_rank": 8,
       "authors": [
         "Samuel Schmidgall",
         "Valentin Liévin",
@@ -12323,21 +12524,7 @@
       "summary": "本文综述了冷冻电镜、纳米红外光谱、固态核磁共振及原位/操作态表征等前沿技术在液态电解质锂电池固体电解质界面膜（SEI）成分与结构解析中的应用进展，并分析了当前技术的局限性及未来优化方向。该综述指出，建立标准化样品制备方案、优化表征方法及引入人工智能辅助数据分析，有助于构建精确的结构-性能关系，从而推动高性能锂电池的技术升级；上述用途和方向系原文所述，其实际效果有待进一步验证。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Juxin Yue",
-        "Shihui Zou",
-        "Song Rao",
-        "Minghao Zhu",
-        "Jindou Guo",
-        "Xiaojuan Hu",
-        "Yao Wang",
-        "Jianmin Luo",
-        "Jianwei Nai",
-        "Huadong Yuan",
-        "Shaofei Wu",
-        "Ruidie Tang",
-        "Peng Shi",
-        "Xinyong Tao",
-        "Yujing Liu"
+        "Juxin Yue, Shihui Zou, Song Rao, Minghao Zhu, Jindou Guo, Xiaojuan Hu, Yao Wang, Jianmin Luo, Jianwei Nai, Huadong Yuan, Shaofei Wu, Ruidie Tang, Peng Shi, Xinyong Tao, Yujing Liu"
       ],
       "journal_id": "advanced-energy-materials",
       "journal_title": "Advanced Energy Materials",
@@ -15730,13 +15917,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Shiyu Deng",
-        "Yan Li",
-        "Jinyue Xie",
-        "Huan Tang",
-        "Ming Feng",
-        "Feng Song",
-        "Wei Huang"
+        "Shiyu Deng, Yan Li, Jinyue Xie, Huan Tang, Ming Feng, Feng Song, Wei Huang"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -15810,19 +15991,7 @@
       "summary": "本文报道了一种通过分子极性解耦构建的Janus界面屏蔽层（基于LLM引导筛选得到的anserine），该屏蔽层在Zn/电解质界面内侧选择性吸附于Zn(002)和Zn(100)晶面以提升其成核势垒并引导Zn(101)取向外延生长，外侧则通过位阻-静电屏障抑制析氢反应和多碘化物穿梭。该策略将晶面调控与双向界面保护相结合，作者声明其用于高倍率、超耐久锌碘电池，但文中对称电池和全电池的循环数据均为原文报告值，尚需独立验证。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Taifeng Ding",
-        "Botao Zhang",
-        "Yongxin Huang",
-        "Qianqian Meng",
-        "Shihao Zhang",
-        "Zewei Zou",
-        "Xin Hu",
-        "Cun Wang",
-        "Shengyu Gao",
-        "Ning Zhang",
-        "Yadong Li",
-        "Li Li",
-        "Renjie Chen"
+        "Taifeng Ding, Botao Zhang, Yongxin Huang, Qianqian Meng, Shihao Zhang, Zewei Zou, Xin Hu, Cun Wang, Shengyu Gao, Ning Zhang, Yadong Li, Li Li, Renjie Chen"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -15898,10 +16067,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Jian Pan",
-        "Chan Shu",
-        "Oscar Tutusaus",
-        "Rana Mohtadi"
+        "Jian Pan, Chan Shu, Oscar Tutusaus, Rana Mohtadi"
       ],
       "journal_id": "advanced-energy-materials",
       "journal_title": "Advanced Energy Materials",
@@ -163826,15 +163992,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Deng Hu",
-        "Hang Luo",
-        "Xinheng Li",
-        "Guanghu He",
-        "Fan Wang",
-        "Yuting Wan",
-        "Ru Guo",
-        "Dou Zhang",
-        "Shujun Zhang"
+        "Deng Hu, Hang Luo, Xinheng Li, Guanghu He, Fan Wang, Yuting Wan, Ru Guo, Dou Zhang, Shujun Zhang"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -190738,13 +190896,7 @@
       "summary": "本文以机理为中心综述了阳极选择性蚀刻（ASE），将其归纳为成分与相选择性阳极溶解、结构位点选择性阳极蚀刻、半导体载流子与空间电荷控制蚀刻、薄膜与钝化控制减材、几何或三相边界局域化蚀刻五种主导模式及代表性耦合机制，并讨论了阳极材料特性、电解液组成和电化学参数对选择性窗口、局域化行为与结构结果的作用。该框架旨在支持跨材料比较、可迁移设计规则以及对选择性、反应位置和结构演化的预测性控制，可用于低维材料、多孔与核壳结构、表面精整与成形以及弯月面局域化尖端制造；同时原文指出多组分选择性、电解液可持续性和规模化制造仍是关键挑战，并强调原位与操作表征、多物理场建模和数据驱动优化等方向。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Xiuhao Jiao",
-        "Shaolong Li",
-        "Zepeng Lv",
-        "Handong Jiao",
-        "Jilin He",
-        "Shuqiang Jiao",
-        "Jianxun Song"
+        "Xiuhao Jiao, Shaolong Li, Zepeng Lv, Handong Jiao, Jilin He, Shuqiang Jiao, Jianxun Song"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -286473,9 +286625,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Jun Yang",
-        "Hongyu Yang",
-        "Zixiong Sun"
+        "Jun Yang, Hongyu Yang, Zixiong Sun"
       ],
       "journal_id": "advanced-energy-materials",
       "journal_title": "Advanced Energy Materials",
@@ -513752,12 +513902,12 @@
     "identity_key_id": "67e56da94050471e13ed5cd3e815bb5b",
     "version": "7b59d2f834f8c7e4f6289646fcb89f5ac5fb7ea234d008cf9fb4068946ea6d44",
     "status": "ok",
-    "last_success": "2026-12-27T02:50:42.706426+00:00",
+    "last_success": "2026-12-28T01:51:02.490200+00:00",
     "method": "Local private evidence; public definitions; independent facets",
     "definition_version": "catalog-v2.1",
     "classification": {
       "status": "ok",
-      "classified": 11,
+      "classified": 3,
       "unclassified": 0,
       "algorithm": "faceted-local-v2.5.1",
       "calibration_status": "pending_human_gold",
@@ -513878,8 +514028,8 @@
       "id": "alphaxiv",
       "name": "alphaXiv Hot",
       "url": "https://api.alphaxiv.org/mcp/v1",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 11
     },
@@ -513887,7 +514037,7 @@
       "id": "anthropic-engineering",
       "name": "Claude Code / Engineering",
       "url": "https://www.anthropic.com/engineering",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
       "last_success": "2026-10-20T02:03:53.178022+00:00",
       "status": "error",
       "count": 0,
@@ -513898,8 +514048,8 @@
       "id": "anthropic-news",
       "name": "Anthropic",
       "url": "https://www.anthropic.com/news",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 12
     },
@@ -513907,8 +514057,8 @@
       "id": "arxiv-ai4s",
       "name": "arXiv / AI4S",
       "url": "https://arxiv.org/",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 12
     },
@@ -513916,8 +514066,8 @@
       "id": "cuspai",
       "name": "CuspAI",
       "url": "https://cusp.ai/blog/rss.xml",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 3
     },
@@ -513925,19 +514075,17 @@
       "id": "deep-principle",
       "name": "深度原理 Deep Principle",
       "url": "https://blog.deepprinciple.com/rss/",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-26T03:21:20.210699+00:00",
-      "status": "error",
-      "count": 0,
-      "message": "采集失败，保留上次结果",
-      "error_type": "HTTPError"
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "status": "ok",
+      "count": 1
     },
     {
       "id": "deepmind",
       "name": "Google DeepMind",
       "url": "https://deepmind.google/blog/rss.xml",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 12
     },
@@ -513945,8 +514093,8 @@
       "id": "deepseek-models",
       "name": "DeepSeek 模型发布",
       "url": "https://huggingface.co/deepseek-ai",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 1
     },
@@ -513954,8 +514102,8 @@
       "id": "entalpic",
       "name": "Entalpic",
       "url": "https://entalpic.ai/feed/",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 0
     },
@@ -513963,8 +514111,8 @@
       "id": "hf-daily",
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/papers",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 12
     },
@@ -513972,8 +514120,8 @@
       "id": "isomorphic",
       "name": "Isomorphic Labs",
       "url": "https://www.isomorphiclabs.com/news",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 0
     },
@@ -513984,18 +514132,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "ok",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
       "last_success": "2026-12-27T02:50:42.706426+00:00",
       "count": 318,
       "counters": {
         "relevant": 5,
         "pending": 313,
         "excluded": 7,
-        "fetched": 216,
+        "fetched": 100,
         "abstracts_recovered": 0
       },
-      "errors": []
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
     },
     {
       "id": "journal-advanced-energy-materials",
@@ -514004,18 +514154,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "ok",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
       "last_success": "2026-12-27T02:50:42.706426+00:00",
-      "count": 123,
+      "count": 124,
       "counters": {
         "relevant": 14,
-        "pending": 109,
-        "excluded": 332,
-        "fetched": 262,
+        "pending": 110,
+        "excluded": 329,
+        "fetched": 210,
         "abstracts_recovered": 0
       },
-      "errors": []
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
     },
     {
       "id": "journal-advanced-functional-materials",
@@ -514025,13 +514177,13 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
       "last_success": "2026-12-25T03:21:59.891501+00:00",
-      "count": 250,
+      "count": 248,
       "counters": {
-        "relevant": 21,
-        "pending": 229,
-        "excluded": 1625,
+        "relevant": 20,
+        "pending": 228,
+        "excluded": 1591,
         "fetched": 538,
         "abstracts_recovered": 0
       },
@@ -514047,14 +514199,14 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
-      "count": 210,
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
+      "count": 209,
       "counters": {
         "relevant": 22,
-        "pending": 188,
-        "excluded": 992,
-        "fetched": 494,
+        "pending": 187,
+        "excluded": 974,
+        "fetched": 429,
         "abstracts_recovered": 0
       },
       "errors": []
@@ -514067,7 +514219,7 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
       "last_success": "2026-12-26T02:01:42.617003+00:00",
       "count": 108,
       "counters": {
@@ -514089,14 +514241,14 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
       "last_success": "2026-12-25T02:03:38.076035+00:00",
       "count": 25,
       "counters": {
         "relevant": 1,
         "pending": 24,
-        "excluded": 1174,
-        "fetched": 22,
+        "excluded": 1167,
+        "fetched": 24,
         "abstracts_recovered": 0
       },
       "errors": [
@@ -514110,19 +514262,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "partial",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
+      "status": "error",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
       "last_success": "2026-12-25T03:21:59.891501+00:00",
-      "count": 1145,
+      "count": 1134,
       "counters": {
         "relevant": 15,
-        "pending": 1130,
-        "excluded": 1473,
-        "fetched": 51,
+        "pending": 1119,
+        "excluded": 1457,
+        "fetched": 0,
         "abstracts_recovered": 0
       },
       "errors": [
-        "rss_request_or_parse_failed"
+        "rss_request_or_parse_failed",
+        "crossref_request_or_parse_failed"
       ]
     },
     {
@@ -514133,7 +514286,7 @@
       "group": "science",
       "type": "paper",
       "status": "error",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
       "last_success": "2026-12-23T01:59:14.327086+00:00",
       "count": 22,
       "counters": {
@@ -514156,7 +514309,7 @@
       "group": "science",
       "type": "paper",
       "status": "error",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
       "last_success": "2026-12-23T03:39:09.037474+00:00",
       "count": 13,
       "counters": {
@@ -514178,20 +514331,19 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "error",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
       "last_success": "2026-12-25T03:21:59.891501+00:00",
-      "count": 6,
+      "count": 4,
       "counters": {
         "relevant": 1,
-        "pending": 5,
+        "pending": 3,
         "excluded": 78,
-        "fetched": 0,
+        "fetched": 1,
         "abstracts_recovered": 0
       },
       "errors": [
-        "rss_request_or_parse_failed",
-        "crossref_request_or_parse_failed"
+        "rss_request_or_parse_failed"
       ]
     },
     {
@@ -514201,18 +514353,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "ok",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
       "last_success": "2026-12-27T02:50:42.706426+00:00",
       "count": 238,
       "counters": {
         "relevant": 2,
         "pending": 236,
         "excluded": 308,
-        "fetched": 98,
+        "fetched": 43,
         "abstracts_recovered": 0
       },
-      "errors": []
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
     },
     {
       "id": "journal-science-advances",
@@ -514222,7 +514376,7 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
       "last_success": "2026-12-27T01:07:32.824706+00:00",
       "count": 40,
       "counters": {
@@ -514240,8 +514394,8 @@
       "id": "kairos-materials",
       "name": "开物纪 Kairos Materials",
       "url": "https://www.kairosmaterials.com/news/",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 3
     },
@@ -514249,8 +514403,8 @@
       "id": "kimi-models",
       "name": "Kimi 模型发布",
       "url": "https://huggingface.co/moonshotai",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 0
     },
@@ -514258,8 +514412,8 @@
       "id": "matlantis",
       "name": "Matlantis",
       "url": "https://matlantis.com/ja/resources/blog/feed/",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 4
     },
@@ -514267,8 +514421,8 @@
       "id": "openai",
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 12
     },
@@ -514276,8 +514430,8 @@
       "id": "periodic-labs",
       "name": "Periodic Labs",
       "url": "https://periodic.com/news",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 2
     },
@@ -514285,8 +514439,8 @@
       "id": "qwen-models",
       "name": "Qwen 模型发布",
       "url": "https://huggingface.co/Qwen",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 2
     },
@@ -514294,8 +514448,8 @@
       "id": "radical-ai",
       "name": "Radical AI",
       "url": "https://www.radical-ai.com/news",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 5
     },
@@ -514303,8 +514457,8 @@
       "id": "recursion",
       "name": "Recursion",
       "url": "https://www.recursion.com/blogs",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:51:02.490200+00:00",
       "status": "ok",
       "count": 0
     },
@@ -514312,32 +514466,34 @@
       "id": "semantic-scholar",
       "name": "Semantic Scholar",
       "url": "https://www.semanticscholar.org/",
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
       "last_success": "2026-12-27T02:50:42.706426+00:00",
-      "status": "ok",
-      "count": 12
+      "status": "error",
+      "count": 0,
+      "message": "采集失败，保留上次结果",
+      "error_type": "HTTPError"
     },
     {
       "id": "zotero",
       "name": "Zotero 为你推荐",
       "status": "ok",
       "count": 0,
-      "last_attempt": "2026-12-27T02:50:42.706426+00:00",
-      "last_success": "2026-12-27T01:06:45.507915+00:00",
-      "run_id": "52035706838",
+      "last_attempt": "2026-12-28T01:51:02.490200+00:00",
+      "last_success": "2026-12-28T01:50:22.192851+00:00",
+      "run_id": "52204951879",
       "url": "https://github.com/Grenzlinie/ai4s-hot/actions/workflows/main.yml"
     }
   ],
   "summaries": {
     "status": "ok",
-    "generated": 1,
+    "generated": 2,
     "failed": 0,
     "model": "deepseek/deepseek-v4.1-flash",
     "enrichment": {
       "status": "partial",
-      "attempted": 2,
-      "public_html": 0,
-      "fallback": 2
+      "attempted": 3,
+      "public_html": 2,
+      "fallback": 1
     }
   },
   "policy": {
