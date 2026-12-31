@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T02:06:24.322774+00:00",
+  "generated_at": "2026-12-31T03:52:27.340583+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
     {
@@ -1417,14 +1417,14 @@
       "topic_backend": "lexical"
     },
     {
-      "id": "c21e3d070f315ab49ce67d71",
-      "url": "https://doi.org/10.1002/adma.76294",
-      "title": "Biomass-Assisted Fabrication of Fungi-Derived 1D Ion Conductors Toward Highly Stable Solid-State Lithium Batteries",
+      "id": "1fe5f7d1518c0e2414c5043b",
+      "url": "https://arxiv.org/abs/2612.48140",
+      "title": "Phonon contributions to thermal rectification at lateral graphene/hexagonal boron nitride interfaces",
       "source_ids": [
-        "journal-advanced-materials"
+        "arxiv-ai4s"
       ],
       "source_names": [
-        "Advanced Materials"
+        "arXiv / AI4S"
       ],
       "group": "science",
       "groups": [
@@ -1432,352 +1432,55 @@
       ],
       "type": "paper",
       "tags": [
-        "materials"
+        "chemistry"
       ],
-      "published_at": "2026-12-30T05:04:13+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
+      "published_at": "2026-12-30T10:02:30+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "Lateral junctions between graphene (Gr) and hexagonal boron nitride (h-BN) are candidates for nanoscale thermal diodes. Earlier simulations attributed thermal rectification mainly to low-frequency out-of-plane phonons. How much in-plane phonons contribute remains unclear. We resolve the interface conductance by frequency and polarization using nonequilibrium molecular dynamics with a machine-learned potential trained on density functional theory data. At room temperature, classical simulations overestimate the heat capacity of high-frequency phonons. We account for this by reweighting the conductance spectra with Bose-Einstein occupations. At a mean bath temperature of 300 K and the largest temperature difference studied, the quantum-corrected interface conductance is 23-73% higher for heat flow from h-BN to Gr than for the reverse direction. The corresponding classical range is 21-40%. The quantum correction strengthens rectification in the zigzag interfaces and weakens it in the armchair interfaces. In-plane phonons supply about half of the quantum-corrected excess over the full spectrum, although their spectral overlap below 30 THz changes little on reversal. Out-of-plane phonons contribute to the excess almost exclusively below 10 THz. In a separate defect series, removing 40% of the carbon atoms in one interfacial row of a zigzag C-N junction reduces interface rectification from about 60% to 23%. Replacing the same fraction with boron keeps rectification near the pristine value. Reversing heat flow changes the out-of-plane overlap by nearly the same amount in both cases. Spectral overlap alone therefore misses the in-plane contribution and cannot predict how strongly an interface rectifies. Our results give guidelines for thermal diode design based on h-BN-Gr interfaces.",
+      "summary": "本文用基于密度泛函理论数据训练的机器学习势进行非平衡分子动力学模拟，并按频率和极化分解界面热导，以考察石墨烯/六方氮化硼横向界面中面内与面外声子对热整流的贡献，同时用量子修正处理室温下经典模拟对高频声子热容的高估。该结果指出仅靠谱重叠不足以预测界面整流强度，并给出基于此类界面的热二极管设计参考；其数值结论限于文中所述的模拟条件与缺陷序列，尚未经独立实验验证。",
+      "summary_kind": "ai_summary",
       "authors": [
-        "Dongdong Li, Rui Hou, Li-Na Song, Yue Wang, Ji-Jing Xu, Wei Han"
+        "Arash Hassani",
+        "Hossein Vahid",
+        "Ismaeil Abdolhosseini Sarsari",
+        "Alireza Qaiumzadeh",
+        "Tapio Ala-Nissila"
       ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76294",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
       "topic_labels": [
         {
-          "id": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "method": "local_lexical_v2",
-          "score": 0,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "仅定义匹配，暂无参考样本；仅依据公开标题中的明确材料领域词，保留材料研究根类；未使用摘要，不推断叶类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
-      ],
-      "topic_ids": [
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.6364,
-      "topic_cache_token": "5dbf87463cbb7201a079e61ba3e04d8d1b3072e2aef891f00728248de8d56188",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "8d3c7adedfdb39ec87aa37b6",
-      "url": "https://doi.org/10.1002/adma.76301",
-      "title": "Bypassing the Exciton Bottleneck in Covalent Organic Frameworks via Multi-Field Coupling With High-Entropy Alloys for Enhanced Uranium Extraction Efficiency",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-30T05:01:00+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "En-Min Hu, Zhi-Hai Peng, Zhen-Wen Zhang, Dong Guo, Li-Juan Shu, Rui Zhang, Jing-Wen Gong, Feng-Tao Yu, Ru-Ping Liang, Jian-Ding Qiu"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76301",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "method": "local_lexical_v2",
-          "score": 0,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "仅定义匹配，暂无参考样本；仅依据公开标题中的明确材料领域词，保留材料研究根类；未使用摘要，不推断叶类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
-      ],
-      "topic_ids": [
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:materials"
-      ],
-      "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.7143,
-      "topic_cache_token": "362946cd98dde64afcb970d2451b46a78eb0de679da05abdbba42bec3f0b18c7",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "46d3d67aa1918cec1fa001d1",
-      "url": "https://doi.org/10.1002/adma.76308",
-      "title": "Anion Regulation Sustains Superlattice Ordering in High-Voltage Layered Oxide Cathodes",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-30T04:59:20+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Yuhang Ye, Yin Huang, Jiangfeng Huang, Xinyue Zong, Yang Sun, Kai Liu, Yi Zhao, Xia Li, Jingwen Sun, Liang Xue, Junwu Zhu"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76308",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "zotero:d05fd259021f78cf27fb6def1ecb915e",
+          "id": "zotero:0ed96d5990b979e052f34cb9060b736d",
           "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
           "method": "local_lexical_v2",
           "score": 0.54,
-          "confidence": "low",
+          "confidence": "medium",
           "status": "classified",
-          "public_reason": "仅依据公开标题直接命中定义关键词：oxide；未使用摘要，需复核。"
+          "public_reason": "公开标题或摘要包含定义关键词：graphene。"
         }
       ],
       "topic_leaf_ids": [
-        "zotero:d05fd259021f78cf27fb6def1ecb915e"
+        "zotero:0ed96d5990b979e052f34cb9060b736d"
       ],
       "topic_ids": [
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-        "zotero:d05fd259021f78cf27fb6def1ecb915e"
+        "zotero:0ed96d5990b979e052f34cb9060b736d",
+        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
       ],
       "topic_status": "classified",
       "topic_scope": "research",
       "content_kind": "web:paper",
       "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.6667,
-      "topic_cache_token": "62da8bcb25487536eb8eb026257ad2ee0bb0f356e0ec86359223d83ccdc7ef3a",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "defea9ac5b7c9b9fdd6430d0",
-      "url": "https://doi.org/10.1002/adma.76315",
-      "title": "Anion-Modulated Spin-Resolved Electronic States of Fe Sites Confined in Porous Organic Polymers for Photocatalytic CO2 Reduction",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-30T04:58:01+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Feifan Zhao, Jianjun Zhang, Jiawei Ye, Chuanbiao Bie, Feiyan Xu, Jiaguo Yu"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76315",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "method": "local_lexical_v2",
-          "score": 0,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "仅定义匹配，暂无参考样本；仅依据公开标题中的明确材料领域词，保留材料研究根类；未使用摘要，不推断叶类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
-      ],
-      "topic_ids": [
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:materials",
         "web:chemistry"
       ],
       "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.75,
-      "topic_cache_token": "f7544f4245a3a2b9a5c11d8ce3499eda4c8544c4051b8da96d400f31d1b4a3d7",
+      "topic_coverage": 0.7727,
+      "topic_cache_token": "ae4864ebcaee17f4a0f97e53af74c5764bb282df980f9bd9b6874ab2abc9fdcf",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "c0f3047a005b0cf619a36372",
-      "url": "https://doi.org/10.1002/adma.76291",
-      "title": "Unexpected Long-Range Electronic Transport Through Saturated Polyionomer Multilayers",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-30T04:56:28+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Sudipta Bera, Ayelet Vilan, Sourav Das, Tatyana Bendikov, Madhusudan Maity, David Ehre, Mordechai Sheves, David Cahen"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76291",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:general",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:general"
-      ],
-      "topic_ids": [
-        "public:area:general",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.875,
-      "topic_cache_token": "25cdb816614d04fa5e4d1b3e75b08271dc44d4a64fc0c0813ebeb2ac375a271e",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2612.48140",
+        "sha256": "edb1535b8b17aa3c18032bb53d663ece1576a0b5a24d057f0e2ed08e0d9c5760",
+        "chars": 12000
+      }
     },
     {
       "id": "e87fd754b5aa3620eb374736",
@@ -3354,6 +3057,246 @@
       "topic_backend": "lexical"
     },
     {
+      "id": "8c2d3874004c897cf1ffbf44",
+      "url": "https://arxiv.org/abs/2612.47867",
+      "title": "OCR Without Neural Nets",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "papers"
+      ],
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "Deep learning has transformed optical character recognition (OCR), yet much of the process by which a machine reads remains hidden inside a black box. OCR Without Neural Nets is an ambitious experiment in making the entire act of reading open to inspection. We return to classical image processing to explore how far we can take a simple visual intuition. The shapes of characters and the spaces between them provide clues to both what we are reading and where one character ends and the next begins. With fonts as its only training data, our reader outperforms Tesseract on 16 of 35 tasks across three public benchmarks, while Tesseract leads overall. The value of an explicit model extends beyond its accuracy. We can trace a transcription back to the image and test competing explanations for an error. We release the full implementation and a browser demo so that anyone can study how the system works and build on it.",
+      "summary": "本文提出一种仅用合成字体字形训练、并基于经典图像处理与岭回归分类的非神经网络OCR系统，在三个公开基准的35项任务中有16项优于Tesseract，但Tesseract总体领先。其显式模型可把识别结果回溯到图像并检验错误成因，作者发布了完整实现与浏览器演示；不过该系统假设横向文本、不处理多栏或竖排阅读顺序，且评估中的基准调参可能影响最终得分。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2612.47867",
+      "authors": [
+        "Xingsong Ye",
+        "Yanglin Huang",
+        "Pinxuan Chen",
+        "Yuanjie Chen",
+        "Zhixian Li",
+        "Jinzheng Li",
+        "Zhiheng Li",
+        "Chenyu Mu",
+        "Linnan Zhao",
+        "Haojie Zhang",
+        "Chenmin Yu",
+        "Weiyao Zhang",
+        "Yunyan Xiao",
+        "Conghan Yue",
+        "Shijie Li"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：learning、training。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87"
+      ],
+      "topic_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8469,
+      "topic_cache_token": "9e7a199521487476607237abfb809cb683d8526f20d5bdfdacfbb68225ba75ad",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2612.47867",
+        "sha256": "4fb5468662dd0e91070fc7c91b9ae9047249dd765ed4fbf8eab2f0fa0c381f8c",
+        "chars": 12000
+      }
+    },
+    {
+      "id": "80f06935e80c1916ffdffec1",
+      "url": "https://arxiv.org/abs/2612.47551",
+      "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents"
+      ],
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECAF spends less, with native success gains on four benchmarks and a tie on the fifth. A separate uncapped comparison against fixed-breadth TAPE yields a larger mean accuracy gain of 4.2 points at 0.65 times its token cost. Replaying 100 AppWorld decisions shows why selective repair can help. Replanning raises success by 12 points where DECAF requests it and by only one point where it continues.",
+      "summary": "DECAF提出了一种预算约束下的动态规划策略，通过在同一预算内协调规划图扩展、可行路径定价与执行修复三个决策，并在五个基准上以更低的开销与同等调参预算下的基线进行了比较。该工作或可用于在明确支出上限的多步任务中权衡搜索成本与执行成本，但相关成功率增益与成本数据来自公开材料中的自述且部分数值空缺，尚需独立验证，其结论也受具体协议与基准条件限制。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2612.47551",
+      "authors": [
+        "Seongyun Lee",
+        "Gangwoo Kim",
+        "Çağatay Demiralp",
+        "Suvodeep Majumder",
+        "Konstantinos Kanellis",
+        "Song Feng"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:d680e95392def25285a997e886e86a05",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：planning。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:d680e95392def25285a997e886e86a05"
+      ],
+      "topic_ids": [
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:d680e95392def25285a997e886e86a05"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8302,
+      "topic_cache_token": "12c2b3e62974e0334e603484f4e8022f64b066d6871968a8ad4096031a8568bf",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2612.47551",
+        "sha256": "1a27b4be362130541faa9afaa6baca515a25f521af8ffdd2af2626d5556de6b2",
+        "chars": 12000
+      }
+    },
+    {
+      "id": "a8c1b1e9352686ce0ce708bc",
+      "url": "https://doi.org/10.1002/adma.76318",
+      "title": "Electron Localization Engineering for Electromagnetic Wave Absorption Materials",
+      "source_ids": [
+        "journal-advanced-materials"
+      ],
+      "source_names": [
+        "Advanced Materials"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "ABSTRACT Electromagnetic wave (EMW) absorption and energy dissipation are governed by electronic states associated with defects, chemical bonds, coordination environments, and interfaces. However, similar structural motifs can produce markedly different electromagnetic responses across material systems because their effects depend on the localization and connectivity of the resulting electronic states. This review proposes electron localization as a descriptor for relating local structural features to charge dynamics and macroscopic electromagnetic responses. It examines how defects, coordination environments, structural order and disorder, orbital reconstruction, interfaces, and spatial confinement regulate the distribution and connectivity of localized electronic states across representative EMW absorber systems. Particular attention is given to the interplay between electron localization and charge transport and its implications for polarization relaxation, conductive loss, magnetic interactions, and impedance matching. Experimental characterization techniques and computational approaches are also discussed to establish correlations between electronic structure and EMW absorption performance, thereby informing rational material design. Furthermore, this review outlines opportunities for combining electronic structure regulation with data-driven approaches to accelerate the discovery and optimization of EMW absorbers tailored to specific operating conditions. By establishing electron localization as a descriptor, this perspective offers guidance for developing lightweight, broadband, adaptive, and multifunctional EMW absorbing materials.",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Kai Yao",
+        "Jianyu Zhou",
+        "Chunna Tang",
+        "Jingyi Wang",
+        "Jingfan Liang",
+        "Jingli Wang",
+        "Zhen Xiang",
+        "Bin Yuan",
+        "Yang Yang",
+        "Wei Lu"
+      ],
+      "journal_id": "advanced-materials",
+      "journal_title": "Advanced Materials",
+      "journal_issns": [
+        "0935-9648",
+        "1521-4095"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/adma.76318",
+      "published_online_at": "2026-12-30T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-30T14:02:54+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "relationship_requires_review",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：optimization。"
+        },
+        {
+          "id": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：material。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
+      ],
+      "topic_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:materials",
+        "web:chemistry"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8421,
+      "topic_cache_token": "8f4222d3a5b4032f2f8ff08cf53e304cc3846837cef4dd663fb7bfaa35fa784f",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
       "id": "28035cf72d8c04829372cc54",
       "url": "https://arxiv.org/abs/2612.47446",
       "title": "Neural potential functional theory for self-consistent electron densities, energies, and forces without orbitals",
@@ -3449,6 +3392,74 @@
         "kind": "public_html",
         "url": "https://arxiv.org/html/2612.47446",
         "sha256": "cdd3c09030c25c3fafb792d96c29a4977127a6b81b7ec56498da9756e9ba193f",
+        "chars": 12000
+      }
+    },
+    {
+      "id": "5ae9175f03b8c257f3c62ce4",
+      "url": "https://arxiv.org/abs/2612.47188",
+      "title": "Imagine a World with an Evolving Panoramic Memory",
+      "source_ids": [
+        "alphaxiv"
+      ],
+      "source_names": [
+        "alphaXiv Hot"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "papers"
+      ],
+      "published_at": "2026-12-29T18:59:44+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, parallax, and complementary visibility. Given unposed perspective photographs, a feed-forward model reconstructs an initial scene, whose renderings guide a diffusion model to jointly generate the panoramas. As exploration proceeds, the diffusion model jointly revises relevant panoramas and generates additional ones, allowing existing and new content to be coordinated. New input images, whether captured or edited, guide revisions to the relevant scene memory, while the retained memory provides appearance context. The same reconstruction model converts the panoramic memory into an explorable 3D Gaussian scene in a feed-forward pass. Experiments demonstrate improved novel-view quality and scene coverage, and correction of generated content when new observations arrive.",
+      "summary": "本文提出GenFusion360方法，通过由稀疏多中心全景图构成的演化全景记忆，对无位姿透视照片做前馈重建并联合生成与修订全景，从而构建和逐步扩展可探索的3D高斯场景，新观测可引导对相关记忆的联合再生以修正生成内容。该方法面向生成式重建与渐进式场景探索，作者在ScanNet++、Replica和HABI-12K上报告了新视角质量、场景覆盖和位姿精度等指标上的改进，但这些为论文自述实验结论，尚待独立验证，且其适用性限于静态场景与摘要所述输入设定。",
+      "summary_kind": "ai_summary",
+      "alpha_rank": 10,
+      "authors": [
+        "Sibo Wu",
+        "Binbin Huang",
+        "Shenhan Qian",
+        "Huachen Gao",
+        "Anpei Chen"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:eed12144f906c4da43af2a4d2443aa70",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：diffusion model。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:eed12144f906c4da43af2a4d2443aa70"
+      ],
+      "topic_ids": [
+        "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:eed12144f906c4da43af2a4d2443aa70"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.7282,
+      "topic_cache_token": "52377dfae25d9a4f77de68628be5b7da40b233813fc2dda6cfadb99615c0cc6e",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2612.47188",
+        "sha256": "fff158c49f1c816571a3aca2ebc15b3c9aaf71b4cab8b7fc119c62dac38dcbf7",
         "chars": 12000
       }
     },
@@ -3611,6 +3622,98 @@
       }
     },
     {
+      "id": "8f364b184e35c09f7408ef96",
+      "url": "https://arxiv.org/abs/2612.47093",
+      "title": "MixWorld: Sim-and-Real Co-Training for Robotic World Models",
+      "source_ids": [
+        "alphaxiv"
+      ],
+      "source_names": [
+        "alphaXiv Hot"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "papers"
+      ],
+      "published_at": "2026-12-29T18:15:25+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "Action-conditioned world models require training data spanning diverse interactions and camera viewpoints to generalize reliably, yet collecting such data at scale in the real world is challenging. Physics simulators offer a scalable alternative that can generate off-nominal interactions, such as retries and inter-object contacts, across diverse camera viewpoints. In this paper, we investigate whether large-scale simulation data can complement limited real-world data for training robotic world models. We present MixWorld, a family of world models jointly trained on real-world and simulated robot trajectories, where real-world data ground predictions in the deployment domain while simulation data expand coverage of off-nominal interactions and camera viewpoints. Across three real-world datasets, MixWorld improves video prediction quality, achieves higher overall WorldArena scores, and receives higher human preference scores than Ctrl-World. The most pronounced gains in human preference occur on the evaluation set featuring missed grasps, inter-object contacts, and randomized camera viewpoints. Compared with the base world model, MixWorld increases Spearman correlation in policy evaluation from 0.196 to 0.475 and increases average success rates under Best-of-N test-time search by 16.7 percentage points across four tasks.",
+      "summary": "MixWorld 将大规模仿真机器人轨迹（MolmoBot-Data 的 Franka Pick-and-Place 子集，共 550k 条、2,638 小时）与真实机器人轨迹（DROID 数据集，共 95k 条、350 小时）联合用于训练动作条件世界模型，采用朴素数据混合与 LoRA 两种共训练策略。报告称在三个真实数据集上，该共训练在视频预测质量、WorldArena 分数和人类偏好上优于 Ctrl-World，并将策略评估的 Spearman 相关从 0.196 提升至 0.475、Best-of-N 搜索成功率提高 16.7 个百分点；这些数字来自论文自述，尚未经独立复现验证。",
+      "summary_kind": "ai_summary",
+      "alpha_rank": 8,
+      "authors": [
+        "Lei Huang",
+        "Abhay Deshpande",
+        "Samuel M. Batema",
+        "Edison Zhu",
+        "Muhammad Zubair Irshad",
+        "Sergey Zakharov",
+        "Zhengbo Zou",
+        "Dhruv Shah"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：evaluation。"
+        },
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：training。"
+        },
+        {
+          "id": "zotero:cbe25e69baacf9dbe849320b1f3aa4a1",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：prediction。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8682,
+      "topic_cache_token": "a44bc8867616d2fff1c827b65a6cc07bd82a837b4dea04293516d7fa5722cbb0",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2612.47093",
+        "sha256": "f65e0e59faa14d9f50f9491ff45a5e361411c38d64510a3a4abf18e6df9f6e5c",
+        "chars": 12000
+      }
+    },
+    {
       "id": "8cf18602511fc1bb78e941dc",
       "url": "https://arxiv.org/abs/2612.46859",
       "title": "Automated first-principles phase diagram calculations",
@@ -3686,14 +3789,14 @@
       "topic_backend": "lexical"
     },
     {
-      "id": "73afc7684c8d28d9af0fc475",
-      "url": "https://doi.org/10.1002/adma.76284",
-      "title": "Reaction-Specific Hetero-Interfacial Sites in Bifunctional Oxygen Electrode for Reversible Solid Oxide Cells",
+      "id": "e1200f4444a1e7d62fa8fe02",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
       "source_ids": [
-        "journal-advanced-materials"
+        "arxiv-ai4s"
       ],
       "source_names": [
-        "Advanced Materials"
+        "arXiv / AI4S"
       ],
       "group": "science",
       "groups": [
@@ -3701,269 +3804,61 @@
       ],
       "type": "paper",
       "tags": [
-        "materials"
+        "materials",
+        "agents"
       ],
-      "published_at": "2026-12-29T13:04:07+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
+      "published_at": "2026-12-29T12:28:29+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimately launching autonomous materials discovery campaigns. We underscore the need for dedicated benchmarks that test agents' limits in both routine and advanced simulations and introduce one that measures how accurately and efficiently agents calculate electronic band structures and phonon frequencies. To help agents choose simulation parameters and coordinate multiple steps without additional reinforcement learning, we provide domain-specific skills and executable recipes from a conventional workflow engine. We find that agents can already estimate many properties with high accuracy, whereas the efficiency of these calculations still requires improvement for application in frontier materials simulations.",
+      "summary": "本文评估了通用编码智能体在凝聚态物理与材料科学中从第一性原理预测材料性质的能力，提出一个衡量电子能带结构和声子频率计算准确性与效率的基准，并引入领域技能和可执行工作流配方以帮助智能体选择模拟参数和协调多步流程，比较了三种增强级别下九个模型在两项任务上的表现。该基准及技能配方可用于指导科研中智能体执行常规材料模拟的评测与开发，但文中指出这些计算在效率方面仍需改进，尚不适用于前沿材料模拟；相关结果基于本文设定的评测条件，未声称已阅读完整全文。",
+      "summary_kind": "ai_summary",
       "authors": [
-        "Xiaodan Yu, Rongzheng Ren, Chenhe Jia, Chunming Xu, Jinshuo Qiao, Wang Sun, Zhenhua Wang, Kening Sun"
+        "Guoyuan Liu",
+        "Aleksandr Poliukhin",
+        "Junfeng Qiao",
+        "Nicola Marzari"
       ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76284",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
       "topic_labels": [
         {
-          "id": "zotero:d05fd259021f78cf27fb6def1ecb915e",
-          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "id": "zotero:1579d11ce0d07bcc5537d8ab853a01ce",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
           "method": "local_lexical_v2",
           "score": 0.54,
-          "confidence": "low",
+          "confidence": "medium",
           "status": "classified",
-          "public_reason": "仅依据公开标题直接命中定义关键词：oxide；未使用摘要，需复核。"
+          "public_reason": "公开标题或摘要包含定义关键词：reinforcement learning。"
+        },
+        {
+          "id": "zotero:abaed7fc04976b45c1631cceced1f314",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：materials discovery、materials science。"
+        },
+        {
+          "id": "zotero:bbd4b4812b6a362cf5e92be5ce1b0aa9",
+          "facet": "zotero:bbd4b4812b6a362cf5e92be5ce1b0aa9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：workflow engine。"
         }
       ],
       "topic_leaf_ids": [
-        "zotero:d05fd259021f78cf27fb6def1ecb915e"
+        "zotero:1579d11ce0d07bcc5537d8ab853a01ce",
+        "zotero:abaed7fc04976b45c1631cceced1f314",
+        "zotero:bbd4b4812b6a362cf5e92be5ce1b0aa9"
       ],
       "topic_ids": [
+        "zotero:1579d11ce0d07bcc5537d8ab853a01ce",
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
         "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-        "zotero:d05fd259021f78cf27fb6def1ecb915e"
-      ],
-      "topic_status": "classified",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:chemistry"
-      ],
-      "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.6,
-      "topic_cache_token": "518e52c608aceaf66fc7a73fe926562c42b88191c0e8f24ceaa3907b0d64aabe",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "6e64b5fc55e3dd4065307771",
-      "url": "https://doi.org/10.1002/adma.76224",
-      "title": "Aggregation-Engineered Pd─Ru10IrOx Superstructure Boosting Oxygen Evolution Electrocatalysis in a Proton Exchange Membrane Water Electrolyzer",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-29T12:56:56+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Tangting Li, Wen Chen, Peiling Hu, Jinliang Zhu, Zhiming Liang, Huihuang Chen, Weiwei Wang, Yi-Cheng Wang, Peng-Fei Sui, Zhuofeng Hu, Renfei Feng, Xian-Zhu Fu, Jing-Li Luo, Shuiping Luo"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76224",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:materials",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "公开标题或摘要出现此领域的明确术语，仅作领域宽分类；不推断具体体系或研究方法。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:materials"
-      ],
-      "topic_ids": [
-        "public:area:materials",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:chemistry"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.4167,
-      "topic_cache_token": "f84e6bb87ad4e51523cf7651f325d59eeacc9227a0989ca9612f9f044166e2e0",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "de4f420e3be19a6d788f8636",
-      "url": "https://doi.org/10.1002/adma.76322",
-      "title": "Polyoxometalate-Triggered Interfacial Reconstruction Reconciles Active Hydrogen Utilization in Nitrate-to-Ammonia Electrosynthesis",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-29T12:55:10+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Han Liu, Wen-Jun Xia, Junheng Huang, Zhenhai Wen, Shou-Tian Zheng, Ping-Wei Cai"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76322",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:chemistry",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "公开标题或摘要出现此领域的明确术语，仅作领域宽分类；不推断具体体系或研究方法。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:chemistry"
-      ],
-      "topic_ids": [
-        "public:area:chemistry",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.5556,
-      "topic_cache_token": "82ec24d68152758b491956c36926133607bca60b38828789a0d87ecc3cbaed9e",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "a5e00119e7d5538c849763e3",
-      "url": "https://doi.org/10.1002/adma.76285",
-      "title": "Computationally Designed, Vapor-Phase Peptide-Imprinted Polymer as an Antibody-Free Synthetic Receptor for Tetrodotoxin",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-29T12:55:06+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Chae Hwan Cho, Seongin Jeong, Ji Hong Kim, Yunyoung Choi, Tae Jung Park, Hahnbeom Park, Jong Pil Park, Hyejeong Seong"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76285",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "zotero:7b702437c9125ee8578d8c238382a72c",
-          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "method": "local_lexical_v2",
-          "score": 0.54,
-          "confidence": "low",
-          "status": "classified",
-          "public_reason": "仅依据公开标题直接命中定义关键词：polymer；未使用摘要，需复核。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "zotero:7b702437c9125ee8578d8c238382a72c"
-      ],
-      "topic_ids": [
-        "zotero:7b702437c9125ee8578d8c238382a72c",
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
+        "zotero:abaed7fc04976b45c1631cceced1f314",
+        "zotero:bbd4b4812b6a362cf5e92be5ce1b0aa9"
       ],
       "topic_status": "classified",
       "topic_scope": "research",
@@ -3972,229 +3867,16 @@
         "web:materials"
       ],
       "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.4444,
-      "topic_cache_token": "0ccc08011976b2fb792f1d473f80c599fc233aac34db652707b1f99479f0f192",
+      "topic_coverage": 0.9712,
+      "topic_cache_token": "1aa073fb2ea7e40abfdb294796fbdceb14559ea9a61288d776b5c38efc1ab745",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "bb6b10b8311375dfb02eeac4",
-      "url": "https://doi.org/10.1002/adma.76236",
-      "title": "Advanced Liquid Metal-Hydrogel Bioelectronics for Next-Generation Soft and Wearable Devices",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-29T12:53:24+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Bangul Khan, Muhammad Hasan Masrur, Rana Talha Khalid, Sumaira, Areeba Sajid, Muhammad Bin Umar, Aliza Ashfaq, Ayemen Shahid, Amna Naveed, Ali Arslan, Mohamed Elgendi, Bee Luan Khoo, Mahmoud Tavakoli"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76236",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "zotero:84051b1f05b8368766ddc3a2195c2324",
-          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "method": "local_lexical_v2",
-          "score": 0.54,
-          "confidence": "low",
-          "status": "classified",
-          "public_reason": "仅依据公开标题直接命中定义关键词：metal；未使用摘要，需复核。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "zotero:84051b1f05b8368766ddc3a2195c2324"
-      ],
-      "topic_ids": [
-        "zotero:84051b1f05b8368766ddc3a2195c2324",
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
-      ],
-      "topic_status": "classified",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.625,
-      "topic_cache_token": "2504effcb70ee4e2defc8ce2ddeeb0a4c0d878a7dba5a38150b9eee7f5460504",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "6acf1ab41b6a3af04e074875",
-      "url": "https://doi.org/10.1002/adma.76293",
-      "title": "Halide-Driven Kinetic Phase Engineering Enables Shell-Free AgInS2 Quantum Dots for Efficient Near-Infrared Electroluminescence",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-29T12:51:05+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Yufan Cai, Zhiheng Cheng, Hong Wei, Xiao Chen, Kun Zhan, Siping Wu, Yuhang Xu, Wanyuan Deng, Zezhou Liang, Biao Xiao"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76293",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:general",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:general"
-      ],
-      "topic_ids": [
-        "public:area:general",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.5,
-      "topic_cache_token": "683b005f4aba87ba47a60d6e28ea4a78da62ac6acea77df1527d2f043dac1128",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "0ffa26eaf268a5ed899788d9",
-      "url": "https://doi.org/10.1002/adma.76253",
-      "title": "Recent Advances in Pressure-Induced Low-Dimensional Metal Halide Perovskites and Related Materials: Prospects for Optoelectronic Applications",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-29T09:55:51+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Ikhbayar Batsukh, Selengesuren Suragtkhuu, Abdulaziz S. R. Bati, Bayasgalan Ulambayar, Nam-Trung Nguyen, Sarangerel Davaasambuu, Munkhbayar Batmunkh"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76253",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "zotero:84051b1f05b8368766ddc3a2195c2324",
-          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "method": "local_lexical_v2",
-          "score": 0.54,
-          "confidence": "low",
-          "status": "classified",
-          "public_reason": "仅依据公开标题直接命中定义关键词：metal；未使用摘要，需复核。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "zotero:84051b1f05b8368766ddc3a2195c2324"
-      ],
-      "topic_ids": [
-        "zotero:84051b1f05b8368766ddc3a2195c2324",
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
-      ],
-      "topic_status": "classified",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:materials"
-      ],
-      "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.9167,
-      "topic_cache_token": "8fcc8109a4d4529d85b8733f345bf90ea64ca187ccfb1bcb4080a6ddbf35c5d7",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2612.47202",
+        "sha256": "4d8241ab2def302b7adf2ca1d471c32ab12a4aba7a8d2694955a6de6250c9dcd",
+        "chars": 12000
+      }
     },
     {
       "id": "83af4354c611c921b887a9e8",
@@ -4284,625 +3966,6 @@
         "sha256": "91d4e394aebd7dd25dceedffed578aeb20af952358f7e543fe58ef581cc8a9be",
         "chars": 12000
       }
-    },
-    {
-      "id": "074f3b015d1afcd51fcbb623",
-      "url": "https://doi.org/10.1002/adma.76270",
-      "title": "Deep Learning Screening of Visible-Light-Responsive MOFs for Dual-Mode Colorimetric and Photoelectrochemical Hydroquinone Sensing",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-29T09:51:05+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "ABSTRACT Efficient identification of photoresponsive metal-organic frameworks (MOFs) requires simultaneous optimization of electronic structure, catalytic-site chemistry, pore accessibility, and synthetic feasibility, but high-level electronic-structure calculations remain computationally prohibitive at the database scale. In this work, we develop a multi-fidelity materials discovery framework for hydroquinone (HQ) sensing by integrating PBE-guided graph neural networks, electronic-structure predictions at the HSE06 level, and screening criteria relevant to experiments. The resulting MF-ALIGNN model produces a mean absolute error of 0.174 eV and an R 2 = 0.935 for band-gap prediction and is then used to screen 20 373 MOFs. The screening leads to Fe-MOF-274 and Fe-MOF-74 as promising candidates, and experimental validation demonstrates Fe-MOF-274 as the more photoresponsive platform, which is ascribed to its higher peroxidase-like activity and better photoelectrochemical response. Fe-MOF-274 allows simultaneous colorimetric and photoelectrochemical detection of HQ with the detection limits of 0.19 and 0.00195 µM, respectively, and reliable quantification in water samples. The work establishes a multi-fidelity framework to accelerate the discovery of functional MOFs for photoresponsive chemical sensing.",
-      "summary": "本文开发了一个多保真度材料发现框架，整合PBE引导的图神经网络、HSE06级电子结构预测和实验相关筛选标准，并筛选了20373个MOF，得到Fe-MOF-274和Fe-MOF-74作为候选，其中实验验证Fe-MOF-274具有更高的类过氧化物酶活性和更好的光电化学响应，可实现比色与光电化学双模式检测对苯二酚。该框架为加速发现用于光响应化学传感的功能性MOF提供了途径；原文报道的带隙预测平均绝对误差为0.174 eV、R²为0.935，Fe-MOF-274对HQ的检测限分别为0.19和0.00195 µM，但这些性能数字来自作者声明，尚需独立验证。",
-      "summary_kind": "ai_summary",
-      "authors": [
-        "Hongyu Shi, Si Liu, Yanhan Wang, Peiji Deng, Jiangtao Xu, Kang Liang"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76270",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "relevant",
-        "method": "rule-v1",
-        "reason": "ai_method_for_materials_research",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
-          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
-          "method": "local_lexical_v2",
-          "score": 0.66,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：learning、optimization。"
-        },
-        {
-          "id": "zotero:26109485cf87bb2ed81032d57c606133",
-          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "method": "local_lexical_v2",
-          "score": 0.54,
-          "confidence": "medium",
-          "status": "classified",
-          "public_reason": "公开标题或摘要包含定义关键词：MOF。"
-        },
-        {
-          "id": "zotero:84051b1f05b8368766ddc3a2195c2324",
-          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "method": "local_lexical_v2",
-          "score": 0.54,
-          "confidence": "medium",
-          "status": "classified",
-          "public_reason": "公开标题或摘要包含定义关键词：metal。"
-        },
-        {
-          "id": "zotero:88f5ef7f6c79483dccdde4317c7916c9",
-          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
-          "method": "local_lexical_v2",
-          "score": 0.54,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：database。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
-        "zotero:26109485cf87bb2ed81032d57c606133",
-        "zotero:84051b1f05b8368766ddc3a2195c2324",
-        "zotero:88f5ef7f6c79483dccdde4317c7916c9"
-      ],
-      "topic_ids": [
-        "zotero:0644b34574b700dcb769f66d83e13cb9",
-        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
-        "zotero:26109485cf87bb2ed81032d57c606133",
-        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
-        "zotero:84051b1f05b8368766ddc3a2195c2324",
-        "zotero:88f5ef7f6c79483dccdde4317c7916c9",
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
-      ],
-      "topic_status": "classified",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:materials",
-        "web:chemistry"
-      ],
-      "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.8053,
-      "topic_cache_token": "a00fe64faeb8e59741db25240c1a38c2c9a55e25896e0bbf9b6b8b26f7f26b35",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "f0097496df494530bd00ff9b",
-      "url": "https://doi.org/10.1002/adma.76267",
-      "title": "Lattice Rigidification Enables Operationally Stable Perovskite Solar Modules",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-29T09:48:58+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Lei Wang, Shihao Yuan, Shifeng Deng, Feng Qian, Ting Zhang, Qien Xu, Hualin Zheng, Lei Shi, Wei Zhang, Xiaodong Liu, Shibin Li"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76267",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "zotero:d05fd259021f78cf27fb6def1ecb915e",
-          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "method": "local_lexical_v2",
-          "score": 0.54,
-          "confidence": "low",
-          "status": "classified",
-          "public_reason": "仅依据公开标题直接命中定义关键词：perovskite；未使用摘要，需复核。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "zotero:d05fd259021f78cf27fb6def1ecb915e"
-      ],
-      "topic_ids": [
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-        "zotero:d05fd259021f78cf27fb6def1ecb915e"
-      ],
-      "topic_status": "classified",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.75,
-      "topic_cache_token": "2b69f09fc9a5d50bf41a117cbd3c7c39d719e77f08839b69a9a01b87b879cd96",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "99b9b5c0b121592eb888bbdf",
-      "url": "https://doi.org/10.1002/adma.76167",
-      "title": "A Purinergic Checkpoint-Targeting Cisplatin Nanotransformer for Potent Chemoimmunotherapy",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-29T09:46:44+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Lihua Xu, Mingzheng Peng, Huihui Sun, Xinran Zhu, Dandan Wang, Jiajia Wu, Hongfei Xue, Xiaowu Lian, Junya Liu, Haochen Yao, Pengju Wang, Yongjuan Li"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76167",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:general",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:general"
-      ],
-      "topic_ids": [
-        "public:area:general",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.0,
-      "topic_cache_token": "940c98f46574cd0da8601d7dcf03a3fed92d0ecb69afbfcf58980957a3cd6b3e",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "6d8369d901c38634a1916b5c",
-      "url": "https://doi.org/10.1002/adma.76279",
-      "title": "Continuous Energy-Level Coupling Network in Multimetallic Single-Atom Catalytic Electrode for Ultrastable Water Electrolysis",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-29T09:43:15+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Zerui Li, Rongxia Zhao, Jianghuai Yuan, Shilin Fan, Yuxiang Liu, Jiyun Chen, Pengfei Wu, Chen Yang, Xiaochun Xu, Lin Li, Zhenbo Wang, Zhu Liu"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76279",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "method": "local_lexical_v2",
-          "score": 0,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "仅定义匹配，暂无参考样本；仅依据公开标题中的明确材料领域词，保留材料研究根类；未使用摘要，不推断叶类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
-      ],
-      "topic_ids": [
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:chemistry"
-      ],
-      "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.5455,
-      "topic_cache_token": "19c3a765d673536f3338858bd8a801e29e703c34020de8f9e9f326a831e63531",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "3883eb5e38120c7b9cba4321",
-      "url": "https://doi.org/10.1002/adma.76287",
-      "title": "Quadruple Potential Wells Harnessed by Sulfur-Vacancy-Engineered Ferroelectrics to Trigger Anoikis for Cancer Immunotherapy",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-29T09:42:04+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Yaqian Du, Cong Zhang, Fei He, Yuting Song, Xinghui Huo, Haijiang Gong, Siyuan Zhang, Ying Xie, Piaoping Yang"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76287",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:general",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:general"
-      ],
-      "topic_ids": [
-        "public:area:general",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.5,
-      "topic_cache_token": "1aadc64af1982bdd7e1916ce2f930ebe5a1ebff6daaa8670f8a417a1ae7a48c5",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "092e9238856490187e1f98cc",
-      "url": "https://doi.org/10.1002/adma.76229",
-      "title": "Tip-Induced Ice-Like Hydration Layer Accelerates Interfacial Proton Transfer for Electrochemical Hydroxyl Radical Production",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-29T09:40:35+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Min Chen, Moran Ding, Zonglin Li, Hongbao Jia, Xue Gan, Mue Tang, Xuecong Huang, Li Shen, Hongying Zhao"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76229",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:general",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:general"
-      ],
-      "topic_ids": [
-        "public:area:general",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:chemistry"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.4167,
-      "topic_cache_token": "7aaf0a776103b7978d591ac49b80a899b1565524c4582e777a3802759f5e0efb",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "501daa3e42ee6b685835b924",
-      "url": "https://doi.org/10.1002/adma.76246",
-      "title": "Interfacial Microenvironment Engineering: Roles, Trade-Offs, and Strategies for Aqueous Electrocatalysis",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-29T09:38:55+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Zhangsheng Shi, Wanfeng Yang, Yihuan Pu, Dongxue Yu, Fangzhou Mo, Xin Wang"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76246",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:materials",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "公开标题或摘要出现此领域的明确术语，仅作领域宽分类；不推断具体体系或研究方法。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:materials"
-      ],
-      "topic_ids": [
-        "public:area:materials",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:chemistry"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.625,
-      "topic_cache_token": "b99e7fc5a9b95b845ad3cb3715db79eae03bb909cf7dcfc4f72108fb5acd05a2",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "e312d9c1203c8d9d3f563c41",
-      "url": "https://doi.org/10.1002/adma.76169",
-      "title": "Perovskite-Silicon Tandem Solar Cells With Mixed Self-Assembled Monolayers Anchored on Nanocrystalline Silicon Recombination Junction",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-29T09:35:14+00:00",
-      "first_seen": "2026-12-31T02:06:24.322774+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Kerem Artuk, Julien Hurni, Artiom Magomedov, Martynas Talaikis, Muzhi Li, Andrés-Felipe Castro-Méndez, Thomas W. Gries, Maxim Simmonds, Jonathan S. Austin, Mounir D. Mensi, Ernestas Kasparavicius, Tadas Malinauskas, Vytautas Getautis, Austin Kuba, Jonas Diekmann, Reyu Sakakibara, Thibault Schaller, Deniz Turkay, Ricardo Augusto Zanotto Razera, Florent Sahli, Michele De Bastiani, Artem Musiienko, Fan Fu, Felix Lang, Eike Köhnen, Audrey Morisset, Bertrand Paviet-Salomon, Steve Albrecht, Nicholas Rolston, Quentin Jeangros, Christophe Ballif, Franz-Josef Haug, Christian M. Wolff"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76169",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "zotero:d05fd259021f78cf27fb6def1ecb915e",
-          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "method": "local_lexical_v2",
-          "score": 0.54,
-          "confidence": "low",
-          "status": "classified",
-          "public_reason": "仅依据公开标题直接命中定义关键词：perovskite；未使用摘要，需复核。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "zotero:d05fd259021f78cf27fb6def1ecb915e"
-      ],
-      "topic_ids": [
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-        "zotero:d05fd259021f78cf27fb6def1ecb915e"
-      ],
-      "topic_status": "classified",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:materials"
-      ],
-      "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.5833,
-      "topic_cache_token": "7ae1e68bd1e9d97f89be31d3b245a37a3e06970024ebce2e3a4166a2c26f6c39",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
     },
     {
       "id": "ec6c2844dca208a89c1bda00",
@@ -5521,8 +4584,8 @@
       "summary_kind": "ai_summary",
       "authors": [
         "Jie Xu",
-        "Zixiang Ren",
-        "Yuan Guo",
+        "Zi-Xiang Ren",
+        "Yuan-Wei Guo",
         "Rui Zhang"
       ],
       "topic_labels": [
@@ -8819,7 +7882,8 @@
       "topic_coverage": 0.8654,
       "topic_cache_token": "7f0c5175c9efb83d030bad2de28c4558fae95bb4a1824468633b313bd589b906",
       "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
+      "topic_backend": "lexical",
+      "topic_history": []
     },
     {
       "id": "c11f0ce99f8e7bc5b759ef51",
@@ -8959,6 +8023,230 @@
       "topic_method": "public_coarse_v1",
       "topic_coverage": 0.6695,
       "topic_cache_token": "826318cf302b5127b06fb128d8398bc28e6bc30df05dbf20c4c02be6cf972748",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "topic_history": []
+    },
+    {
+      "id": "bb6b10b8311375dfb02eeac4",
+      "url": "https://doi.org/10.1002/adma.76236",
+      "title": "Advanced Liquid Metal-Hydrogel Bioelectronics for Next-Generation Soft and Wearable Devices",
+      "source_ids": [
+        "journal-advanced-materials"
+      ],
+      "source_names": [
+        "Advanced Materials"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "first_seen": "2026-12-31T02:06:24.322774+00:00",
+      "excerpt": "ABSTRACT Liquid metal (LM)-hydrogel hybrids have emerged as a promising materials platform for soft bioelectronics by integrating the high electrical conductivity and deformability of liquid metals with the tissue-like mechanics and biocompatibility of hydrogels. Despite rapid advances, a comprehensive understanding of the interfacial interactions governing their performance and the transition toward intelligent bioelectronic systems remains limited. This review critically examines the fundamental interfacial chemistry, material design principles, and fabrication strategies of LM-hydrogel hybrids, highlighting how these factors influence conductivity, stretchability, self-healing capability, and long-term stability. Key fabrication approaches, including emulsification, direct ink writing, and hybrid composite engineering, are compared in terms of their advantages and limitations. Emerging applications in electrophysiological monitoring, wearable sensing, soft neural interfaces, wireless communication, and energy storage are discussed with emphasis on performance requirements and design trade-offs. Attention is given to the development of intelligent systems by integrating adaptive sensing, self-powered operation, wireless connectivity, and data-driven capabilities. Finally, current challenges, including oxidation, biocompatibility, scalable manufacturing, and clinical translation, are critically evaluated, and future research directions are proposed. This review provides a roadmap for developing next-generation intelligent soft bioelectronic technologies based on LM-hydrogel hybrids.",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Bangul Khan",
+        "Muhammad Hasan Masrur",
+        "Rana Talha Khalid",
+        "Sumaira",
+        "Areeba Sajid",
+        "Muhammad Bin Umar",
+        "Aliza Ashfaq",
+        "Ayemen Shahid",
+        "Amna Naveed",
+        "Ali Arslan",
+        "Mohamed Elgendi",
+        "Bee Luan Khoo",
+        "Mahmoud Tavakoli"
+      ],
+      "journal_id": "advanced-materials",
+      "journal_title": "Advanced Materials",
+      "journal_issns": [
+        "0935-9648",
+        "1521-4095"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/adma.76236",
+      "published_online_at": "2026-12-29T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-29T20:59:31+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "relationship_requires_review",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "zotero:4256328d0b35466f2b45ab06dd178def",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：composite。"
+        },
+        {
+          "id": "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：generation。"
+        },
+        {
+          "id": "zotero:84051b1f05b8368766ddc3a2195c2324",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：metal。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:4256328d0b35466f2b45ab06dd178def",
+        "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+        "zotero:84051b1f05b8368766ddc3a2195c2324"
+      ],
+      "topic_ids": [
+        "zotero:4256328d0b35466f2b45ab06dd178def",
+        "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:84051b1f05b8368766ddc3a2195c2324",
+        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:materials",
+        "web:chemistry"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8511,
+      "topic_cache_token": "bee4b61b710342f37d5d62e0824a6a985b7827de334d14ef171a060af822c7cf",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "074f3b015d1afcd51fcbb623",
+      "url": "https://doi.org/10.1002/adma.76270",
+      "title": "Deep Learning Screening of Visible-Light-Responsive MOFs for Dual-Mode Colorimetric and Photoelectrochemical Hydroquinone Sensing",
+      "source_ids": [
+        "journal-advanced-materials"
+      ],
+      "source_names": [
+        "Advanced Materials"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "first_seen": "2026-12-31T02:06:24.322774+00:00",
+      "excerpt": "ABSTRACT Efficient identification of photoresponsive metal-organic frameworks (MOFs) requires simultaneous optimization of electronic structure, catalytic-site chemistry, pore accessibility, and synthetic feasibility, but high-level electronic-structure calculations remain computationally prohibitive at the database scale. In this work, we develop a multi-fidelity materials discovery framework for hydroquinone (HQ) sensing by integrating PBE-guided graph neural networks, electronic-structure predictions at the HSE06 level, and screening criteria relevant to experiments. The resulting MF-ALIGNN model produces a mean absolute error of 0.174 eV and an R 2 = 0.935 for band-gap prediction and is then used to screen 20 373 MOFs. The screening leads to Fe-MOF-274 and Fe-MOF-74 as promising candidates, and experimental validation demonstrates Fe-MOF-274 as the more photoresponsive platform, which is ascribed to its higher peroxidase-like activity and better photoelectrochemical response. Fe-MOF-274 allows simultaneous colorimetric and photoelectrochemical detection of HQ with the detection limits of 0.19 and 0.00195 µM, respectively, and reliable quantification in water samples. The work establishes a multi-fidelity framework to accelerate the discovery of functional MOFs for photoresponsive chemical sensing.",
+      "summary": "本文开发了一个多保真度材料发现框架，整合PBE引导的图神经网络、HSE06级电子结构预测和实验相关筛选标准，并筛选了20373个MOF，得到Fe-MOF-274和Fe-MOF-74作为候选，其中实验验证Fe-MOF-274具有更高的类过氧化物酶活性和更好的光电化学响应，可实现比色与光电化学双模式检测对苯二酚。该框架为加速发现用于光响应化学传感的功能性MOF提供了途径；原文报道的带隙预测平均绝对误差为0.174 eV、R²为0.935，Fe-MOF-274对HQ的检测限分别为0.19和0.00195 µM，但这些性能数字来自作者声明，尚需独立验证。",
+      "summary_kind": "ai_summary",
+      "authors": [
+        "Hongyu Shi",
+        "Si Liu",
+        "Yanhan Wang",
+        "Peiji Deng",
+        "Jiangtao Xu",
+        "Kang Liang"
+      ],
+      "journal_id": "advanced-materials",
+      "journal_title": "Advanced Materials",
+      "journal_issns": [
+        "0935-9648",
+        "1521-4095"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/adma.76270",
+      "published_online_at": "2026-12-29T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-29T14:00:01+00:00",
+      "journal_relevance": {
+        "status": "relevant",
+        "method": "rule-v1",
+        "reason": "ai_method_for_materials_research",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：learning、optimization。"
+        },
+        {
+          "id": "zotero:26109485cf87bb2ed81032d57c606133",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：MOF。"
+        },
+        {
+          "id": "zotero:84051b1f05b8368766ddc3a2195c2324",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：metal。"
+        },
+        {
+          "id": "zotero:88f5ef7f6c79483dccdde4317c7916c9",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：database。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:26109485cf87bb2ed81032d57c606133",
+        "zotero:84051b1f05b8368766ddc3a2195c2324",
+        "zotero:88f5ef7f6c79483dccdde4317c7916c9"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:26109485cf87bb2ed81032d57c606133",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:84051b1f05b8368766ddc3a2195c2324",
+        "zotero:88f5ef7f6c79483dccdde4317c7916c9",
+        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:materials",
+        "web:chemistry"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8053,
+      "topic_cache_token": "a00fe64faeb8e59741db25240c1a38c2c9a55e25896e0bbf9b6b8b26f7f26b35",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical"
     },
@@ -9452,6 +8740,313 @@
       "topic_coverage": 0.6,
       "topic_cache_token": "49fa1c9e8b50f88e15d98bb8bb0cb752ae71cabc6c85fd0e7ab428c28a2847ed",
       "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "topic_history": []
+    },
+    {
+      "id": "a687e02050296bf7405d9bfb",
+      "url": "https://arxiv.org/abs/2612.47240",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "tools"
+      ],
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters. Its looping mechanism includes an adaptive-delta update that learns how far each token's hidden state moves in each loop, and loop conditioning that tells the recurrent block its position within the requested loop count. We also introduce depth distillation, a post-training stage in which the model at more loops serves as a teacher for itself at fewer loops, improving the average score at every loop count, with the largest gain at one loop. Across 13 benchmarks, increasing the loop count from one to four raises Dory2.0's average score from 43.3 to 58.6, on par with a model that has almost 9x as many total parameters, while reducing output length by 44%. To improve inference efficiency, we apply last-loop KV caching, which keeps attention KV memory at its one-loop size, and self-speculative decoding, which achieves up to 1.78x the decode throughput of standard four-loop decoding using the same checkpoint. We release Dory2.0 weights in BF16, NVFP4, and GGUF formats.",
+      "summary": "本文提出 Dory2.0，一个 4B 参数的循环语言模型，结合 Gated DeltaProduct 与注意力层，通过深度蒸馏（以更多循环的自身作为更少循环的教师进行后训练）及推理优化（末次循环 KV 缓存和自推测解码）提升性能。公开材料称其在 13 项基准上平均分随循环次数从 1 增至 4 由 43.3 升至 58.6，并可减少 44% 输出长度，但未说明该结果是否经过独立复现，也未覆盖全部实验细节。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2612.47240",
+      "authors": [
+        "Faisal Ladhak",
+        "Shantanu Acharya",
+        "Adi Renduchintala",
+        "Brian Chmiel",
+        "Santiago Akle Serano",
+        "Simeng Sun",
+        "Krishna C Puvvada",
+        "Boris Ginsburg"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:5c29e6d91274150f2721aa941ccb4fb3",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：post-training。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:5c29e6d91274150f2721aa941ccb4fb3"
+      ],
+      "topic_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:5c29e6d91274150f2721aa941ccb4fb3",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8686,
+      "topic_cache_token": "87988c5afb64c39a659f56d1f0735b4cd755906895821a0504cd82b94afe909d",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "summary_basis": {
+        "kind": "public_html",
+        "url": "https://arxiv.org/html/2612.47240",
+        "sha256": "81c6168a42eda0a57218e5476ce949514bc36bf4504140be1b24b73a11d9d93d",
+        "chars": 12000
+      }
+    },
+    {
+      "id": "099584d4e83d7ca91ef954ce",
+      "url": "https://arxiv.org/abs/2612.47118",
+      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents"
+      ],
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a sparse panorama and complete it to initialize the shared panoramic state. During joint generation, we propose PanoExchange Attention for bidirectional feature exchange based on geometry-guided token correspondences, allowing the perspective streams to contribute local evidence and retrieve evolving panoramic context. We further construct the PanoXAgent dataset through an agentic pipeline, pairing synchronized perspective and panoramic videos with camera poses, actions, and text annotations across three levels of camera motion. Quantitative and qualitative results demonstrate the effectiveness of PanoExchange in generating high-quality multi-agent videos with improved consistency in jointly visible regions.",
+      "summary": "本文提出PanoExchange，一个两阶段框架，用深度引导的场景对齐将各智能体初始视角投影并补全为共享全景状态，再通过基于几何对应关系的PanoExchange Attention在透视流与全景流之间双向交换特征，从而联合生成全景与透视视频，并构建了包含同步透视与全景视频及相机位姿、动作和文本标注的PanoXAgent数据集。据原文，该方法用于多智能体世界建模，在联合可见区域提升生成一致性；其适用性和实际效果需依据论文给出的定量与定性结果进一步核查，本文未阅读完整全文。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2612.47118",
+      "authors": [
+        "Haowen Sun",
+        "Yiwei Zhang",
+        "Ruian Zeng",
+        "Yanran Zhang",
+        "Wenzhao Zheng",
+        "Jie Zhou",
+        "Yap-Peng Tan",
+        "Jiwen Lu"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：generation。"
+        },
+        {
+          "id": "zotero:88f5ef7f6c79483dccdde4317c7916c9",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：dataset。"
+        },
+        {
+          "id": "zotero:8f22e62349472c4815f4275fbcf89c76",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：agent。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+        "zotero:88f5ef7f6c79483dccdde4317c7916c9",
+        "zotero:8f22e62349472c4815f4275fbcf89c76"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:88f5ef7f6c79483dccdde4317c7916c9",
+        "zotero:8f22e62349472c4815f4275fbcf89c76"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.869,
+      "topic_cache_token": "3be9721bddb48f1690683ffbcb764a6415be3e267358b22d93a0ae5e4baa6c6d",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "7d30a73d5efc6b84da7c1c4d",
+      "url": "https://arxiv.org/abs/2612.47191",
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "tools"
+      ],
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan. First, Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned box during joint attention, enabling token-level localization. Second, since visual tokens are downsampled patches, boundary tokens mix inside and outside pixels, leaving exact box edges ambiguous under token-level routing. Boundary-Aligned RoPE therefore shifts the RoPE position indices of these boundary tokens to the box edges when attending to their corresponding object caption, injecting precise boundary information for sub-token alignment. Notably, both designs require no additional trainable parameters or modules. Furthermore, we construct PreciseGen360K, a high-quality dataset providing bounding boxes and descriptions for individual objects in generation and target objects in editing. Extensive experiments demonstrate that PreciseGen significantly boosts fine-grained visual synthesis in UMMs, paving the way for highly controllable and interactive generation systems. Code and dataset are available on our project page: https://luo0207.github.io/PreciseGen/",
+      "summary": "本文提出PreciseGen，一个Plan-and-Execute框架，让统一多模态模型的理解塔构建包含边界框坐标和物体描述的对象级显式规划来引导视觉token生成，并引入Region-Aware Routing Attention和Boundary-Aligned RoPE两项由粗到细的设计以忠实执行该规划，两者均无需额外可训练参数或模块，同时构建了提供生成中单物体及编辑中目标物体边界框与描述的PreciseGen360K数据集。据作者报告，该框架在实验中显著提升了统一多模态模型的细粒度视觉合成能力；相关结论基于所提供摘要，尚未经独立验证，且摘要未给出具体性能数字。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2612.47191",
+      "authors": [
+        "Yawen Luo",
+        "Nanxuan Zhao",
+        "Ziwen Chen",
+        "Difan Liu",
+        "Haitian Zheng",
+        "Krishna Kumar Singh",
+        "Yiran Xu",
+        "Tianfan Xue"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:88f5ef7f6c79483dccdde4317c7916c9",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：dataset。"
+        },
+        {
+          "id": "zotero:a75499b8b47caddb06f133fae9c3e597",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：token generation。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:88f5ef7f6c79483dccdde4317c7916c9",
+        "zotero:a75499b8b47caddb06f133fae9c3e597"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:88f5ef7f6c79483dccdde4317c7916c9",
+        "zotero:a75499b8b47caddb06f133fae9c3e597"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8333,
+      "topic_cache_token": "d7ec39b999a7735719b417b77302f5a470598e1bf78d79515545b1987d172d64",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "277b4b9ace2edb9a6e93b9b1",
+      "url": "https://doi.org/10.1002/adma.76244",
+      "title": "Erratum to: “Trace-Metal-Assisted Flash Synthesis for Fast-Charging Graphite Anodes”",
+      "source_ids": [
+        "journal-advanced-materials"
+      ],
+      "source_names": [
+        "Advanced Materials"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "first_seen": "2026-12-31T02:06:24.322774+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [],
+      "journal_id": "advanced-materials",
+      "journal_title": "Advanced Materials",
+      "journal_issns": [
+        "0935-9648",
+        "1521-4095"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/adma.76244",
+      "published_online_at": "2026-12-29T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-29T13:00:29+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "zotero:84051b1f05b8368766ddc3a2195c2324",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "classified",
+          "public_reason": "仅依据公开标题直接命中定义关键词：metal；未使用摘要，需复核。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:84051b1f05b8368766ddc3a2195c2324"
+      ],
+      "topic_ids": [
+        "zotero:84051b1f05b8368766ddc3a2195c2324",
+        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.1429,
+      "topic_cache_token": "02d28fbb13872b447ff21772440f7812f819d24fc2f5d8b902bfd6b883f2c592",
+      "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical"
     },
     {
@@ -9477,7 +9072,7 @@
       "excerpt": "Diffusion Transformers are the foundation of video generation, yet their inference efficiency is bottlenecked by quadratic attention over long sequences. Attention sparsification and quantization are primary acceleration levers, yet naively combining them on frontier Blackwell GPUs (e.g., B300) fails to compound speedups: once block sparsity and 4-bit matmuls slash compute time, latency is dominated by softmax overhead and I/O-heavy per-block key smoothing, which is essential for preserving quantization accuracy. We observe that the token-to-block coarse scores required for per-block key smoothing match those of unselected-block centroid approximation. Building on this insight, \\mbox{we present \\textbf{\\textcolor{nvidiagreen}{\\textit{\\ourmethod{}}}}}, an attention mechanism co-designing sparsification and 4-bit quantization. The core of \\ourmethod{} is \\mbox{\\textbf{exact-or-approximate}} execution and \\textbf{approximation as smoothing}. In one online-softmax pass, on-chip coarse scores partition key blocks into two paths: unselected blocks reuse them for centroid approximation, while selected blocks run 4-bit attention and fold them back as key-smoothing compensation for residual quantization with zero extra HBM I/O. Furthermore, to remove the softmax bottleneck, we convert attention scores directly into NVFP4 probabilities via subnormal-mapped encoding, bypassing slow special-function units with high fidelity. On NVIDIA B300, \\mbox{\\ourmethod{}} accelerates 10\\,s MiniMax~H3 video generation at 80\\% sparsity by \\textbf{8.3$\\times$} in attention and \\textbf{1.62--2.05$\\times$} end-to-end training-free. It also speeds up 2K video refinement by \\textbf{3.32$\\times$} and 4K image editing by \\textbf{1.38$\\times$} while preserving quality. Combined with Sol-Engine and W4A4 QAD, it accelerates 10\\,s video generation by \\textbf{4.69$\\times$} (\\textbf{13.3\\,s}).",
       "summary": "本文提出Sol-Attn2，一种将注意力稀疏化与4比特量化协同设计的注意力机制，通过在线softmax单次遍历中复用粗粒度分数进行中心近似与键平滑补偿，并采用亚正规映射编码将注意力分数直接转为NVFP4概率以绕过特殊函数单元。据原文声明，该机制在NVIDIA B300上对10秒MiniMax H3视频生成在80%稀疏度下实现注意力8.3倍加速、端到端1.62至2.05倍训练免调加速，并加速2K视频精修3.32倍、4K图像编辑1.38倍，与Sol-Engine和W4A4 QAD结合时实现4.69倍加速；上述为公司声明，未经独立验证，且未阅读完整全文。",
       "summary_kind": "ai_summary",
-      "alpha_rank": 8,
+      "alpha_rank": 9,
       "authors": [
         "Haopeng Li",
         "Jingyu Xin",
@@ -10112,6 +9707,79 @@
       "topic_history": []
     },
     {
+      "id": "d8bb39139ede8594d929ab91",
+      "url": "https://doi.org/10.1002/adfm.78847",
+      "title": "Defect-Mediated Inelastic Light Scattering by Infrared Phonons in Hexagonal Boron Nitride",
+      "source_ids": [
+        "journal-advanced-functional-materials"
+      ],
+      "source_names": [
+        "Advanced Functional Materials"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-28T16:57:47+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Prabhdeep Singh, Bharti Garg, Maximilian Black, Masoud Taleb, Nahid Talebi"
+      ],
+      "journal_id": "advanced-functional-materials",
+      "journal_title": "Advanced Functional Materials",
+      "journal_issns": [
+        "1616-301X",
+        "1616-3028"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/adfm.78847",
+      "published_online_at": null,
+      "published_print_at": null,
+      "indexed_at": null,
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.5556,
+      "topic_cache_token": "fd4b564d5e058304364f96e55a58fc7a28d6ffefaa554fb4db90b923bd0c384d",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
       "id": "0ebcf3d25b7061c8eddf2879",
       "url": "https://arxiv.org/abs/2612.45136",
       "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
@@ -10192,79 +9860,6 @@
         "sha256": "2244207ebc87ccd798accaf9a97ff59898e8fe465d22a08507206dbc5c3c134a",
         "chars": 12000
       }
-    },
-    {
-      "id": "75db8c9169abf51c60d3faff",
-      "url": "https://doi.org/10.1002/adma.76305",
-      "title": "Ink-State Coordination Regulates Film Formation for High-Efficiency Inverted Perovskite Solar Cells",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-28T14:48:05+00:00",
-      "first_seen": "2026-12-30T02:28:53.786500+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Zhiqiang Wu, Siyuan Zhu, Tingting Ye, Hua Zhang, Chen Yin, Xinyu Gu, Zeyao Han, Changchun Wang, Kangwei Que, Yunfei Ji, Li Zhang, Hao Chen, Bin Sun"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76305",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "zotero:d05fd259021f78cf27fb6def1ecb915e",
-          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "method": "local_lexical_v2",
-          "score": 0.54,
-          "confidence": "low",
-          "status": "classified",
-          "public_reason": "仅依据公开标题直接命中定义关键词：perovskite；未使用摘要，需复核。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "zotero:d05fd259021f78cf27fb6def1ecb915e"
-      ],
-      "topic_ids": [
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-        "zotero:d05fd259021f78cf27fb6def1ecb915e"
-      ],
-      "topic_status": "classified",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.7,
-      "topic_cache_token": "7baf02214adc4f195a75690856b461b163b45a95c51eb5b0d0a2ab67834bd1dc",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
     },
     {
       "id": "2548a17bb5fdb4de7c4842e3",
@@ -10704,79 +10299,6 @@
       "topic_history": []
     },
     {
-      "id": "e297d0ad6409e2e073d5a379",
-      "url": "https://doi.org/10.1002/adma.76124",
-      "title": "Wafer-Scale Uniform Graphene Buffer Layer on SiC by Liquid-Phase Atomic-Layer Exfoliation for III-Nitride Remote Epitaxy",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-28T08:40:11+00:00",
-      "first_seen": "2026-12-29T04:05:22.536551+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Seokje Lee, Jaehyeong Lee, Donghan Kim, Seong Ho Cho, Jekyung Kim, Jin Feng, Han Ik Kim, Jaehyeon Kim, Changhyun Lim, Yuxing Ren, Doyoon Lee, Jung-El Ryu, Joonghoon Choi, Yuahn Jang, Hyung-Sang Park, Young-Kyun Noh, Honghwi Park, Ki Seok Kim, Gyu-Chul Yi, Young Joon Hong, Yun Seog Lee, Hongsik Park, Jeehwan Kim"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76124",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "zotero:0ed96d5990b979e052f34cb9060b736d",
-          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "method": "local_lexical_v2",
-          "score": 0.54,
-          "confidence": "low",
-          "status": "classified",
-          "public_reason": "仅依据公开标题直接命中定义关键词：graphene；未使用摘要，需复核。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "zotero:0ed96d5990b979e052f34cb9060b736d"
-      ],
-      "topic_ids": [
-        "zotero:0ed96d5990b979e052f34cb9060b736d",
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
-      ],
-      "topic_status": "classified",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.5,
-      "topic_cache_token": "e70d5b1338b64cbb59c8b4ff569062e029450c9852b691bd7aa873a96f50bb97",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
       "id": "5b1075069ce8333f953b2b6a",
       "url": "https://doi.org/10.1002/adfm.80107",
       "title": "Tuning of Multi-Directional Spin Orbit Torque in Epitaxial Ni1−xWx Thin Films",
@@ -10851,154 +10373,6 @@
       "topic_history": []
     },
     {
-      "id": "13c8ef989c459090b5680b3f",
-      "url": "https://doi.org/10.1002/adma.76261",
-      "title": "Reversible Zinc Peroxide Conversion by Asymmetrically Coordinated Single Nickel Atoms for Neutral Rechargeable Zinc-Air Batteries",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-28T07:51:33+00:00",
-      "first_seen": "2026-12-29T04:05:22.536551+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Xuhang Su, Zhanshuo Cao, Lang Qin, Yangjie Yi, Jinyang Ma, Maoyu Wang, Colton Jones, Xiaoqing Qiu, Limiao Chen, Shaowei Chen, Shanyong Chen"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76261",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:materials",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "公开标题或摘要出现此领域的明确术语，仅作领域宽分类；不推断具体体系或研究方法。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:materials"
-      ],
-      "topic_ids": [
-        "public:area:materials",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.5385,
-      "topic_cache_token": "00f7d167323b3ce3fd842603e70f595494481470c4f9675ef0152fe4e27f6dd2",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical",
-      "topic_history": []
-    },
-    {
-      "id": "e0e28ce1aa8a951cb050ecf4",
-      "url": "https://doi.org/10.1002/adma.76237",
-      "title": "Evolution of Primary Loops in Vitrimers",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-28T07:49:39+00:00",
-      "first_seen": "2026-12-29T04:05:22.536551+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Emmanuel A. Garcia Villatoro, Sullivan W. Fitz, Jolly Patro, Alexis Martell Monterroza, Jeremiah A. Johnson, Mónica Olvera de la Cruz, Julia A. Kalow"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76237",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:general",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:general"
-      ],
-      "topic_ids": [
-        "public:area:general",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.75,
-      "topic_cache_token": "89ff2bd7ff299b3aa35f7f4c7a4cb51673bfd523e20bff1960d52b1aa2f2d6a6",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical",
-      "topic_history": []
-    },
-    {
       "id": "78b209f8747f079e321c28a6",
       "url": "https://arxiv.org/abs/2612.44397",
       "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
@@ -11057,669 +10431,6 @@
       "topic_cache_token": "01d947ad2799e610563382b1f27c9508b6e19263509732f0369c46c7ebb0e2e2",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical"
-    },
-    {
-      "id": "838ebb5ecffc11cecbf9d7cc",
-      "url": "https://doi.org/10.1002/adma.76272",
-      "title": "Magnetic Hollow Layered Brucite-Like Framework: Constructing a Mechano-Ion-Responsive Cell Niche for Synergistic Biomineralization",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-28T05:15:21+00:00",
-      "first_seen": "2026-12-29T04:05:22.536551+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Zhaojie Wang, Bianbian Zhao, Li Yang, Mian Wang, Zhibo Liu, Yuchen Ke, Juechen Lu, Chi Liang, Xu Xu, Yanjing Zhu, Xiaolie He, Rongrong Zhu"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76272",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:general",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:general"
-      ],
-      "topic_ids": [
-        "public:area:general",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.5455,
-      "topic_cache_token": "706be345baab1d30838034fe949b2d1f87d338736d23f69422ff54f8e227cce7",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical",
-      "topic_history": []
-    },
-    {
-      "id": "bf2b846e96e64245868ea74f",
-      "url": "https://doi.org/10.1002/adma.76262",
-      "title": "Bioinspired Wrinkled Fibrous Gratings Enabled by Electrostatic Domain Regulation for Efficient Air Filtration With Ultralow Pressure Drop",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-28T05:06:58+00:00",
-      "first_seen": "2026-12-29T04:05:22.536551+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Di-An Zhang, Qiwei Huang, Yuen Hu, Yanyan Lin, Jianyong Yu, Bin Ding, Xianfeng Wang"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76262",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:general",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:general"
-      ],
-      "topic_ids": [
-        "public:area:general",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.5714,
-      "topic_cache_token": "966c84fde45adf519eae780d0c4eddfcfb1c251ff372c064d55b16d5b6587300",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical",
-      "topic_history": []
-    },
-    {
-      "id": "0f942ae3d6846147881d83a2",
-      "url": "https://doi.org/10.1002/adma.76258",
-      "title": "Selector-Only Mott Memory-Based Spiking Hopfield Network for Spike-Domain Computing",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-28T05:04:01+00:00",
-      "first_seen": "2026-12-29T04:05:22.536551+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Gwangmin Kim, Daehee Kim, Junho Byun, Jeehyuk Kim, Jun Yeong Jeong, Tae Wook Go, Hakseung Rhee, Jae Hyun In, Stephan Menzel, Kyung Min Kim"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76258",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:general",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:general"
-      ],
-      "topic_ids": [
-        "public:area:general",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.375,
-      "topic_cache_token": "1da597459e7e4be765cf92fbe34691b3b31ab3222cab88d6a319213fe90a0e40",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical",
-      "topic_history": []
-    },
-    {
-      "id": "7f8095b2bc8265792882122b",
-      "url": "https://doi.org/10.1002/adma.76251",
-      "title": "Corrigendum to “Moisture-Triggered Electricity Generation via Radiative Cooling Fiber-Based Dressings for Accelerated Wound Healing”",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-28T05:01:41+00:00",
-      "first_seen": "2026-12-29T04:05:22.536551+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76251",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:general",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:general"
-      ],
-      "topic_ids": [
-        "public:area:general",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.3636,
-      "topic_cache_token": "aa5d2f3fda71d66d2ad9507c7daa6fbf82abf04762f1af44d665096b15585c26",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical",
-      "topic_history": []
-    },
-    {
-      "id": "6c14f42837d1c595f121b7e8",
-      "url": "https://doi.org/10.1002/adma.76268",
-      "title": "Coordination Chemistry-Sensitized MRI With Amplified T1-Positive Contrast for Ferric Iron Detection In Vivo",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-28T04:59:45+00:00",
-      "first_seen": "2026-12-29T04:05:22.536551+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Zhuoyao Wu, Dinghua Liu, Chang Liu, Weitao Yang, Han Qiu, Gongyao Yu, Yanjing Yun, Tianming Cui, Shuang Wu, Yu Zhang, Bingbo Zhang"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76268",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:general",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:general"
-      ],
-      "topic_ids": [
-        "public:area:general",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:chemistry"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.4,
-      "topic_cache_token": "fbed2bfa6edce135238090784556d7186f794833949d5b68d4d065445950d8fa",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical",
-      "topic_history": []
-    },
-    {
-      "id": "c28641c7ca6beca987a5154c",
-      "url": "https://doi.org/10.1002/adma.76256",
-      "title": "Stacking Sequence Encoded Built-In Fields in Hafnium Oxide Ferroelectrics",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-28T04:59:43+00:00",
-      "first_seen": "2026-12-29T04:05:22.536551+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Junseok Kim, Hyeonjung Park, Changwoo Han, Huiseong Shin, Myeongjae Choi, Seungjoon Jeong, Changhwan Shin"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76256",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "zotero:d05fd259021f78cf27fb6def1ecb915e",
-          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-          "method": "local_lexical_v2",
-          "score": 0.54,
-          "confidence": "low",
-          "status": "classified",
-          "public_reason": "仅依据公开标题直接命中定义关键词：oxide；未使用摘要，需复核。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "zotero:d05fd259021f78cf27fb6def1ecb915e"
-      ],
-      "topic_ids": [
-        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
-        "zotero:d05fd259021f78cf27fb6def1ecb915e"
-      ],
-      "topic_status": "classified",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "local_lexical_v2",
-      "topic_coverage": 0.875,
-      "topic_cache_token": "43b174e983d448602554f9c5904362ded10da2ee753aa9fb50f0d51a34d23e3c",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical"
-    },
-    {
-      "id": "3309c69614f413be281f1621",
-      "url": "https://doi.org/10.1002/adma.76264",
-      "title": "Tunable Macroporous Cu Regulates Triple-Phase Interface Enabling Ampere-Level Electrocatalytic NO Reduction to Ammonia",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-28T04:56:02+00:00",
-      "first_seen": "2026-12-29T04:05:22.536551+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Qinghong Geng, Rengui Dong, Xin Zi, Fangzhen Han, Hongfei Gu, Ke Zhao, Huaihao Zheng, Min Liu, Bin Chang, Wenqiang Gao, Jiatao Zhang, Weijia Zhou"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76264",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:materials",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "公开标题或摘要出现此领域的明确术语，仅作领域宽分类；不推断具体体系或研究方法。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:materials"
-      ],
-      "topic_ids": [
-        "public:area:materials",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:chemistry"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.4,
-      "topic_cache_token": "d740c41346d321985c142024bb86d7aa1e17fc7300811bb3b282459c30332b6c",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical",
-      "topic_history": []
-    },
-    {
-      "id": "cdf2c559155771f3bde75ba7",
-      "url": "https://doi.org/10.1002/adma.76274",
-      "title": "Large Unconventional Spin-Orbit Torque in Substitutional Pt1-xAuxSn4 Semimetals",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-28T04:54:48+00:00",
-      "first_seen": "2026-12-29T04:05:22.536551+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Yi Zhang, Yunchi Zhao, Zeyu Zhang, Jie Qi, He Huang, Jiaxu Li, He Yu, Guang Yang, Haochang Lyu, Bowen Dong, Bokai Shao, Jingyan Zhang, Hongxiang Wei, Ying Zhang, Baogen Shen, Shouguo Wang"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76274",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:general",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:general"
-      ],
-      "topic_ids": [
-        "public:area:general",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.2857,
-      "topic_cache_token": "12d0b71500486726e42f9953a3acc83681e5cf40e8ed6a868ea7ccae5aff17b2",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical",
-      "topic_history": []
-    },
-    {
-      "id": "8b346c680b52560128769e6a",
-      "url": "https://doi.org/10.1002/adma.76213",
-      "title": "Remote X-Ray Control of Radiometabolic Checkpoint via Photoelectric Targeting Chimeras Overcomes Adaptive Radioresistance in Hepatocellular Carcinoma",
-      "source_ids": [
-        "journal-advanced-materials"
-      ],
-      "source_names": [
-        "Advanced Materials"
-      ],
-      "group": "science",
-      "groups": [
-        "science"
-      ],
-      "type": "paper",
-      "tags": [
-        "materials"
-      ],
-      "published_at": "2026-12-28T04:52:28+00:00",
-      "first_seen": "2026-12-29T04:05:22.536551+00:00",
-      "excerpt": "",
-      "summary": "",
-      "summary_kind": "source_excerpt",
-      "authors": [
-        "Sizhe Guo, Xuemei Yao, Ying Liu, Menghuan Li, Yang Fei, Huocheng Yang, Junbo Cheng, Yanli Zhao, Zhong Luo"
-      ],
-      "journal_id": "advanced-materials",
-      "journal_title": "Advanced Materials",
-      "journal_issns": [
-        "0935-9648",
-        "1521-4095"
-      ],
-      "publisher": "Wiley",
-      "doi": "10.1002/adma.76213",
-      "published_online_at": null,
-      "published_print_at": null,
-      "indexed_at": null,
-      "journal_relevance": {
-        "status": "pending",
-        "method": "rule-v1",
-        "reason": "abstract_missing_or_insufficient",
-        "version": "1"
-      },
-      "topic_labels": [
-        {
-          "id": "public:area:general",
-          "facet": "public:content",
-          "method": "public_coarse_v1",
-          "score": null,
-          "confidence": "low",
-          "status": "broad_only",
-          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
-        }
-      ],
-      "topic_leaf_ids": [
-        "public:area:general"
-      ],
-      "topic_ids": [
-        "public:area:general",
-        "public:content"
-      ],
-      "topic_status": "broad_only",
-      "topic_scope": "research",
-      "content_kind": "web:paper",
-      "domain_facets": [
-        "web:general_ai"
-      ],
-      "topic_method": "public_coarse_v1",
-      "topic_coverage": 0.5385,
-      "topic_cache_token": "41a6a5dd7558fb32c0b3e573fd879cbde9aaf50cac48a084908fc571fa53365e",
-      "topic_version": "faceted-local-v2.5.1",
-      "topic_backend": "lexical",
-      "topic_history": []
     },
     {
       "id": "f6ff4974c233fafefae3a999",
@@ -13076,6 +11787,204 @@
       "topic_backend": "lexical"
     },
     {
+      "id": "0a1bcffe37562edef83526b4",
+      "url": "https://arxiv.org/abs/2612.45391",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents",
+        "tools"
+      ],
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encoding evolvable production strategies shared across tasks. This allows the division of control between code and the video model to evolve with experience. Within a hierarchical program evolution space, the agent uses evidence from its own experiments to choose the granularity of its revisions. It can refine behavioral instructions, develop reusable tools, or restructure workflows to jointly improve scene construction and video conditioning. Through dual inheritance of programs and knowledge, Reelvolve preserves both validated production capabilities and insights gained during exploration. We further introduce CVRSI-Bench to evaluate recursive self-improvement in code-video agents. Experiments show that Reelvolve improves both spatiotemporal control and video quality through evolution. Its overall score exceeds that of the initial agent by 7.1% with MiniMax H3 and 6.0% with Seedance 2.5. Project page: https://reelvolve.github.io/",
+      "summary": "本文提出 Reelvolve，一个递归自进化代码-视频智能体框架，使代码从表达单个场景的创作意图扩展到支持视频生成的可控实验，并在分层程序进化空间中依据自身实验证据选择修改粒度，同时引入 CVRSI-Bench 评估代码-视频智能体的递归自我改进。据原文，该框架通过程序与知识的双重继承保留已验证的生产能力和探索中获得的洞见，实验显示其总体得分相较初始智能体在 MiniMax H3 上提升 7.1%、在 Seedance 2.5 上提升 6.0%；这些结果来自所提供公开材料，未阅读完整全文，具体性能与适用条件仍需以原文及后续验证为准。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2612.45391",
+      "authors": [
+        "Merrick Lei",
+        "Yujia Zhang",
+        "Longbin Ji",
+        "Kaifei Wang",
+        "Xiaodi Li",
+        "Le Wang",
+        "Quande Liu",
+        "Xi Chen"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：generation。"
+        },
+        {
+          "id": "zotero:8f22e62349472c4815f4275fbcf89c76",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：agent。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+        "zotero:8f22e62349472c4815f4275fbcf89c76"
+      ],
+      "topic_ids": [
+        "zotero:5f5b1ffd786d65cc04ad22dfa2da4ff0",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8f22e62349472c4815f4275fbcf89c76"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8204,
+      "topic_cache_token": "684fe549e743d00dad68b1f76e6808629c0cd9de9ab1dbb68795ae0250f977be",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "b366b721c3699e4fff57bbd4",
+      "url": "https://arxiv.org/abs/2612.44220",
+      "title": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "papers"
+      ],
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes. A central challenge is audio grounding: even when expressions require acoustic evidence (e.g., the loudest sounding object), models may ignore audio by simply exploiting spurious visual-text correlations. To mitigate shortcut learning in Ref-AVS, we propose CATI, a data-centric counterfactual augmentation pipeline that re-pairs acoustic states with matched expressions via Counterfactual Audio-Text Intervention with three functional stages: isolating sound sources, intervening on acoustic attributes (e.g., volume), and recombining them with matched expressions to form counterfactual training samples. This process is designed to reduce reliance on spurious visual-text shortcuts by generating intervention-inspired training samples. To learn from the intervened data without sacrificing performance on standard tasks, we propose MISA, an audio-video MLLM-based segmentation framework. MISA aligns acoustic representations with language instructions, ensuring sensitivity to subtle acoustic cues in counterfactual scenarios while preserving robust multimodal behavior. To diagnose modality reliance, we introduce C-Ref-AVSBench, which splits test expressions into Audio-Centric, AV-Grounded, and Visual-Centric subsets. Experiments show that CATI and MISA consistently improve Audio-Centric performance, indicating more reliable use of the audio modality. Because a counterfactual pair requires several concurrent separable sources, the gains concentrate in the categories where such scenes are common, without degrading the other subsets. Project page: https://kyoyachuan.github.io/CATI/.",
+      "summary": "本文提出CATI这一以数据为中心的反事实增强流程，通过隔离声源、干预声学属性并与匹配表达重新组合来生成反事实训练样本，并提出MISA这一基于音视频多模态大语言模型的分割框架，同时构建C-Ref-AVSBench按音频中心、视听结合和视觉中心划分子集以诊断模态依赖。该工作面向Ref-AVS中模型依赖虚假视觉-文本关联而忽视音频的捷径学习问题，实验显示其在音频中心子集上有一致提升，但因反事实配对需多个可分离声源，增益集中于此类场景常见的类别且未降低其他子集表现。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2612.44220",
+      "authors": [
+        "Jun-Chuan Chiew",
+        "Ching-Chun Huang",
+        "Chien-Yi Wang",
+        "Yi-Hsuan Tsai",
+        "Wei-Chen Chiu"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：learning、training。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87"
+      ],
+      "topic_ids": [
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.6442,
+      "topic_cache_token": "0179325424270eaaa3532024c8d969a87080bbac2c1bce67d06521dedc27ad60",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "0e26d713cddeeaa8843e95b5",
+      "url": "https://arxiv.org/abs/2612.44628",
+      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "agents",
+        "tools"
+      ],
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall on challenging tasks. In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training. Specifically, we dynamically allocate rollout budgets toward layouts that are likely to yield informative learning signals. To address the exploration cold-start problem on challenging tasks, we employ corrective on-policy distillation, in which a teacher provides corrections at intermediate states of unsuccessful student-generated trajectories to bootstrap autonomous exploration. We further incorporate group-consistent visual augmentation to improve generalization. Compared with Fast-RUA under the same model initialization and number of RL updates, GoodRUA increases the proportion of informative rollout groups from 17.9% to 51.0%, achieving a 3.37times speedup in rollout collection and a 2.42times speedup in overall online training. Meanwhile, GoodRUA achieves success rates of 98.50%, 88.12%, and 86.79% on LIBERO, LIBERO-PRO, and LIBERO-Plus, outperforming Fast-RUA by 6.50, 3.75, and 2.86 percentage points, respectively, while reaching 92% on LIBERO 5.0times faster. We hope that GoodRUA and our empirical findings will provide a strong foundation for future research on robot-use agents.",
+      "summary": "本文提出GoodRUA，一种面向机器人操作智能体后训练的实用方案，通过将回放预算动态分配给更可能产生有效学习信号的布局、采用纠正式在策略蒸馏以缓解困难任务上的探索冷启动，并引入组一致性视觉增强来提升泛化能力。文中的对比结果与加速数据均为原文报告，尚待独立验证；其材料可用于参考GRPO在二值终端奖励下训练效率低、泛化受限的问题设定及相关后训练策略思路。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2612.44628",
+      "authors": [
+        "Jianlei Chang",
+        "Weiyu Guo",
+        "Xiangyu Xu"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:1579d11ce0d07bcc5537d8ab853a01ce",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：reinforcement learning、GRPO。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:1579d11ce0d07bcc5537d8ab853a01ce"
+      ],
+      "topic_ids": [
+        "zotero:1579d11ce0d07bcc5537d8ab853a01ce",
+        "zotero:24e1ffde3198d1dcc2b87f5b528e2a87",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8466,
+      "topic_cache_token": "3708c1eea92e0fb45fc23ca8691158ceed7d04bf9b79be742852128a135a68f6",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
       "id": "626a9cf1fa76876d35b8ec4f",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -13243,34 +12152,34 @@
       "authors": [
         "Yuxuan Cai",
         "Jie Zhou",
-        "Yutao Yang",
-        "Zhilong Ge",
-        "Xinzhi Wang",
-        "Yuting Shao",
+        "Yu-Tao Yang",
+        "Zhi-Long Ge",
+        "Xin-Zhi Wang",
+        "Yu-Ting Shao",
         "Pei Chu",
-        "Tengyuan Fan",
+        "T.-Y. Fan",
         "Han Guo",
-        "Xiaoyang Wang",
-        "Yangzhe Peng",
-        "Jiahui Peng",
-        "Zhifei Ren",
-        "Yuhong Liu",
+        "Xiao-Yang Wang",
+        "Yang-Zhe Peng",
+        "Jia-Hui Peng",
+        "Zhi-Fei Ren",
+        "Yu-Hong Liu",
         "Jia Yu",
         "Chao Xu",
-        "Guangyu Wang",
+        "Guang-Yu Wang",
         "Lin Du",
-        "Bihao Zhan",
+        "Bi-Hao Zhan",
         "Bo Mao",
-        "Wenkai Ji",
-        "Qianjun Pan",
-        "Tianqi Yu",
-        "Jiakai He",
+        "Wen-Kai Ji",
+        "Qian-Jun Pan",
+        "Tian-Qi Yu",
+        "Jia-Kai He",
         "Xin Li",
         "Qin Chen",
         "Wei Li",
-        "Jiantao Qiu",
-        "Zhenong Jin",
-        "Conghui He",
+        "Jian-Tao Qiu",
+        "Z. Jin",
+        "Cong-Hui He",
         "Liang He"
       ],
       "topic_labels": [
@@ -13309,6 +12218,78 @@
         "sha256": "fadaa391b553aeaea77192a88722642b84b81e00645347be3045271f3beb1dd0",
         "chars": 12000
       }
+    },
+    {
+      "id": "7f8095b2bc8265792882122b",
+      "url": "https://doi.org/10.1002/adma.76251",
+      "title": "Corrigendum to “Moisture-Triggered Electricity Generation via Radiative Cooling Fiber-Based Dressings for Accelerated Wound Healing”",
+      "source_ids": [
+        "journal-advanced-materials"
+      ],
+      "source_names": [
+        "Advanced Materials"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "first_seen": "2026-12-29T04:05:22.536551+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [],
+      "journal_id": "advanced-materials",
+      "journal_title": "Advanced Materials",
+      "journal_issns": [
+        "0935-9648",
+        "1521-4095"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/adma.76251",
+      "published_online_at": "2026-12-27T00:00:00+00:00",
+      "published_print_at": null,
+      "indexed_at": "2026-12-28T05:58:26+00:00",
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "public:area:general",
+          "facet": "public:content",
+          "method": "public_coarse_v1",
+          "score": null,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "现有公开标题与摘要不足以确定具体研究领域，归入综合研究；未推断细分类。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "public:area:general"
+      ],
+      "topic_ids": [
+        "public:area:general",
+        "public:content"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "public_coarse_v1",
+      "topic_coverage": 0.3636,
+      "topic_cache_token": "aa5d2f3fda71d66d2ad9507c7daa6fbf82abf04762f1af44d665096b15585c26",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical",
+      "topic_history": []
     },
     {
       "id": "400ff5a128afc586771aca63",
@@ -18113,7 +17094,17 @@
       "summary": "本文通过将构型熵作为设计参数调控高熵普鲁士蓝类似物的局部配位化学，结合原位光谱与机器学习辅助原子模拟，观察到多金属氧化还原过程与晶格应变调控的耦合，并在循环中测得1.71%的晶胞体积变化。该策略为多组分开放框架电极中配位化学与结构-反应性耦合的编程提供了化学变量思路，可用于下一代钠基储能电极的设计参考；文中报道的水系钠离子混合电容器能量/功率密度及循环寿命等数值均为原文实验结果，尚需独立验证。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Jiaqi Yu, Junxiang Chen, Junheng Huang, Mengyao Tu, Ao Chen, Ziting Chen, Mujtaba Aminu Muhammad, Ahmed Abdel-Aziz, Xiang Hu, Hongbing Zhan, Zhenhai Wen"
+        "Jiaqi Yu",
+        "Junxiang Chen",
+        "Junheng Huang",
+        "Mengyao Tu",
+        "Ao Chen",
+        "Ziting Chen",
+        "Mujtaba Aminu Muhammad",
+        "Ahmed Abdel-Aziz",
+        "Xiang Hu",
+        "Hongbing Zhan",
+        "Zhenhai Wen"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -18861,6 +17852,79 @@
       "topic_method": "local_lexical_v2",
       "topic_coverage": 0.8162,
       "topic_cache_token": "3c84ec6f2e4c5a377bdff020392c5cf89ef2e78681bef45226386146ed21f78c",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "331f743efb70cda506ec5562",
+      "url": "https://arxiv.org/abs/2612.41775",
+      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "tools"
+      ],
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment overhead, while current models struggle to combine global coverage with robustness to complex inputs. To address these issues, we propose GeoExperts, an efficient global geocoding framework that requires no external geographic resources at inference time. To accommodate diverse address systems, GeoExperts adopts an expert specialization strategy. It divides the world into regions based on address systems and trains specialized experts on a shared lightweight language model. For address inputs, an address classification expert routes each request to the appropriate geocoding expert, which maps structured addresses directly to latitude and longitude. For natural-language inputs, a semantic understanding expert converts text into normalized addresses, enabling unified support for standard addresses, address variants, and natural-language location queries. We also introduce GeoMosaic, the first large-scale dataset designed for LLM-based geocoding without external resources, and GeoMosaic-Bench, which contains 40K samples and provides a unified evaluation of direct geocoding, input robustness, and semantic location reasoning. On structured address evaluation, GeoExperts reduces the base model's median error from 49.85 km to 1.44 km. Its accuracy approaches that of commercial APIs at the 5 km threshold and exceeds it at larger distance thresholds.",
+      "summary": "本文提出GeoExperts，一种无需外部地理资源、通过按地址系统划分区域并在共享轻量语言模型上训练区域LoRA专家及地址分类、语义理解两个路由专家来实现全球地理编码的框架，并发布面向无外部资源LLM地理编码的GeoMosaic数据集与含4万样本、覆盖直接地理编码、输入鲁棒性和语义位置推理的GeoMosaic-Bench基准。该工作可用于评估具备区域自适应与自然语言地址理解能力的地理编码方案，但文中的误差下降和与商业API对比均基于特定数据集和距离阈值，其泛化性及部署效果仍需独立验证；以上仅依据公开摘要，未阅读完整全文。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2612.41775",
+      "authors": [
+        "Modi Jin",
+        "Chenyu Ge",
+        "Boyuan Sun",
+        "Ming-Ming Cheng",
+        "Qibin Hou"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "facet": "zotero:0644b34574b700dcb769f66d83e13cb9",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：dataset、evaluation。"
+        },
+        {
+          "id": "zotero:d680e95392def25285a997e886e86a05",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "medium",
+          "status": "classified",
+          "public_reason": "公开标题或摘要包含定义关键词：reasoning、planning。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:d680e95392def25285a997e886e86a05"
+      ],
+      "topic_ids": [
+        "zotero:0644b34574b700dcb769f66d83e13cb9",
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:8f22e62349472c4815f4275fbcf89c76",
+        "zotero:d680e95392def25285a997e886e86a05"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.8467,
+      "topic_cache_token": "e6880164d42ae0f6bff314545212408a0fcedb99d897ad8cc34bf6c20ee369f8",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical"
     },
@@ -47284,6 +46348,71 @@
       "topic_method": "local_lexical_v2",
       "topic_coverage": 0.8759,
       "topic_cache_token": "be59b90a7cc71e413069e567b6e3d4fcfcf562476c521c62d57772c796796114",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
+    },
+    {
+      "id": "3798a38c916a671392155cbc",
+      "url": "https://arxiv.org/abs/2612.28931",
+      "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
+      "source_ids": [
+        "hf-daily"
+      ],
+      "source_names": [
+        "Hugging Face Daily Papers"
+      ],
+      "group": "papers",
+      "groups": [
+        "papers"
+      ],
+      "type": "paper",
+      "tags": [
+        "tools"
+      ],
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "Streaming video understanding requires retaining visual history before future queries are known and identifying relevant evidence once they arrive. We present InMem, a framework that uses a frozen answering model's forward representations to organize history and backward prediction signals to guide evidence selection. During streaming, InMem detects event transitions in decoder hidden states and groups frames into event blocks with compact low-resolution caches. At query time, integrated gradients estimate each block's contribution to answer predictions and guide selection under a fixed visual token budget. For multiple-choice queries, attribution differences across candidate answers favor blocks that distinguish competing hypotheses. The same model then revisits selected source frames at higher spatial resolution with denser temporal sampling to confirm or revise its preliminary prediction. InMem thus couples compact memory with detailed evidence processing, requiring neither auxiliary representation or retrieval models nor backbone updates. Across three streaming video benchmarks and two backbones, InMem achieves the highest overall accuracy among the evaluated training-free memory baselines on StreamArena historical retrospection and S-EMBER. Ablations support the use of decoder representations and prediction attribution for memory organization and evidence selection.",
+      "summary": "InMem 是一个无需训练、也无需辅助表征模型或检索模型的流式视频理解框架，它利用冻结的答题模型的前向表征来组织历史事件块，并利用反向预测归因信号在固定视觉 token 预算下选择证据；具体做法是在流式过程中检测解码器隐藏状态中的事件转换并将帧分组为带低分辨率紧凑缓存的块，查询时用积分梯度估计各块对答案预测的贡献，对多项选择则用候选答案之间的归因差异偏向能区分竞争假设的块，再由同一模型以更高空间分辨率和更密时间采样回看选中的原始帧以确认或修正初步预测。据原文，该框架在 StreamArena 历史回溯和 S-EMBER 上于所评估的免训练记忆基线中取得最高总体准确率，并在三个流式视频基准和两个骨干网络上验证，消融实验支持使用解码器表征和预测归因进行记忆组织与证据选择；但这些结论来自原文报告，未在此处独立验证，也未说明其具体性能数字或超出所述场景的适用边界。",
+      "summary_kind": "ai_summary",
+      "hf_url": "https://huggingface.co/papers/2612.28931",
+      "authors": [
+        "Jingyang Chen",
+        "Chao Huang",
+        "Xianming Hu",
+        "Shaojie Zhang",
+        "Ruoceng Zhang",
+        "Jie Zhang",
+        "Kai Zhang",
+        "Pei Fu",
+        "Jian Luan"
+      ],
+      "topic_labels": [
+        {
+          "id": "zotero:cbe25e69baacf9dbe849320b1f3aa4a1",
+          "facet": "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+          "method": "local_lexical_v2",
+          "score": 0.66,
+          "confidence": "low",
+          "status": "broad_only",
+          "public_reason": "仅定义匹配，暂无参考样本；公开标题或摘要包含定义关键词：representation、prediction。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1"
+      ],
+      "topic_ids": [
+        "zotero:66b65554745b3fedd18e5d0b817c6bb5",
+        "zotero:cbe25e69baacf9dbe849320b1f3aa4a1"
+      ],
+      "topic_status": "broad_only",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:general_ai"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.9,
+      "topic_cache_token": "d159af5081a4b318f0d325e3cbe66a1cd0d4ad2d41e9370027e765eae8a3fbb4",
       "topic_version": "faceted-local-v2.5.1",
       "topic_backend": "lexical"
     },
@@ -80467,7 +79596,7 @@
       "doi": "10.1002/adma.76011",
       "published_online_at": "2026-12-14T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-12-15T03:01:54+00:00",
+      "indexed_at": "2026-12-28T10:01:57+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -105603,7 +104732,7 @@
       "doi": "10.1038/s42256-026-01324-7",
       "published_online_at": "2026-12-09T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-12-17T17:13:44+00:00",
+      "indexed_at": "2026-12-25T03:46:00+00:00",
       "journal_relevance": {
         "status": "relevant",
         "method": "rule-v1",
@@ -121593,6 +120722,79 @@
         "chars": 2824
       },
       "topic_history": []
+    },
+    {
+      "id": "f8f7fb17a5ddee1badf396fc",
+      "url": "https://doi.org/10.1002/adma.75115",
+      "title": "Parity-Dependent THz Harmonic Generation in Electrically Pumped Micro-Lasers Exploiting Topological Insulator-Metamaterial Gratings",
+      "source_ids": [
+        "journal-advanced-materials"
+      ],
+      "source_names": [
+        "Advanced Materials"
+      ],
+      "group": "science",
+      "groups": [
+        "science"
+      ],
+      "type": "paper",
+      "tags": [
+        "materials"
+      ],
+      "published_at": "2026-12-04T13:49:15+00:00",
+      "first_seen": "2026-12-31T03:52:27.340583+00:00",
+      "excerpt": "",
+      "summary": "",
+      "summary_kind": "source_excerpt",
+      "authors": [
+        "Alessandra Di Gaspare, Craig S. Knox, Ahmet Yagmur, Sara Ghayeb Zamharir, Lianhe Li, Satoshi Sasaki, A. Giles Davies, Edmund H. Linfield, Joshua R. Freeman, Miriam S. Vitiello"
+      ],
+      "journal_id": "advanced-materials",
+      "journal_title": "Advanced Materials",
+      "journal_issns": [
+        "0935-9648",
+        "1521-4095"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/adma.75115",
+      "published_online_at": null,
+      "published_print_at": null,
+      "indexed_at": null,
+      "journal_relevance": {
+        "status": "pending",
+        "method": "rule-v1",
+        "reason": "abstract_missing_or_insufficient",
+        "version": "1"
+      },
+      "topic_labels": [
+        {
+          "id": "zotero:4256328d0b35466f2b45ab06dd178def",
+          "facet": "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7",
+          "method": "local_lexical_v2",
+          "score": 0.54,
+          "confidence": "low",
+          "status": "classified",
+          "public_reason": "仅依据公开标题直接命中定义关键词：metamaterial；未使用摘要，需复核。"
+        }
+      ],
+      "topic_leaf_ids": [
+        "zotero:4256328d0b35466f2b45ab06dd178def"
+      ],
+      "topic_ids": [
+        "zotero:4256328d0b35466f2b45ab06dd178def",
+        "zotero:8a7ebc3046ad1fa4b607a9d918e7d8c7"
+      ],
+      "topic_status": "classified",
+      "topic_scope": "research",
+      "content_kind": "web:paper",
+      "domain_facets": [
+        "web:materials"
+      ],
+      "topic_method": "local_lexical_v2",
+      "topic_coverage": 0.4545,
+      "topic_cache_token": "459e988b689d7c5a1ad15675a1c8605c0f8acee49d8ed355340c1351705c24f1",
+      "topic_version": "faceted-local-v2.5.1",
+      "topic_backend": "lexical"
     },
     {
       "id": "e5ca550e9562608be762791c",
@@ -251901,7 +251103,17 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Yuna Wu, Xiaojie Qi, Yunfei Zhou, Huan Liu, Ting Yuan, Jinghua Jiang, Fei Chu, Qianwen Zhou, Panpan Zhou, Xuezhang Xiao, Lixin Chen"
+        "Yuna Wu",
+        "Xiaojie Qi",
+        "Yunfei Zhou",
+        "Huan Liu",
+        "Ting Yuan",
+        "Jinghua Jiang",
+        "Fei Chu",
+        "Qianwen Zhou",
+        "Panpan Zhou",
+        "Xuezhang Xiao",
+        "Lixin Chen"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -251913,7 +251125,7 @@
       "doi": "10.1002/adma.75674",
       "published_online_at": "2026-11-06T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-12-15T17:38:36+00:00",
+      "indexed_at": "2026-12-29T16:31:25+00:00",
       "journal_relevance": {
         "status": "pending",
         "method": "rule-v1",
@@ -302698,9 +301910,7 @@
       "summary": "",
       "summary_kind": "source_excerpt",
       "authors": [
-        "Jun Yang",
-        "Hongyu Yang",
-        "Zixiong Sun"
+        "Jun Yang, Hongyu Yang, Zixiong Sun"
       ],
       "journal_id": "advanced-energy-materials",
       "journal_title": "Advanced Energy Materials",
@@ -307382,7 +306592,15 @@
       "summary": "本文提出一种将Transformer编码器与强化学习智能体结合的多材料超材料逆向设计框架，通过可调结构参数化和混合迭代优化，在少于10³样本的极低数据依赖下实现多种目标热变形行为的自主发现。该框架面向稀疏数据下分布外逆向设计这一瓶颈，可加速按需设计多材料功能结构，但其结论主要基于所报道的特定热变形目标与实验验证，适用范围未在摘要中明确。",
       "summary_kind": "ai_summary",
       "authors": [
-        "Chenxi Lu, Kewen Pan, Xingran Li, Zhaohui Qiu, Nianyao Chai, Xuehao Gao, Muhammad Aziz, Lin Li, Chao Wei"
+        "Chenxi Lu",
+        "Kewen Pan",
+        "Xingran Li",
+        "Zhaohui Qiu",
+        "Nianyao Chai",
+        "Xuehao Gao",
+        "Muhammad Aziz",
+        "Lin Li",
+        "Chao Wei"
       ],
       "journal_id": "advanced-materials",
       "journal_title": "Advanced Materials",
@@ -307394,7 +306612,7 @@
       "doi": "10.1002/adma.75546",
       "published_online_at": "2026-10-28T00:00:00+00:00",
       "published_print_at": null,
-      "indexed_at": "2026-12-15T03:01:44+00:00",
+      "indexed_at": "2026-12-28T10:01:52+00:00",
       "journal_relevance": {
         "status": "relevant",
         "method": "rule-v1",
@@ -529977,12 +529195,12 @@
     "identity_key_id": "67e56da94050471e13ed5cd3e815bb5b",
     "version": "7b59d2f834f8c7e4f6289646fcb89f5ac5fb7ea234d008cf9fb4068946ea6d44",
     "status": "ok",
-    "last_success": "2026-12-31T02:06:24.322774+00:00",
+    "last_success": "2026-12-31T03:52:27.340583+00:00",
     "method": "Local private evidence; public definitions; independent facets",
     "definition_version": "catalog-v2.1",
     "classification": {
       "status": "ok",
-      "classified": 64,
+      "classified": 19,
       "unclassified": 0,
       "algorithm": "faceted-local-v2.5.1",
       "calibration_status": "pending_human_gold",
@@ -530103,8 +529321,8 @@
       "id": "alphaxiv",
       "name": "alphaXiv Hot",
       "url": "https://api.alphaxiv.org/mcp/v1",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 10
     },
@@ -530112,7 +529330,7 @@
       "id": "anthropic-engineering",
       "name": "Claude Code / Engineering",
       "url": "https://www.anthropic.com/engineering",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
       "last_success": "2026-10-20T02:03:53.178022+00:00",
       "status": "error",
       "count": 0,
@@ -530123,8 +529341,8 @@
       "id": "anthropic-news",
       "name": "Anthropic",
       "url": "https://www.anthropic.com/news",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 12
     },
@@ -530132,8 +529350,8 @@
       "id": "arxiv-ai4s",
       "name": "arXiv / AI4S",
       "url": "https://arxiv.org/",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 12
     },
@@ -530141,8 +529359,8 @@
       "id": "cuspai",
       "name": "CuspAI",
       "url": "https://cusp.ai/blog/rss.xml",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 3
     },
@@ -530150,8 +529368,8 @@
       "id": "deep-principle",
       "name": "深度原理 Deep Principle",
       "url": "https://blog.deepprinciple.com/rss/",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 1
     },
@@ -530159,8 +529377,8 @@
       "id": "deepmind",
       "name": "Google DeepMind",
       "url": "https://deepmind.google/blog/rss.xml",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 12
     },
@@ -530168,8 +529386,8 @@
       "id": "deepseek-models",
       "name": "DeepSeek 模型发布",
       "url": "https://huggingface.co/deepseek-ai",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 1
     },
@@ -530177,8 +529395,8 @@
       "id": "entalpic",
       "name": "Entalpic",
       "url": "https://entalpic.ai/feed/",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 0
     },
@@ -530186,8 +529404,8 @@
       "id": "hf-daily",
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/papers",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 12
     },
@@ -530195,8 +529413,8 @@
       "id": "isomorphic",
       "name": "Isomorphic Labs",
       "url": "https://www.isomorphiclabs.com/news",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 0
     },
@@ -530208,14 +529426,14 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "count": 325,
       "counters": {
         "relevant": 5,
         "pending": 320,
         "excluded": 7,
-        "fetched": 137,
+        "fetched": 130,
         "abstracts_recovered": 0
       },
       "errors": []
@@ -530227,18 +529445,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "ok",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
       "last_success": "2026-12-31T02:06:24.322774+00:00",
       "count": 124,
       "counters": {
         "relevant": 13,
         "pending": 111,
         "excluded": 345,
-        "fetched": 243,
+        "fetched": 210,
         "abstracts_recovered": 0
       },
-      "errors": []
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
     },
     {
       "id": "journal-advanced-functional-materials",
@@ -530248,12 +529468,12 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
       "last_success": "2026-12-25T03:21:59.891501+00:00",
-      "count": 302,
+      "count": 303,
       "counters": {
         "relevant": 21,
-        "pending": 281,
+        "pending": 282,
         "excluded": 1560,
         "fetched": 618,
         "abstracts_recovered": 0
@@ -530269,20 +529489,18 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "partial",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-28T01:51:02.490200+00:00",
-      "count": 167,
+      "status": "ok",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
+      "count": 140,
       "counters": {
         "relevant": 22,
-        "pending": 145,
-        "excluded": 938,
-        "fetched": 388,
-        "abstracts_recovered": 1
+        "pending": 118,
+        "excluded": 971,
+        "fetched": 511,
+        "abstracts_recovered": 0
       },
-      "errors": [
-        "crossref_request_or_parse_failed"
-      ]
+      "errors": []
     },
     {
       "id": "journal-matter",
@@ -530291,18 +529509,20 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "ok",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
+      "status": "partial",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
       "last_success": "2026-12-31T02:06:24.322774+00:00",
       "count": 109,
       "counters": {
         "relevant": 1,
         "pending": 108,
         "excluded": 2,
-        "fetched": 76,
+        "fetched": 71,
         "abstracts_recovered": 0
       },
-      "errors": []
+      "errors": [
+        "crossref_request_or_parse_failed"
+      ]
     },
     {
       "id": "journal-nature",
@@ -530312,14 +529532,14 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "count": 11,
       "counters": {
         "relevant": 1,
         "pending": 10,
         "excluded": 1118,
-        "fetched": 101,
+        "fetched": 99,
         "abstracts_recovered": 0
       },
       "errors": []
@@ -530332,7 +529552,7 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
       "last_success": "2026-12-30T03:43:47.889038+00:00",
       "count": 1099,
       "counters": {
@@ -530354,7 +529574,7 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
       "last_success": "2026-12-23T01:59:14.327086+00:00",
       "count": 21,
       "counters": {
@@ -530375,20 +529595,18 @@
       "kind": "journal",
       "group": "science",
       "type": "paper",
-      "status": "partial",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-23T03:39:09.037474+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "count": 11,
       "counters": {
         "relevant": 3,
         "pending": 8,
         "excluded": 35,
-        "fetched": 8,
+        "fetched": 21,
         "abstracts_recovered": 0
       },
-      "errors": [
-        "crossref_request_or_parse_failed"
-      ]
+      "errors": []
     },
     {
       "id": "journal-nature-materials",
@@ -530398,8 +529616,8 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "count": 2,
       "counters": {
         "relevant": 1,
@@ -530418,14 +529636,14 @@
       "group": "science",
       "type": "paper",
       "status": "ok",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "count": 221,
       "counters": {
         "relevant": 2,
         "pending": 219,
         "excluded": 279,
-        "fetched": 52,
+        "fetched": 54,
         "abstracts_recovered": 0
       },
       "errors": []
@@ -530438,7 +529656,7 @@
       "group": "science",
       "type": "paper",
       "status": "partial",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
       "last_success": "2026-12-28T03:17:23.518703+00:00",
       "count": 36,
       "counters": {
@@ -530456,8 +529674,8 @@
       "id": "kairos-materials",
       "name": "开物纪 Kairos Materials",
       "url": "https://www.kairosmaterials.com/news/",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 3
     },
@@ -530465,8 +529683,8 @@
       "id": "kimi-models",
       "name": "Kimi 模型发布",
       "url": "https://huggingface.co/moonshotai",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 0
     },
@@ -530474,8 +529692,8 @@
       "id": "matlantis",
       "name": "Matlantis",
       "url": "https://matlantis.com/ja/resources/blog/feed/",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 4
     },
@@ -530483,8 +529701,8 @@
       "id": "openai",
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 12
     },
@@ -530492,8 +529710,8 @@
       "id": "periodic-labs",
       "name": "Periodic Labs",
       "url": "https://periodic.com/news",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 2
     },
@@ -530501,8 +529719,8 @@
       "id": "qwen-models",
       "name": "Qwen 模型发布",
       "url": "https://huggingface.co/Qwen",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 2
     },
@@ -530510,8 +529728,8 @@
       "id": "radical-ai",
       "name": "Radical AI",
       "url": "https://www.radical-ai.com/news",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 5
     },
@@ -530519,8 +529737,8 @@
       "id": "recursion",
       "name": "Recursion",
       "url": "https://www.recursion.com/blogs",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 0
     },
@@ -530528,8 +529746,8 @@
       "id": "semantic-scholar",
       "name": "Semantic Scholar",
       "url": "https://www.semanticscholar.org/",
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
-      "last_success": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
+      "last_success": "2026-12-31T03:52:27.340583+00:00",
       "status": "ok",
       "count": 12
     },
@@ -530538,7 +529756,7 @@
       "name": "Zotero 为你推荐",
       "status": "ok",
       "count": 20,
-      "last_attempt": "2026-12-31T02:06:24.322774+00:00",
+      "last_attempt": "2026-12-31T03:52:27.340583+00:00",
       "last_success": "2026-12-31T02:05:37.279844+00:00",
       "run_id": "52883078807",
       "url": "https://github.com/Grenzlinie/ai4s-hot/actions/workflows/main.yml"
@@ -530546,14 +529764,14 @@
   ],
   "summaries": {
     "status": "ok",
-    "generated": 22,
+    "generated": 14,
     "failed": 0,
     "model": "deepseek/deepseek-v4.1-flash",
     "enrichment": {
       "status": "partial",
       "attempted": 8,
-      "public_html": 5,
-      "fallback": 3
+      "public_html": 7,
+      "fallback": 1
     }
   },
   "policy": {
